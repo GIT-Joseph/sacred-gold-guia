@@ -21,7 +21,7 @@ export function useGlobalSearch() {
   const allItems: SearchResult[] = useMemo(() => {
     const list: SearchResult[] = [];
 
-    // 1. Pokémon
+    // 1. Pokémon (493)
     pokemonData.forEach((pk: any) => {
       const typeNote = pk.typeChange ? ' (Tipo modificado)' : '';
       const statNote = pk.statChanges ? ' (Stats modificadas)' : '';
@@ -35,38 +35,38 @@ export function useGlobalSearch() {
       });
     });
 
-    // 2. Líderes & Level Caps
+    // 2. Líderes & Level Caps & Jefes (68)
     trainersData.forEach((tr: any) => {
       list.push({
         id: `tr-${tr.id}`,
         title: tr.name,
         subtitle: `${tr.role} • Level Cap: Nv. ${tr.levelCap}`,
         category: 'Líder / Gimnasio',
-        url: `/gyms#${tr.id}`,
+        url: `/gyms?trainer=${encodeURIComponent(tr.id)}`,
         badge: `Cap: ${tr.levelCap}`
       });
     });
 
-    // 3. Ubicaciones
+    // 3. Ubicaciones (125)
     locationsData.forEach((loc: any) => {
       list.push({
         id: `loc-${loc.id}`,
         title: loc.name,
         subtitle: `Región: ${loc.region} • Niveles salvajes: ${loc.wildLevels}`,
         category: 'Ubicación',
-        url: `/locations#${loc.id}`,
+        url: `/locations?area=${encodeURIComponent(loc.id)}`,
         badge: loc.region
       });
     });
 
-    // 4. Objetos (MTs y Evolutivos)
+    // 4. Objetos (MTs, Evolutivos, Piedras, Clave, Especiales)
     itemsData.tms.forEach((tm: any) => {
       list.push({
         id: `item-tm-${tm.id}`,
         title: `${tm.code}: ${tm.move}`,
         subtitle: tm.location,
         category: 'Objeto',
-        url: `/items#${tm.id}`,
+        url: `/items?tab=tms&item=${encodeURIComponent(tm.id)}`,
         badge: 'MT'
       });
     });
@@ -77,8 +77,41 @@ export function useGlobalSearch() {
         title: it.name,
         subtitle: it.location,
         category: 'Objeto',
-        url: `/items#${it.id}`,
+        url: `/items?tab=evolution&item=${encodeURIComponent(it.id)}`,
         badge: it.isExclusiveHack ? 'Exclusivo' : 'Evolutivo'
+      });
+    });
+
+    itemsData.evolutionStones.forEach((st: any) => {
+      list.push({
+        id: `item-stone-${st.id}`,
+        title: st.name,
+        subtitle: st.location,
+        category: 'Objeto',
+        url: `/items?tab=stones&item=${encodeURIComponent(st.id)}`,
+        badge: 'Piedra'
+      });
+    });
+
+    itemsData.keyItems.forEach((it: any) => {
+      list.push({
+        id: `item-key-${it.id}`,
+        title: it.name,
+        subtitle: it.location,
+        category: 'Objeto',
+        url: `/items?tab=key&item=${encodeURIComponent(it.id)}`,
+        badge: 'Clave'
+      });
+    });
+
+    [...itemsData.fossils, ...itemsData.otherItems].forEach((it: any) => {
+      list.push({
+        id: `item-other-${it.id}`,
+        title: it.name,
+        subtitle: it.location,
+        category: 'Objeto',
+        url: `/items?tab=fossils&item=${encodeURIComponent(it.id)}`,
+        badge: 'Especial'
       });
     });
 
@@ -89,7 +122,7 @@ export function useGlobalSearch() {
         title: ev.name,
         subtitle: `${ev.category} • Pág. ${ev.page}`,
         category: 'Evento / Legendario',
-        url: `/events#${ev.id}`,
+        url: `/events?event=${encodeURIComponent(ev.id)}`,
         badge: ev.category
       });
     });
@@ -101,7 +134,7 @@ export function useGlobalSearch() {
         title: `AR: ${ar.title}`,
         subtitle: ar.description,
         category: 'Action Replay',
-        url: `/action-replay#${ar.id}`,
+        url: `/action-replay?code=${encodeURIComponent(ar.id)}`,
         badge: ar.category
       });
     });
@@ -113,13 +146,13 @@ export function useGlobalSearch() {
     const q = query.trim().toLowerCase();
     if (!q) return [];
     return allItems
-      .filter(item => 
+      .filter(item =>
         item.title.toLowerCase().includes(q) ||
         item.subtitle.toLowerCase().includes(q) ||
         item.category.toLowerCase().includes(q)
       )
-      .slice(0, 15);
-  }, [query, allItems]);
+      .slice(0, 20);
+  }, [allItems, query]);
 
   return { query, setQuery, results };
 }

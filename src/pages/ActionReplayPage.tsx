@@ -1,11 +1,16 @@
 import React, { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import actionReplayData from '../data/action_replay.json';
 import { ActionReplayDoc, ARCode } from '../types/actionReplay';
+import { useHighlightTarget } from '../hooks/useHighlightTarget';
 import { Terminal, Copy, Check, AlertTriangle, Sparkles, ShieldAlert, Cpu } from 'lucide-react';
 
 export const ActionReplayPage: React.FC = () => {
   const data = actionReplayData as ActionReplayDoc;
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [searchParams] = useSearchParams();
+  const codeParam = searchParams.get('code');
+  const highlightedId = useHighlightTarget(codeParam);
 
   const handleCopy = (code: string, id: string) => {
     navigator.clipboard.writeText(code);
@@ -57,7 +62,11 @@ export const ActionReplayPage: React.FC = () => {
           <section
             key={item.id}
             id={item.id}
-            className="p-5 sm:p-6 rounded-2xl bg-slate-900/50 border border-slate-800/80 hover:border-slate-700 transition-all flex flex-col gap-4 shadow-md"
+            className={`p-5 sm:p-6 rounded-2xl bg-slate-900/50 border transition-all flex flex-col gap-4 shadow-md ${
+              highlightedId === item.id
+                ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
+                : 'border-slate-800/80 hover:border-slate-700'
+            }`}
           >
             {/* Header of code */}
             <div className="flex items-center justify-between gap-3">

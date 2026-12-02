@@ -1,13 +1,16 @@
-import React, { useState, useMemo } from 'react';
-import { NavLink } from 'react-router-dom';
+import React, { useState, useMemo, useEffect } from 'react';
+import { NavLink, useSearchParams } from 'react-router-dom';
 import locationsData from '../data/locations.json';
 import { LocationArea, EncounterMethod, EncounterPokemon } from '../types/location';
 import { MapPin, Search, Sun, Moon, Compass, Waves, Fish, Radio, Mountain, TreePine, Landmark, Building2, Sparkles } from 'lucide-react';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
+import { useHighlightTarget } from '../hooks/useHighlightTarget';
 import { RepelSimulatorPanel } from '../components/locations/RepelSimulatorPanel';
 
 export const LocationsPage: React.FC = () => {
+  const [searchParams] = useSearchParams();
+  const areaParam = searchParams.get('area');
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedRegion, setSelectedRegion] = useState<'ALL' | 'Johto' | 'Kanto'>('ALL');
   const [onlyRepel, setOnlyRepel] = useState(false);
@@ -16,6 +19,20 @@ export const LocationsPage: React.FC = () => {
   const itemsPerPage = 10;
 
   const locationsList = locationsData as unknown as LocationArea[];
+
+  useEffect(() => {
+    if (!areaParam) return;
+    setSearchTerm('');
+    setSelectedRegion('ALL');
+    setOnlyRepel(false);
+    setOnlyHeadbutt(false);
+    const idx = locationsList.findIndex((l) => l.id === areaParam);
+    if (idx >= 0) {
+      setPage(Math.floor(idx / itemsPerPage) + 1);
+    }
+  }, [areaParam, locationsList]);
+
+  const highlightedId = useHighlightTarget(areaParam, [page]);
 
   const filteredLocations = useMemo(() => {
     return locationsList.filter((loc) => {
@@ -238,7 +255,11 @@ export const LocationsPage: React.FC = () => {
             <div
               key={loc.id}
               id={loc.id}
-              className="p-5 sm:p-6 rounded-3xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700 transition-all shadow-md flex flex-col gap-5"
+              className={`p-5 sm:p-6 rounded-3xl bg-slate-900/40 border transition-all shadow-md flex flex-col gap-5 ${
+                highlightedId === loc.id
+                  ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
+                  : 'border-slate-800/80 hover:border-slate-700'
+              }`}
             >
               {/* Area Header */}
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-800/60">

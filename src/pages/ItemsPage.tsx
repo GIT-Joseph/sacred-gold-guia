@@ -1,11 +1,15 @@
-import React, { useState, useMemo } from 'react';
-import { NavLink } from 'react-router-dom';
+import React, { useState, useMemo, useEffect } from 'react';
+import { NavLink, useSearchParams } from 'react-router-dom';
 import itemsData from '../data/items.json';
 import { ItemsData, TMItem, GeneralItem } from '../types/item';
 import { Package, Search, Sparkles, MapPin, Disc, Check, AlertCircle } from 'lucide-react';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
 import { getMoveTranslation } from '../utils/pokemonMoves';
+import { resolveItemLink, ItemTabType } from '../utils/wikiLinks';
+import { useHighlightTarget } from '../hooks/useHighlightTarget';
+import { useWikiModal } from '../context/WikiModalContext';
+import { WikiText } from '../components/common/WikiText';
 import { Badge } from '../components/common/Badge';
 
 const FOSSILS_LIST = [
@@ -19,8 +23,28 @@ const FOSSILS_LIST = [
 
 export const ItemsPage: React.FC = () => {
   const data = itemsData as ItemsData;
-  const [activeTab, setActiveTab] = useState<'tms' | 'evolution' | 'stones' | 'key' | 'fossils'>('tms');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const tabParam = searchParams.get('tab') as ItemTabType | null;
+  const itemParam = searchParams.get('item');
+  const [activeTab, setActiveTab] = useState<ItemTabType>(tabParam || 'tms');
   const [search, setSearch] = useState('');
+  const { openMoveModal } = useWikiModal();
+
+  useEffect(() => {
+    if (itemParam) {
+      setSearch('');
+      const resolved = resolveItemLink(itemParam);
+      if (resolved) {
+        setActiveTab(resolved.tab);
+      } else if (tabParam && ['tms', 'evolution', 'stones', 'key', 'fossils'].includes(tabParam)) {
+        setActiveTab(tabParam);
+      }
+    } else if (tabParam && ['tms', 'evolution', 'stones', 'key', 'fossils'].includes(tabParam)) {
+      setActiveTab(tabParam);
+    }
+  }, [tabParam, itemParam]);
+
+  const highlightedId = useHighlightTarget(itemParam, [activeTab]);
 
   const filteredTms = useMemo(() => {
     return data.tms.filter((tm) => {
@@ -82,7 +106,10 @@ export const ItemsPage: React.FC = () => {
           ].map((tab) => (
             <button
               key={tab.id}
-              onClick={() => setActiveTab(tab.id as any)}
+              onClick={() => {
+                setActiveTab(tab.id as ItemTabType);
+                setSearchParams({ tab: tab.id }, { replace: true });
+              }}
               className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
                 activeTab === tab.id
                   ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20 font-bold'
@@ -115,7 +142,11 @@ export const ItemsPage: React.FC = () => {
               <div
                 key={tm.id}
                 id={tm.id}
-                className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700 transition-all flex flex-col justify-between gap-3 shadow-sm"
+                className={`p-4 rounded-2xl bg-slate-900/40 border transition-all flex flex-col justify-between gap-3 shadow-sm ${
+                  highlightedId === tm.id
+                    ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
+                    : 'border-slate-800/80 hover:border-slate-700'
+                }`}
                 title={mvInfo.descriptionEs}
               >
                 <div>
@@ -128,15 +159,20 @@ export const ItemsPage: React.FC = () => {
                     </div>
                     <div className="flex items-center gap-1.5">
                       {mvInfo.type && <Badge label={mvInfo.type} variant="type" className="text-[9px] px-1.5 py-0" />}
-                      <span className="text-xs font-bold text-amber-300 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20">
+                      <button
+                        type="button"
+                        onClick={() => openMoveModal(tm.move)}
+                        className="text-xs font-bold text-amber-300 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 hover:bg-amber-500/25 hover:border-amber-400/50 transition-colors cursor-pointer"
+                        title={`Ver detalles y Pokémon que aprenden ${tm.move}`}
+                      >
                         {tm.move}
-                      </span>
+                      </button>
                     </div>
                   </div>
 
                   <div className="text-xs text-slate-300 mt-2 leading-relaxed flex items-start gap-1.5">
                     <MapPin className="w-3.5 h-3.5 text-slate-500 shrink-0 mt-0.5" />
-                    <span>{tm.location}</span>
+                    <WikiText text={tm.location} />
                   </div>
                 </div>
 
@@ -162,7 +198,11 @@ export const ItemsPage: React.FC = () => {
               key={it.id}
               id={it.id}
               className={`p-4 rounded-2xl bg-slate-900/40 border transition-all flex flex-col justify-between gap-3 shadow-sm ${
-                it.isExclusiveHack ? 'border-amber-500/40 bg-amber-500/5' : 'border-slate-800/80 hover:border-slate-700'
+                highlightedId === it.id
+                  ? 'border-amber-400 ring-2 ring-amber-400/60 shadow-amber-500/25 bg-amber-500/10'
+                  : it.isExclusiveHack
+                    ? 'border-amber-500/40 bg-amber-500/5'
+                    : 'border-slate-800/80 hover:border-slate-700'
               }`}
             >
               <div>
@@ -193,7 +233,7 @@ export const ItemsPage: React.FC = () => {
 
                 <div className="text-xs text-slate-300 mt-2 leading-relaxed flex items-start gap-1.5 bg-slate-950/40 p-2.5 rounded-xl border border-slate-800/40">
                   <MapPin className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" />
-                  <span>{it.location}</span>
+                  <WikiText text={it.location} />
                 </div>
               </div>
 
@@ -215,7 +255,11 @@ export const ItemsPage: React.FC = () => {
             <div
               key={st.id}
               id={st.id}
-              className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700 transition-all flex flex-col justify-between gap-3 shadow-sm"
+              className={`p-4 rounded-2xl bg-slate-900/40 border transition-all flex flex-col justify-between gap-3 shadow-sm ${
+                highlightedId === st.id
+                  ? 'border-amber-400 ring-2 ring-amber-400/60 shadow-amber-500/25 bg-amber-500/10'
+                  : 'border-slate-800/80 hover:border-slate-700'
+              }`}
             >
               <div>
                 <div className="flex items-center gap-3 mb-2">
@@ -235,7 +279,7 @@ export const ItemsPage: React.FC = () => {
 
                 <div className="text-xs text-slate-300 mt-2 leading-relaxed flex items-start gap-1.5 bg-slate-950/40 p-2.5 rounded-xl border border-slate-800/40">
                   <MapPin className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" />
-                  <span>{st.location}</span>
+                  <WikiText text={st.location} />
                 </div>
               </div>
 
@@ -254,7 +298,12 @@ export const ItemsPage: React.FC = () => {
           {filteredKeyItems.map((it: GeneralItem) => (
             <div
               key={it.id}
-              className="p-5 rounded-2xl bg-slate-900/50 border border-slate-800 flex items-start gap-4 hover:border-slate-700 transition-all shadow-md"
+              id={it.id}
+              className={`p-5 rounded-2xl bg-slate-900/50 border flex items-start gap-4 transition-all shadow-md ${
+                highlightedId === it.id
+                  ? 'border-amber-400 ring-2 ring-amber-400/60 shadow-amber-500/25'
+                  : 'border-slate-800 hover:border-slate-700'
+              }`}
             >
               <div className="w-12 h-12 rounded-2xl bg-slate-950 border border-slate-800 p-2 flex items-center justify-center shrink-0 shadow-inner group">
                 <img
@@ -266,7 +315,9 @@ export const ItemsPage: React.FC = () => {
               </div>
               <div className="flex-1">
                 <h3 className="font-bold text-base text-white">{it.name}</h3>
-                <p className="text-xs text-slate-300 mt-1 leading-relaxed">{it.location}</p>
+                <p className="text-xs text-slate-300 mt-1 leading-relaxed">
+                  <WikiText text={it.location} />
+                </p>
                 <span className="inline-block mt-2 text-[10px] font-semibold px-2 py-0.5 rounded bg-slate-800 text-slate-400">
                   {it.category}
                 </span>
@@ -280,7 +331,14 @@ export const ItemsPage: React.FC = () => {
       {activeTab === 'fossils' && (
         <div className="flex flex-col gap-6">
           {/* Fossil Center Highlight */}
-          <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-5 shadow-lg">
+          <div
+            id={data.fossils[0].id}
+            className={`p-6 rounded-3xl bg-slate-900/60 border flex flex-col gap-5 shadow-lg transition-all ${
+              highlightedId === data.fossils[0].id
+                ? 'border-amber-400 ring-2 ring-amber-400/60 shadow-amber-500/25'
+                : 'border-slate-800'
+            }`}
+          >
             <div className="flex items-center justify-between pb-3 border-b border-slate-800">
               <div className="flex items-center gap-2">
                 <Sparkles className="w-5 h-5 text-amber-400" />
@@ -294,7 +352,7 @@ export const ItemsPage: React.FC = () => {
             </div>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              {data.fossils[0].location}
+              <WikiText text={data.fossils[0].location} />
             </p>
 
             {/* Fossils Sprites Grid */}
@@ -347,7 +405,12 @@ export const ItemsPage: React.FC = () => {
               {data.otherItems.map((it: GeneralItem) => (
                 <div
                   key={it.id}
-                  className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800 hover:border-slate-700 transition-all flex items-start gap-3.5 shadow-sm"
+                  id={it.id}
+                  className={`p-4 rounded-2xl bg-slate-900/40 border transition-all flex items-start gap-3.5 shadow-sm ${
+                    highlightedId === it.id
+                      ? 'border-amber-400 ring-2 ring-amber-400/60 shadow-amber-500/25'
+                      : 'border-slate-800 hover:border-slate-700'
+                  }`}
                 >
                   <div className="w-10 h-10 rounded-xl bg-slate-950 border border-slate-800/90 p-1.5 flex items-center justify-center shrink-0 shadow-inner group">
                     <img
@@ -359,7 +422,9 @@ export const ItemsPage: React.FC = () => {
                   </div>
                   <div>
                     <h4 className="font-bold text-sm text-white">{it.name}</h4>
-                    <p className="text-xs text-slate-300 mt-1 leading-relaxed">{it.location}</p>
+                    <p className="text-xs text-slate-300 mt-1 leading-relaxed">
+                      <WikiText text={it.location} />
+                    </p>
                     <span className="inline-block mt-1 text-[10px] text-slate-500 font-mono">{it.category}</span>
                   </div>
                 </div>

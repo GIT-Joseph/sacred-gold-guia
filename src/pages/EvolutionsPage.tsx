@@ -5,6 +5,9 @@ import { EvolutionsData, EvolutionCategory, EvolutionMethod } from '../types/evo
 import { GitFork, ArrowRight, Sparkles, CheckCircle2, Zap, Heart } from 'lucide-react';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
+import { resolveItemLink } from '../utils/wikiLinks';
+import { useWikiModal } from '../context/WikiModalContext';
+import { WikiText } from '../components/common/WikiText';
 
 // Standard Pokemon items mapped to PokeAPI official item sprites
 const POKEAPI_ITEM_SLUGS: Record<string, string> = {
@@ -48,6 +51,7 @@ const EXCLUSIVE_ITEM_IMAGES: Record<string, string> = {
 export const EvolutionsPage: React.FC = () => {
   const data = evolutionsData as EvolutionsData;
   const [activeCategory, setActiveCategory] = useState<string>('all');
+  const { openMoveModal } = useWikiModal();
 
   const filteredCategories = data.categories.filter((cat) => {
     if (activeCategory === 'all') return true;
@@ -197,45 +201,89 @@ export const EvolutionsPage: React.FC = () => {
                         </span>
                       </NavLink>
 
-                      {/* Evolution Connector (Arrow + Item Sprite or Move Badge) */}
+                      {/* Evolution Connector (Arrow + Clickable Item Sprite or Move Badge) */}
                       <div className="flex flex-col items-center gap-1 px-1 shrink-0">
-                        {visual?.src ? (
-                          <div 
-                            className="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/30 p-1 flex items-center justify-center shadow-md relative group/item"
-                            title={`${visual.label} (${visual.badge})`}
-                          >
-                            <img
-                              src={visual.src}
-                              alt={visual.label}
-                              className="w-full h-full object-contain image-pixelated hover:scale-110 transition-transform"
-                              onError={(e) => { (e.target as HTMLElement).style.display = 'none'; }}
-                            />
-                          </div>
-                        ) : visual?.type === 'move' ? (
-                          <div 
-                            className="px-2 py-0.5 rounded-md bg-purple-500/15 border border-purple-500/30 text-[10px] font-bold text-purple-300 flex items-center gap-1"
-                            title={`Aprender ${visual.label}`}
-                          >
-                            <Zap className="w-3 h-3 text-purple-400" />
-                            <span>{visual.label}</span>
-                          </div>
-                        ) : visual?.type === 'condition' ? (
-                          <div 
-                            className="px-2 py-0.5 rounded-md bg-pink-500/15 border border-pink-500/30 text-[10px] font-bold text-pink-300 flex items-center gap-1"
-                            title={visual.label}
-                          >
-                            <Heart className="w-3 h-3 text-pink-400" />
-                            <span>Belleza</span>
-                          </div>
-                        ) : null}
+                        {(() => {
+                          const itemTarget = visual?.src ? resolveItemLink(visual.label) : null;
+                          if (visual?.src && itemTarget) {
+                            return (
+                              <NavLink
+                                to={itemTarget.url}
+                                className="flex flex-col items-center gap-1 group/item"
+                                title={`Ver dónde conseguir ${visual.label}`}
+                              >
+                                <div className="w-8 h-8 rounded-lg bg-amber-500/15 border border-amber-500/40 group-hover/item:border-amber-300 group-hover/item:bg-amber-500/25 p-1 flex items-center justify-center shadow-md transition-all">
+                                  <img
+                                    src={visual.src}
+                                    alt={visual.label}
+                                    className="w-full h-full object-contain image-pixelated group-hover/item:scale-115 transition-transform"
+                                    onError={(e) => { (e.target as HTMLElement).style.display = 'none'; }}
+                                  />
+                                </div>
+                                <ArrowRight className="w-4 h-4 text-amber-400 group-hover:translate-x-0.5 transition-transform" />
+                                <span className="text-[9px] font-semibold text-amber-300 group-hover/item:text-amber-200 underline decoration-amber-500/40 underline-offset-2 max-w-[88px] text-center truncate">
+                                  {visual.label}
+                                </span>
+                              </NavLink>
+                            );
+                          }
 
-                        <ArrowRight className="w-4 h-4 text-amber-400 group-hover:translate-x-0.5 transition-transform" />
+                          if (visual?.src) {
+                            return (
+                              <>
+                                <div
+                                  className="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/30 p-1 flex items-center justify-center shadow-md"
+                                  title={`${visual.label} (${visual.badge})`}
+                                >
+                                  <img
+                                    src={visual.src}
+                                    alt={visual.label}
+                                    className="w-full h-full object-contain image-pixelated"
+                                    onError={(e) => { (e.target as HTMLElement).style.display = 'none'; }}
+                                  />
+                                </div>
+                                <ArrowRight className="w-4 h-4 text-amber-400 group-hover:translate-x-0.5 transition-transform" />
+                                <span className="text-[9px] font-semibold text-amber-400/90 max-w-[80px] text-center truncate">
+                                  {visual.label}
+                                </span>
+                              </>
+                            );
+                          }
 
-                        {visual?.src && (
-                          <span className="text-[9px] font-semibold text-amber-400/90 max-w-[80px] text-center truncate">
-                            {visual.label}
-                          </span>
-                        )}
+                          if (visual?.type === 'move') {
+                            return (
+                              <>
+                                <button
+                                  type="button"
+                                  onClick={() => openMoveModal(visual.label === 'Rodar' ? 'Desenrollar' : visual.label)}
+                                  className="px-2 py-0.5 rounded-md bg-purple-500/15 hover:bg-purple-500/30 border border-purple-500/30 hover:border-purple-400 text-[10px] font-bold text-purple-300 flex items-center gap-1 transition-colors cursor-pointer"
+                                  title={`Ver detalles y qué Pokémon aprenden ${visual.label}`}
+                                >
+                                  <Zap className="w-3 h-3 text-purple-400" />
+                                  <span>{visual.label}</span>
+                                </button>
+                                <ArrowRight className="w-4 h-4 text-amber-400 group-hover:translate-x-0.5 transition-transform" />
+                              </>
+                            );
+                          }
+
+                          if (visual?.type === 'condition') {
+                            return (
+                              <>
+                                <div
+                                  className="px-2 py-0.5 rounded-md bg-pink-500/15 border border-pink-500/30 text-[10px] font-bold text-pink-300 flex items-center gap-1"
+                                  title={visual.label}
+                                >
+                                  <Heart className="w-3 h-3 text-pink-400" />
+                                  <span>Belleza</span>
+                                </div>
+                                <ArrowRight className="w-4 h-4 text-amber-400 group-hover:translate-x-0.5 transition-transform" />
+                              </>
+                            );
+                          }
+
+                          return <ArrowRight className="w-4 h-4 text-amber-400 group-hover:translate-x-0.5 transition-transform" />;
+                        })()}
                       </div>
 
                       {/* Target Pokemon Card */}
@@ -266,13 +314,14 @@ export const EvolutionsPage: React.FC = () => {
                         <span>Requisito en Sacred Gold:</span>
                       </div>
                       <span className="font-semibold text-slate-100 text-xs">
-                        {m.newMethod}
+                        <WikiText text={m.newMethod} />
                       </span>
                     </div>
 
                     {/* Original Method comparison */}
                     <div className="text-[11px] text-slate-500 pt-1.5 border-t border-slate-800/60">
-                      <span className="text-slate-500">Original en HGSS:</span> {m.originalMethod}
+                      <span className="text-slate-500">Original en HGSS:</span>{' '}
+                      <WikiText text={m.originalMethod} />
                     </div>
                   </div>
                 );

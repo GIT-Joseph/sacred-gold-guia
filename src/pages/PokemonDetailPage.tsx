@@ -4,13 +4,19 @@ import pokemonData from '../data/pokemon_changes.json';
 import romDetailsData from '../data/pokemon_rom_details.json';
 import movesRomData from '../data/moves_rom.json';
 import locationsData from '../data/locations.json';
-import evolutionsData from '../data/evolutions.json';
 import baseStatsData from '../data/pokemon_base_stats_gen4.json';
 import { PokemonChange, PokeAPIData } from '../types/pokemon';
 import { LocationArea } from '../types/location';
 import { fetchPokemonData, getOfficialArtworkUrl, getSpriteUrl } from '../services/pokeapi';
-import { getPokemonDexNumber } from '../utils/pokemonNames';
 import { getRomMoveById, RomMoveInfo } from '../utils/pokemonMoves';
+import {
+  resolveEvolutionMethod,
+  resolveItemLink,
+  resolveTmLink,
+  getEventsForPokemon,
+  getBossesUsingPokemon,
+} from '../utils/wikiLinks';
+import { useWikiModal } from '../context/WikiModalContext';
 import { Badge } from '../components/common/Badge';
 import {
   ArrowLeft,
@@ -24,7 +30,10 @@ import {
   Minus,
   Disc,
   Package,
-  TreePine
+  TreePine,
+  Flame,
+  Trophy,
+  ExternalLink
 } from 'lucide-react';
 
 const CATEGORY_LABELS: Record<string, { label: string; color: string }> = {
@@ -41,6 +50,7 @@ export const PokemonDetailPage: React.FC = () => {
   const [pokeApi, setPokeApi] = useState<PokeAPIData | null>(null);
   const [loadingApi, setLoadingApi] = useState(true);
   const [showTms, setShowTms] = useState(false);
+  const { openMoveModal } = useWikiModal();
 
   const sgData = useMemo(() => {
     return (pokemonData as PokemonChange[]).find(p => p.dexNumber === dexNumber) || null;
@@ -53,6 +63,16 @@ export const PokemonDetailPage: React.FC = () => {
   const statComparison = useMemo(() => {
     return (baseStatsData as any)[String(dexNumber)] || null;
   }, [dexNumber]);
+
+  const eventsFound = useMemo(() => {
+    const targetName = sgData?.name || statComparison?.name || '';
+    return targetName ? getEventsForPokemon(targetName) : [];
+  }, [sgData, statComparison]);
+
+  const bossesUsing = useMemo(() => {
+    const targetName = sgData?.name || statComparison?.name || '';
+    return targetName ? getBossesUsingPokemon(targetName) : [];
+  }, [sgData, statComparison]);
 
   // Locations where this Pokemon appears (including Headbutt + exact levels!)
   const locationsFound = useMemo(() => {
@@ -98,21 +118,6 @@ export const PokemonDetailPage: React.FC = () => {
           });
         });
       }
-    });
-    return results;
-  }, [sgData, statComparison]);
-
-  // Evolutions from PDF + ROM
-  const pdfEvolutionsFound = useMemo(() => {
-    const targetName = (sgData?.name || statComparison?.name || '').toLowerCase();
-    if (!targetName) return [];
-    const results: any[] = [];
-    evolutionsData.categories.forEach((cat: any) => {
-      cat.methods.forEach((m: any) => {
-        if (m.basePokemon.toLowerCase() === targetName || m.targetPokemon.toLowerCase() === targetName) {
-          results.push({ categoryName: cat.name, ...m });
-        }
-      });
     });
     return results;
   }, [sgData, statComparison]);
@@ -195,6 +200,68 @@ export const PokemonDetailPage: React.FC = () => {
     spDef: 'Def. Especial',
     speed: 'Velocidad',
     total: 'BST (Total)'
+  };
+
+  const renderEvoMethodBadge = (methodLabel: string, highlighted: boolean) => {
+    const methodRes = resolveEvolutionMethod(methodLabel);
+
+    if (methodRes.kind === 'item' && methodRes.item) {
+      return (
+        <NavLink
+          to={methodRes.item.url}
+          className={`inline-flex items-center gap-2 text-xs font-semibold px-3 py-1.5 rounded-xl border transition-all group ${
+            highlighted
+              ? 'bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border-amber-500/40 hover:border-amber-300'
+              : 'bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 border-amber-500/35 hover:border-amber-400'
+          }`}
+          title={`Clic para ver dónde conseguir ${methodRes.item.name}`}
+        >
+          {methodRes.item.image && (
+            <img src={methodRes.item.image} alt={methodRes.item.name} className="w-5 h-5 object-contain image-pixelated shrink-0" />
+          )}
+          <span>{methodLabel}</span>
+          <ExternalLink className="w-3 h-3 text-amber-400 group-hover:translate-x-0.5 transition-transform" />
+        </NavLink>
+      );
+    }
+
+    if (methodRes.kind === 'move' && methodRes.move) {
+      return (
+        <button
+          type="button"
+          onClick={() => openMoveModal(methodRes.move!.id)}
+          className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 text-purple-200 border border-purple-500/35 transition-all cursor-pointer"
+          title={`Ver ficha del movimiento ${methodRes.move.nameEs}`}
+        >
+          <Swords className="w-3.5 h-3.5 text-purple-300" />
+          <span>{methodLabel}</span>
+        </button>
+      );
+    }
+
+    if (methodRes.kind === 'pokemon' && methodRes.pokemon) {
+      return (
+        <NavLink
+          to={`/pokedex/${methodRes.pokemon.dexNumber}`}
+          className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-amber-300 border border-slate-700 hover:border-amber-500/40 transition-all"
+        >
+          <span>{methodLabel}</span>
+          <ExternalLink className="w-3 h-3" />
+        </NavLink>
+      );
+    }
+
+    return (
+      <span
+        className={`text-xs font-semibold px-2.5 py-1 rounded-lg border ${
+          highlighted
+            ? 'bg-amber-500/20 text-amber-300 border-amber-500/30'
+            : 'bg-slate-900 text-slate-300 border-slate-700'
+        }`}
+      >
+        {methodLabel}
+      </span>
+    );
   };
 
   return (
@@ -290,12 +357,28 @@ export const PokemonDetailPage: React.FC = () => {
                   <span className="text-amber-400 font-bold">→</span>
                   <div className="flex items-center gap-1">
                     {(romTypes.length ? romTypes : typeChange.modified).map((t: string) => (
-                      <Badge key={t} label={t} variant="type" />
+                      <NavLink
+                        key={t}
+                        to={`/pokedex?type=${encodeURIComponent(t)}`}
+                        title={`Ver todos los Pokémon de tipo ${t}`}
+                        className="hover:scale-105 transition-transform"
+                      >
+                        <Badge label={t} variant="type" className="cursor-pointer" />
+                      </NavLink>
                     ))}
                   </div>
                 </>
               ) : (
-                romTypes.map((t) => <Badge key={t} label={t} variant="type" />)
+                romTypes.map((t) => (
+                  <NavLink
+                    key={t}
+                    to={`/pokedex?type=${encodeURIComponent(t)}`}
+                    title={`Ver todos los Pokémon de tipo ${t}`}
+                    className="hover:scale-105 transition-transform"
+                  >
+                    <Badge label={t} variant="type" className="cursor-pointer" />
+                  </NavLink>
+                ))
               )}
             </div>
           </div>
@@ -312,17 +395,19 @@ export const PokemonDetailPage: React.FC = () => {
                     (s) => s.toLowerCase().includes(ab.en.toLowerCase()) || ab.en.toLowerCase().includes(s.toLowerCase().split('(')[0].trim())
                   );
                   return (
-                    <span
+                    <NavLink
                       key={idx}
-                      className={`px-3 py-1 rounded-xl text-xs font-semibold border ${
+                      to={`/pokedex?search=${encodeURIComponent(ab.es)}`}
+                      title={`Ver todos los Pokémon con la habilidad ${ab.es}`}
+                      className={`px-3 py-1 rounded-xl text-xs font-semibold border transition-all hover:scale-[1.03] ${
                         isAdded
-                          ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
-                          : 'bg-slate-950/70 text-slate-200 border-slate-800'
+                          ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30 hover:border-emerald-400'
+                          : 'bg-slate-950/70 text-slate-200 border-slate-800 hover:border-amber-500/40'
                       }`}
                     >
                       {isAdded && '+ '}
                       {ab.es} <span className="text-[10px] text-slate-400 font-mono">({ab.en})</span>
-                    </span>
+                    </NavLink>
                   );
                 })}
               </div>
@@ -357,13 +442,39 @@ export const PokemonDetailPage: React.FC = () => {
 
           {/* Wild Held Items Banner */}
           {(romDetail?.wildHeldItems?.common || romDetail?.wildHeldItems?.rare) && (
-            <div className="p-2.5 rounded-xl bg-amber-500/10 border border-amber-500/25 flex items-center justify-center md:justify-start gap-2.5 text-xs">
+            <div className="p-2.5 rounded-xl bg-amber-500/10 border border-amber-500/25 flex items-center justify-center md:justify-start gap-2.5 text-xs flex-wrap">
               <Package className="w-4 h-4 text-amber-400 shrink-0" />
-              <span className="text-slate-300">
-                <strong className="text-amber-300">Objeto salvaje equipado:</strong>{' '}
-                {romDetail.wildHeldItems.common && `50% ${romDetail.wildHeldItems.common}`}
-                {romDetail.wildHeldItems.common && romDetail.wildHeldItems.rare && ' • '}
-                {romDetail.wildHeldItems.rare && `5% ${romDetail.wildHeldItems.rare}`}
+              <span className="text-slate-300 flex items-center gap-1.5 flex-wrap">
+                <strong className="text-amber-300">Objeto salvaje equipado:</strong>
+                {romDetail.wildHeldItems.common && (() => {
+                  const target = resolveItemLink(romDetail.wildHeldItems.common);
+                  return target ? (
+                    <NavLink
+                      to={target.url}
+                      className="text-amber-200 underline decoration-amber-500/40 underline-offset-2 hover:text-white font-medium"
+                      title={`Ver información de ${target.name}`}
+                    >
+                      50% {romDetail.wildHeldItems.common}
+                    </NavLink>
+                  ) : (
+                    <span>50% {romDetail.wildHeldItems.common}</span>
+                  );
+                })()}
+                {romDetail.wildHeldItems.common && romDetail.wildHeldItems.rare && <span>•</span>}
+                {romDetail.wildHeldItems.rare && (() => {
+                  const target = resolveItemLink(romDetail.wildHeldItems.rare);
+                  return target ? (
+                    <NavLink
+                      to={target.url}
+                      className="text-amber-200 underline decoration-amber-500/40 underline-offset-2 hover:text-white font-medium"
+                      title={`Ver información de ${target.name}`}
+                    >
+                      5% {romDetail.wildHeldItems.rare}
+                    </NavLink>
+                  ) : (
+                    <span>5% {romDetail.wildHeldItems.rare}</span>
+                  );
+                })()}
               </span>
             </div>
           )}
@@ -478,14 +589,19 @@ export const PokemonDetailPage: React.FC = () => {
         )}
       </div>
 
-      {/* Evolutions from ROM (+ Sacred Gold comparison) */}
-      {(preEvosFromRom.length > 0 || (romDetail?.evolutions && romDetail.evolutions.length > 0) || pdfEvolutionsFound.length > 0) && (
+      {/* Evolutions from ROM (+ Interactive Item / Move / Pokemon Wiki Links) */}
+      {(preEvosFromRom.length > 0 || (romDetail?.evolutions && romDetail.evolutions.length > 0)) && (
         <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
-          <div className="flex items-center gap-2 pb-3 border-b border-slate-800">
-            <GitFork className="w-4 h-4 text-amber-400" />
-            <h2 className="text-base font-bold text-white tracking-tight">
-              Cadena Evolutiva en Sacred Gold (ROM)
-            </h2>
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
+            <div className="flex items-center gap-2">
+              <GitFork className="w-4 h-4 text-amber-400" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                Cadena Evolutiva en Sacred Gold (ROM)
+              </h2>
+            </div>
+            <NavLink to="/evolutions" className="text-xs text-amber-400 hover:underline">
+              Ver guía de evoluciones →
+            </NavLink>
           </div>
 
           <div className="flex flex-col gap-3">
@@ -502,9 +618,7 @@ export const PokemonDetailPage: React.FC = () => {
                     <span className="font-bold text-sm text-amber-300">{name}</span>
                   </div>
                 </div>
-                <span className="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-700">
-                  {pe.methodLabel}
-                </span>
+                {renderEvoMethodBadge(pe.methodLabel, false)}
               </div>
             ))}
 
@@ -521,9 +635,7 @@ export const PokemonDetailPage: React.FC = () => {
                     <span className="font-bold text-sm text-amber-300">{ev.targetName}</span>
                   </NavLink>
                 </div>
-                <span className="text-xs font-semibold px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 border border-amber-500/30">
-                  {ev.methodLabel}
-                </span>
+                {renderEvoMethodBadge(ev.methodLabel, true)}
               </div>
             ))}
           </div>
@@ -542,7 +654,7 @@ export const PokemonDetailPage: React.FC = () => {
             </div>
             {sgData && sgData.levelUpMoves.length > 0 && (
               <span className="text-[11px] font-semibold text-emerald-300 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/30">
-                Verde = Añadido / modificado en Sacred Gold
+                Verde = Añadido / modificado • Clic para ver ficha del ataque
               </span>
             )}
           </div>
@@ -555,14 +667,16 @@ export const PokemonDetailPage: React.FC = () => {
               const catInfo = CATEGORY_LABELS[mv.category] || CATEGORY_LABELS.Status;
 
               return (
-                <div
+                <button
                   key={`${lv}-${moveId}-${idx}`}
-                  className={`flex items-center justify-between gap-2 p-2.5 rounded-xl border ${
+                  type="button"
+                  onClick={() => openMoveModal(mv.id)}
+                  className={`flex items-center justify-between gap-2 p-2.5 rounded-xl border transition-all text-left cursor-pointer ${
                     isAddedInSG
-                      ? 'bg-emerald-950/25 border-emerald-500/35'
-                      : 'bg-slate-950/75 border-slate-800/80'
+                      ? 'bg-emerald-950/25 border-emerald-500/35 hover:border-emerald-400'
+                      : 'bg-slate-950/75 border-slate-800/80 hover:border-amber-500/40 hover:bg-slate-900/90'
                   }`}
-                  title={mv.descriptionEs}
+                  title={`${mv.descriptionEs} (Clic para ver detalles y quién lo aprende)`}
                 >
                   <div className="flex items-center gap-2.5 min-w-0">
                     <span className="text-xs font-mono font-bold text-amber-400 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 shrink-0 w-14 text-center">
@@ -587,7 +701,7 @@ export const PokemonDetailPage: React.FC = () => {
                       {mv.power > 0 ? `Pot ${mv.power}` : '—'}
                     </span>
                   </div>
-                </div>
+                </button>
               );
             })}
           </div>
@@ -613,19 +727,39 @@ export const PokemonDetailPage: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
-            {(showTms ? compatibleTms : compatibleTms.slice(0, 12)).map(({ code, move }) => (
-              <div
-                key={code}
-                className="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-950/75 border border-slate-800/80 text-xs"
-                title={move?.descriptionEs}
-              >
-                <div className="flex items-center gap-2 min-w-0">
-                  <span className="font-mono font-bold text-amber-400 shrink-0">{code}</span>
-                  <span className="text-slate-200 font-medium truncate">{move?.nameEs}</span>
+            {(showTms ? compatibleTms : compatibleTms.slice(0, 12)).map(({ code, move }) => {
+              const tmLink = resolveTmLink(code);
+              return (
+                <div
+                  key={code}
+                  className="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-950/75 border border-slate-800/80 hover:border-amber-500/40 transition-colors text-xs"
+                  title={move?.descriptionEs}
+                >
+                  <div className="flex items-center gap-2 min-w-0">
+                    {tmLink ? (
+                      <NavLink
+                        to={tmLink.url}
+                        className="font-mono font-bold text-amber-400 hover:text-amber-200 underline decoration-amber-500/40 underline-offset-2 shrink-0"
+                        title={`Ver dónde conseguir ${code}`}
+                      >
+                        {code}
+                      </NavLink>
+                    ) : (
+                      <span className="font-mono font-bold text-amber-400 shrink-0">{code}</span>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => move && openMoveModal(move.id)}
+                      className="text-slate-200 hover:text-amber-300 font-medium truncate text-left cursor-pointer"
+                      title={`Ver ficha del ataque ${move?.nameEs}`}
+                    >
+                      {move?.nameEs}
+                    </button>
+                  </div>
+                  {move && <Badge label={move.type} variant="type" className="text-[8px] px-1.5 py-0 shrink-0" />}
                 </div>
-                {move && <Badge label={move.type} variant="type" className="text-[8px] px-1.5 py-0 shrink-0" />}
-              </div>
-            ))}
+              );
+            })}
           </div>
 
           {!showTms && compatibleTms.length > 12 && (
@@ -662,7 +796,7 @@ export const PokemonDetailPage: React.FC = () => {
             {locationsFound.map((loc, idx) => (
               <NavLink
                 key={idx}
-                to={`/locations#${loc.areaId}`}
+                to={`/locations?area=${encodeURIComponent(loc.areaId)}`}
                 className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-500/40 transition-colors flex items-center justify-between gap-3"
               >
                 <div>
@@ -685,6 +819,87 @@ export const PokemonDetailPage: React.FC = () => {
           </div>
         )}
       </div>
+
+      {/* Special Events / Gifts for this Pokemon */}
+      {eventsFound.length > 0 && (
+        <div className="p-6 rounded-3xl bg-slate-900/60 border border-amber-500/30 flex flex-col gap-4">
+          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+            <div className="flex items-center gap-2">
+              <Flame className="w-4 h-4 text-amber-400" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                Eventos y Regalos Especiales ({eventsFound.length})
+              </h2>
+            </div>
+            <NavLink to="/events" className="text-xs text-amber-400 hover:underline">
+              Ver todos los eventos →
+            </NavLink>
+          </div>
+
+          <div className="grid grid-cols-1 gap-3">
+            {eventsFound.map((ev: any) => (
+              <NavLink
+                key={ev.id}
+                to={`/events?event=${encodeURIComponent(ev.id)}`}
+                className="p-4 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-500/50 transition-all flex items-start justify-between gap-3 group"
+              >
+                <div className="flex flex-col gap-1">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="font-bold text-sm text-amber-300 group-hover:text-amber-200">
+                      {ev.name}
+                    </span>
+                    <span className="text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/25">
+                      {ev.category}
+                    </span>
+                  </div>
+                  <p className="text-xs text-slate-400 line-clamp-2">{ev.description}</p>
+                </div>
+                <ExternalLink className="w-4 h-4 text-amber-400/70 shrink-0 mt-1 group-hover:translate-x-0.5 transition-transform" />
+              </NavLink>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* Boss Trainers Using this Pokemon */}
+      {bossesUsing.length > 0 && (
+        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+            <div className="flex items-center gap-2">
+              <Trophy className="w-4 h-4 text-amber-400" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                Jefes y Líderes que usan a {name} ({bossesUsing.length})
+              </h2>
+            </div>
+            <NavLink to="/gyms" className="text-xs text-amber-400 hover:underline">
+              Ver todos los jefes →
+            </NavLink>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {bossesUsing.map((b, idx) => (
+              <NavLink
+                key={`${b.trainerId}-${idx}`}
+                to={`/gyms?trainer=${encodeURIComponent(b.trainerId)}`}
+                className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-500/40 transition-colors flex items-center justify-between gap-3 group"
+              >
+                <div className="min-w-0">
+                  <h4 className="font-bold text-sm text-slate-200 group-hover:text-amber-300 truncate">
+                    {b.trainerName}
+                  </h4>
+                  <span className="text-xs text-slate-400 block truncate">
+                    {b.role} {b.ability ? `• Hab: ${b.ability}` : ''}
+                  </span>
+                </div>
+                <div className="text-right shrink-0">
+                  <span className="px-2 py-1 rounded-md text-xs font-bold font-mono bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                    Nv. {b.level}
+                  </span>
+                </div>
+              </NavLink>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 };

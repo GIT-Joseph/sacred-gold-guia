@@ -1,15 +1,27 @@
-import React, { useState } from 'react';
-import { NavLink } from 'react-router-dom';
+import React, { useEffect, useState } from 'react';
+import { NavLink, useSearchParams } from 'react-router-dom';
 import eventsData from '../data/events.json';
 import { SpecialEvent, ArceusPlate } from '../types/event';
 import { Flame, CheckCircle2, Award, Key } from 'lucide-react';
 import { Badge } from '../components/common/Badge';
+import { WikiText } from '../components/common/WikiText';
+import { useHighlightTarget } from '../hooks/useHighlightTarget';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
 
 export const EventsPage: React.FC = () => {
+  const [searchParams] = useSearchParams();
+  const eventParam = searchParams.get('event');
   const [activeTab, setActiveTab] = useState<'all' | 'no-leg' | 'gifts' | 'legendary' | 'arceus'>('all');
   const [selectedPlate, setSelectedPlate] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (eventParam) {
+      setActiveTab('all');
+    }
+  }, [eventParam]);
+
+  const highlightedId = useHighlightTarget(eventParam, [activeTab]);
 
   const filteredEvents = eventsData.events.filter((ev: SpecialEvent) => {
     if (activeTab === 'no-leg') return ev.category.includes('No-Legendarios');
@@ -103,7 +115,7 @@ export const EventsPage: React.FC = () => {
                   {eventsData.arceusPlates.find(p => p.id === selectedPlate)?.name}
                 </h4>
                 <p className="text-xs text-slate-300 mt-1 leading-relaxed">
-                  {eventsData.arceusPlates.find(p => p.id === selectedPlate)?.location}
+                  <WikiText text={eventsData.arceusPlates.find(p => p.id === selectedPlate)?.location || ''} />
                 </p>
               </div>
             </div>
@@ -117,7 +129,11 @@ export const EventsPage: React.FC = () => {
           <section
             key={ev.id}
             id={ev.id}
-            className="p-5 sm:p-6 rounded-3xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700 transition-all shadow-md flex flex-col gap-5"
+            className={`p-5 sm:p-6 rounded-3xl bg-slate-900/40 border transition-all shadow-md flex flex-col gap-5 ${
+              highlightedId === ev.id
+                ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
+                : 'border-slate-800/80 hover:border-slate-700'
+            }`}
           >
             {/* Event Header */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-800/60">
@@ -203,7 +219,7 @@ export const EventsPage: React.FC = () => {
                       {ev.requirements.map((req, rIdx) => (
                         <li key={rIdx} className="flex items-start gap-2 text-xs text-slate-300">
                           <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
-                          <span>{req}</span>
+                          <WikiText text={req} />
                         </li>
                       ))}
                     </ul>
@@ -212,7 +228,7 @@ export const EventsPage: React.FC = () => {
 
                 {/* Description */}
                 <div className="text-xs sm:text-sm text-slate-300 leading-relaxed bg-slate-950/40 p-3.5 rounded-xl border border-slate-800/50">
-                  {ev.description}
+                  <WikiText text={ev.description} />
                 </div>
               </div>
             </div>

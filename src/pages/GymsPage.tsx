@@ -1,11 +1,14 @@
-import React, { useState } from 'react';
-import { NavLink } from 'react-router-dom';
+import React, { useEffect, useState } from 'react';
+import { NavLink, useSearchParams } from 'react-router-dom';
 import trainersData from '../data/trainers_levelcaps.json';
 import { TrainerPokemon } from '../types/trainer';
 import { Swords, Trophy, AlertCircle, Award, Languages, Search, ShieldCheck } from 'lucide-react';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
 import { getMoveTranslation } from '../utils/pokemonMoves';
+import { resolveItemLink } from '../utils/wikiLinks';
+import { useHighlightTarget } from '../hooks/useHighlightTarget';
+import { useWikiModal } from '../context/WikiModalContext';
 
 const trainerImageKeyMap: Record<string, string> = {
   'falkner': 'falkner',
@@ -71,9 +74,21 @@ const trainerImageKeyMap: Record<string, string> = {
 };
 
 export const GymsPage: React.FC = () => {
+  const [searchParams] = useSearchParams();
+  const trainerParam = searchParams.get('trainer');
   const [activeTab, setActiveTab] = useState<'all' | 'johto' | 'league' | 'kanto' | 'story' | 'rematches'>('all');
   const [searchTerm, setSearchTerm] = useState('');
   const [moveLang, setMoveLang] = useState<'both' | 'es' | 'en'>('both');
+  const { openMoveModal } = useWikiModal();
+
+  useEffect(() => {
+    if (trainerParam) {
+      setActiveTab('all');
+      setSearchTerm('');
+    }
+  }, [trainerParam]);
+
+  const highlightedId = useHighlightTarget(trainerParam, [activeTab]);
 
   const filteredTrainers = (trainersData as any[]).filter((trainer) => {
     const isRematchOrChamp = trainer.role.includes('Revancha') || trainer.role.includes('Especial');
@@ -219,7 +234,11 @@ export const GymsPage: React.FC = () => {
             <section
               key={trainer.id}
               id={trainer.id}
-              className="p-5 sm:p-6 rounded-3xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700 transition-all shadow-lg flex flex-col gap-5"
+              className={`p-5 sm:p-6 rounded-3xl bg-slate-900/40 border transition-all shadow-lg flex flex-col gap-5 ${
+                highlightedId === trainer.id
+                  ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
+                  : 'border-slate-800/80 hover:border-slate-700'
+              }`}
             >
               {/* Trainer Header */}
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-800/60">
@@ -322,15 +341,35 @@ export const GymsPage: React.FC = () => {
                           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-slate-400 mb-2">
                             <span className="truncate">
                               <span className="text-slate-500">Obj:</span>{' '}
-                              <span className={pk.heldItem === 'Ninguno' ? 'text-slate-500' : 'text-amber-300 font-medium'}>
-                                {pk.heldItem}
-                              </span>
+                              {(() => {
+                                const heldTarget = pk.heldItem && pk.heldItem !== 'Ninguno' ? resolveItemLink(pk.heldItem) : null;
+                                if (heldTarget) {
+                                  return (
+                                    <NavLink
+                                      to={heldTarget.url}
+                                      className="text-amber-300 font-medium underline decoration-amber-500/40 underline-offset-2 hover:text-amber-200"
+                                      title={`Ver ubicación de ${heldTarget.name}`}
+                                    >
+                                      {pk.heldItem}
+                                    </NavLink>
+                                  );
+                                }
+                                return (
+                                  <span className={pk.heldItem === 'Ninguno' ? 'text-slate-500' : 'text-amber-300 font-medium'}>
+                                    {pk.heldItem}
+                                  </span>
+                                );
+                              })()}
                             </span>
                             {pk.ability && (
-                              <span className="truncate inline-flex items-center gap-1 text-emerald-300/90 font-medium">
+                              <NavLink
+                                to={`/pokedex?search=${encodeURIComponent(pk.ability)}`}
+                                className="truncate inline-flex items-center gap-1 text-emerald-300/90 hover:text-emerald-200 font-medium hover:underline decoration-emerald-500/40 underline-offset-2"
+                                title={`Buscar Pokémon con la habilidad ${pk.ability}`}
+                              >
                                 <ShieldCheck className="w-3 h-3 text-emerald-400 shrink-0" />
                                 {pk.ability}
-                              </span>
+                              </NavLink>
                             )}
                             {pk.iv !== undefined && (
                               <span className="font-mono text-[10px] text-slate-500">
@@ -344,34 +383,36 @@ export const GymsPage: React.FC = () => {
                             {pk.attacks.map((atk, aIdx) => {
                               const info = getMoveTranslation(atk);
                               const tooltip = info.power !== undefined
-                                ? `${info.es} (${info.en}) • ${info.type} • Pot: ${info.power || '—'} • Prec: ${info.accuracy || '—'}`
-                                : `${info.es} (${info.en})`;
+                                ? `${info.es} (${info.en}) • ${info.type} • Pot: ${info.power || '—'} • Clic para ver ficha del ataque`
+                                : `${info.es} (${info.en}) • Clic para ver detalles`;
 
                               return (
-                                <div
+                                <button
                                   key={aIdx}
-                                  className="px-2 py-1 rounded-lg bg-slate-900/90 border border-slate-800/90 hover:border-amber-500/30 transition-colors flex flex-col justify-center min-w-0"
+                                  type="button"
+                                  onClick={() => openMoveModal(atk)}
+                                  className="px-2 py-1 rounded-lg bg-slate-900/90 border border-slate-800/90 hover:border-amber-500/40 hover:bg-slate-800/90 transition-colors flex flex-col justify-center min-w-0 text-left cursor-pointer"
                                   title={tooltip}
                                 >
                                   {moveLang === 'both' ? (
                                     <>
-                                      <span className="text-[11px] font-bold text-slate-100 truncate leading-tight">
+                                      <span className="text-[11px] font-bold text-slate-100 truncate leading-tight w-full">
                                         {info.es}
                                       </span>
-                                      <span className="text-[9px] text-slate-400 font-mono truncate leading-tight">
+                                      <span className="text-[9px] text-slate-400 font-mono truncate leading-tight w-full">
                                         {info.en}
                                       </span>
                                     </>
                                   ) : moveLang === 'es' ? (
-                                    <span className="text-[11px] font-bold text-slate-100 truncate leading-tight">
+                                    <span className="text-[11px] font-bold text-slate-100 truncate leading-tight w-full">
                                       {info.es}
                                     </span>
                                   ) : (
-                                    <span className="text-[11px] font-mono text-slate-200 truncate leading-tight">
+                                    <span className="text-[11px] font-mono text-slate-200 truncate leading-tight w-full">
                                       {info.en}
                                     </span>
                                   )}
-                                </div>
+                                </button>
                               );
                             })}
                           </div>
