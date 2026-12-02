@@ -53,7 +53,7 @@
         "Que sea viernes",
         "Medalla Niebla"
       ],
-      "description": "Lapras tampoco ha cambiado: cuando consigas la Medalla Niebla de manos de Morti, podrás capturar uno cada viernes en la Cueva Unión La única diferencia es que ahora está en el nivel 25 y no en el 20.",
+      "description": "Lapras tampoco ha cambiado: cuando consigas la Medalla Niebla de manos de Morti, podrás capturar uno cada viernes en la Cueva Unión. La única diferencia es que ahora está en el nivel 25 y no en el 20.",
       "screenshot": "images/events/event_lapras.png",
       "pokemon": [
         "Lapras"
@@ -339,7 +339,7 @@
         "Tener las 16 Medallas",
         "Tener la Flauta Azur"
       ],
-      "description": "Para encontrarte con Celebi, deberás interactuar con el Santuario llevando la en la Bolsa. Para obtenerla, debes darle la Piedra Magma a una mujer que está en una casa de Pueblo Lavanda. Una vez uses la Flauta en el Santuario, Celebi aparecerá y atacará, pero solo UNA VEZ. Estará en el nivel 45.",
+      "description": "Para encontrarte con Celebi, deberás interactuar con el Santuario llevando la Flauta Azur en la Bolsa. Para obtenerla, debes darle la Piedra Magma a una mujer que está en una casa de Pueblo Lavanda. Una vez uses la Flauta en el Santuario, Celebi aparecerá y atacará, pero solo UNA VEZ. Estará en el nivel 45.",
       "screenshot": "images/events/event_celebi.png",
       "pokemon": [
         "Celebi"
@@ -576,13 +576,13 @@
       "id": "tabla-llama",
       "name": "Tabla Llama",
       "type": "Fuego",
-      "location": "Está bajo un montón de tierra en la Senda Dindón"
+      "location": "Está bajo un montón de tierra en la Senda Dindón."
     },
     {
       "id": "tabla-linfa",
       "name": "Tabla Linfa",
       "type": "Agua",
-      "location": "En la sala principal en Silph S.A. habrá alguien en la parte izquierda que quiere ver a"
+      "location": "En la sala principal en Silph S.A. habrá alguien en la parte izquierda que quiere ver a Phione. Enséñaselo y te la dará."
     },
     {
       "id": "tabla-helada",
@@ -594,25 +594,25 @@
       "id": "tabla-t-xica",
       "name": "Tabla Tóxica",
       "type": "Veneno",
-      "location": "Tras obtener la Medalla Colmena, ve al Laboratorio de Elm e interactúa con la"
+      "location": "Tras obtener la Medalla Colmena, ve al Laboratorio de Elm e interactúa con la papelera."
     },
     {
       "id": "tabla-mental",
       "name": "Tabla Mental",
       "type": "Psíquico",
-      "location": "En Ciudad Azafrán, alguien te pedirá que le enseñes la tercera evolución de un"
+      "location": "En Ciudad Azafrán, alguien te pedirá que le enseñes la tercera evolución de un Pokémon de tipo psíquico. Si lo haces, te dará la tabla."
     },
     {
       "id": "tabla-trueno",
       "name": "Tabla Trueno",
       "type": "Eléctrico",
-      "location": "Una vez consigas que la Central Energía vuelva a funcionar, investiga la librería de"
+      "location": "Una vez consigas que la Central Energía vuelva a funcionar, investiga la librería de la parte de abajo a la derecha de la misma Central Energía."
     },
     {
       "id": "tabla-pradal",
       "name": "Tabla Pradal",
       "type": "Planta",
-      "location": "En la Ruta 39 hay una chica con problemas en su coreografía. Enséñale un Bellosom"
+      "location": "En la Ruta 39 hay una chica con problemas en su coreografía. Enséñale un Bellosom y te dará la tabla (además de la MT53)."
     },
     {
       "id": "tabla-fuerte",
@@ -636,19 +636,19 @@
       "id": "tabla-bicho",
       "name": "Tabla Bicho",
       "type": "Bicho",
-      "location": "En el Parque Nacional, hay un entrenador que te dirá algo sobre el suelo que hay"
+      "location": "En el Parque Nacional, hay un entrenador que te dirá algo sobre el suelo que hay bajo sus pies. Interactúa con el suelo donde estaba mientras estés en el Concurso de Captura de Bichos y estará ahí."
     },
     {
       "id": "tabla-p-trea",
       "name": "Tabla Pétrea",
       "type": "Roca",
-      "location": "A la derecha del museo de Ciudad Plateada habrá un montón de tierra donde estará"
+      "location": "A la derecha del museo de Ciudad Plateada habrá un montón de tierra donde estará la tabla."
     },
     {
       "id": "tabla-terror",
       "name": "Tabla Terror",
       "type": "Fantasma",
-      "location": "En el cementerio de Pueblo Lavanda, una mujer te pedirá que des las condolencias a"
+      "location": "En el cementerio de Pueblo Lavanda, una mujer te pedirá que des las condolencias a sus Pokémon. Hazlo y te dará la tabla."
     },
     {
       "id": "tabla-draco",
@@ -660,7 +660,7 @@
       "id": "tabla-oscura",
       "name": "Tabla Oscura",
       "type": "Siniestro",
-      "location": "Hay una mujer en al Faro de Ciudad Olivo que te pedirá Pokéballs y un Lazo"
+      "location": "Hay una mujer en el Faro de Ciudad Olivo que te pedirá Pokéballs y un Lazo Destino; dáselos y tras una escena, obtendrás la tabla."
     },
     {
       "id": "tabla-acero",

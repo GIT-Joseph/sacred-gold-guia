@@ -2,7 +2,7 @@
   "totalTms": 49,
   "totalEvoItems": 20,
   "totalStones": 9,
-  "totalKeyItems": 4,
+  "totalKeyItems": 5,
   "tms": [
     {
       "id": "mt01",
@@ -110,7 +110,7 @@
       "name": "MT13 - Rayo Hielo",
       "move": "Rayo Hielo",
       "category": "Máquina Técnica (MT)",
-      "location": "Ahora también se encuentra en la Ruta Helada; su precio en el Casino es",
+      "location": "Ahora también se encuentra en la Ruta Helada; su precio en el Casino es ahora de 4000 Fichas.",
       "isModified": true,
       "image": "images/items/obj_p4_img12_24x24.png"
     },
@@ -150,7 +150,7 @@
       "name": "MT24 - Rayo",
       "move": "Rayo",
       "category": "Máquina Técnica (MT)",
-      "location": "Ahora también se encuentra en una pequeña orilla a la derecha del Faro de Ciudad",
+      "location": "Ahora también se encuentra en una pequeña orilla a la derecha del Faro de Ciudad Olivo, y cuesta 4000 Fichas en el Casino.",
       "isModified": true,
       "image": "images/items/obj_p4_img12_24x24.png"
     },
@@ -220,7 +220,7 @@
       "name": "MT35 - Lanzallamas",
       "move": "Lanzallamas",
       "category": "Máquina Técnica (MT)",
-      "location": "Ahora puede encontrarse también en la Senda Dindón, y cuesta 4000 Fichas",
+      "location": "Ahora puede encontrarse también en la Senda Dindón, y cuesta 4000 Fichas en el Casino Trigal.",
       "isModified": true,
       "image": "images/items/obj_p4_img12_24x24.png"
     },
@@ -310,7 +310,7 @@
       "name": "MT53 - Energibola",
       "move": "Energibola",
       "category": "Máquina Técnica (MT)",
-      "location": "Te la dan en la Ruta 39 y puede comprarse en Ciudad Azulona",
+      "location": "Te la dan en la Ruta 39 y puede comprarse en Ciudad Azulona.",
       "isModified": true,
       "image": "images/items/obj_p4_img12_24x24.png"
     },
@@ -470,7 +470,7 @@
       "name": "MT86 - Hierba Lazo",
       "move": "Hierba Lazo",
       "category": "Máquina Técnica (MT)",
-      "location": "Te lo da Gardenia en el Encina y puede comprarse en el Centro Comercial de",
+      "location": "Te lo da Gardenia en el Encinar y puede comprarse en el Centro Comercial de Ciudad Trigal.",
       "isModified": true,
       "image": "images/items/obj_p4_img12_24x24.png"
     },
@@ -629,7 +629,7 @@
       "name": "Orbe Ocaso",
       "category": "Objeto Evolutivo",
       "isExclusiveHack": true,
-      "location": "Te lo da el Anciano de la Torre Bellsprout y se encuentra tras una puerta de las",
+      "location": "Te lo da el Anciano de la Torre Bellsprout y se encuentra tras una puerta de las Ruinas Alfa.",
       "image": "images/items/orbe_ocaso.png"
     },
     {
@@ -637,7 +637,7 @@
       "name": "Mejora",
       "category": "Objeto Evolutivo",
       "isExclusiveHack": false,
-      "location": "Te lo regalan en las Ruinas Alfa por capturar 14 Unown diferentes y también te lo da un",
+      "location": "Te lo regalan en las Ruinas Alfa por capturar 14 Unown diferentes y también te lo da un hombre en el Centro PKMN de la Zona Safari, tras haber superado la invasión del Team Rocket.",
       "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/up-grade.png"
     },
     {
@@ -645,7 +645,7 @@
       "name": "Mineral Voltaico",
       "category": "Objeto Evolutivo",
       "isExclusiveHack": true,
-      "location": "Se encuentra en la Ruta 42, cerca de los árboles de bonguri, y en la Ruta 27,",
+      "location": "Se encuentra en la Ruta 42, cerca de los árboles de bonguri, y en la Ruta 27, atravesando el torbellino.",
       "image": "images/items/mineral_voltaico.png"
     },
     {
@@ -747,6 +747,13 @@
       "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/good-rod.png"
     },
     {
+      "id": "superca-a",
+      "name": "Supercaña",
+      "category": "Objeto Clave",
+      "location": "Te la da un Pescador en Ciudad Endrino.",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/super-rod.png"
+    },
+    {
       "id": "bicicleta",
       "name": "Bicicleta",
       "category": "Objeto Clave",
@@ -782,14 +789,14 @@
       "id": "huevo-suerte",
       "name": "Huevo Suerte",
       "category": "Objeto Especial",
-      "location": "Te lo da el Sr. Pokémon a cambio de una Escama Roja. También te darán uno en",
+      "location": "Te lo da el Sr. Pokémon a cambio de una Escama Roja. También te darán uno en las Ruinas Alfa, tras haber capturado 21 Unown diferentes.",
       "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/lucky-egg.png"
     },
     {
       "id": "hueso-grueso-bolaluminosa-etc",
       "name": "Hueso Grueso, Bolaluminosa, etc",
       "category": "Objeto Especial",
-      "location": "En la Estación de Ciudad Trigal, hay una mujer que te dará",
+      "location": "En la Estación de Ciudad Trigal, hay una mujer que te dará objetos específicos de Pokémon específicos si llevas al Pokémon en concreto (por ejemplo, si llevas un Chansey a tu lado, te dará un Puño Suerte).",
       "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/thick-club.png"
     }
   ]
