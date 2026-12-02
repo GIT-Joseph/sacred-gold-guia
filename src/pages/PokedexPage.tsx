@@ -1,6 +1,7 @@
-import React, { useMemo, useEffect, useRef } from 'react';
+import React, { useMemo, useEffect } from 'react';
 import { NavLink, useSearchParams } from 'react-router-dom';
 import pokemonData from '../data/pokemon_changes.json';
+import romDetailsData from '../data/pokemon_rom_details.json';
 import { PokemonChange } from '../types/pokemon';
 import { Badge } from '../components/common/Badge';
 import { getSpriteUrl } from '../services/pokeapi';
@@ -9,18 +10,19 @@ import { Search, Sparkles, SlidersHorizontal } from 'lucide-react';
 export const PokedexPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
 
-  // Read state directly from URL search params to guarantee persistence
   const page = parseInt(searchParams.get('page') || '1', 10);
   const search = searchParams.get('search') || '';
   const filterType = searchParams.get('type') || 'ALL';
+  const onlyModified = searchParams.get('modified') === 'true';
   const onlyTypeChanged = searchParams.get('typeChanged') === 'true';
   const onlyStatsChanged = searchParams.get('statsChanged') === 'true';
   const onlyAbilityChanged = searchParams.get('abilityChanged') === 'true';
+  const onlyWildItem = searchParams.get('wildItem') === 'true';
 
   const itemsPerPage = 36;
   const pokemonList = pokemonData as PokemonChange[];
+  const romDetails = romDetailsData as Record<string, any>;
 
-  // Helper to update search params
   const updateParams = (updates: Record<string, string | null>) => {
     const nextParams = new URLSearchParams(searchParams);
     Object.entries(updates).forEach(([key, val]) => {
@@ -33,7 +35,6 @@ export const PokedexPage: React.FC = () => {
     setSearchParams(nextParams, { replace: true });
   };
 
-  // Restore scroll position when returning from Pokemon detail
   useEffect(() => {
     const savedScroll = sessionStorage.getItem('pokedex_scroll_pos');
     if (savedScroll) {
@@ -53,36 +54,34 @@ export const PokedexPage: React.FC = () => {
 
   const filteredPokemon = useMemo(() => {
     return pokemonList.filter((p) => {
-      // Search by name or number
+      const rDetail = romDetails[String(p.dexNumber)];
+
       if (search.trim()) {
         const q = search.toLowerCase();
         const matchName = p.name.toLowerCase().includes(q);
         const matchNumber = String(p.dexNumber).includes(q);
-        if (!matchName && !matchNumber) return false;
+        const matchAbility = rDetail?.abilities?.some(
+          (a: any) => a.es.toLowerCase().includes(q) || a.en.toLowerCase().includes(q)
+        );
+        if (!matchName && !matchNumber && !matchAbility) return false;
       }
 
-      // Filter by special changes
+      if (onlyModified && !p.hasChanges) return false;
       if (onlyTypeChanged && !p.typeChange) return false;
       if (onlyStatsChanged && !p.statChanges) return false;
       if (onlyAbilityChanged && p.abilities.length === 0) return false;
+      if (onlyWildItem && !rDetail?.wildHeldItems?.common && !rDetail?.wildHeldItems?.rare) return false;
 
-      // Filter by Type
       if (filterType !== 'ALL') {
-        const typeChange = p.typeChange as any;
-        const typesToCheck: string[] = [];
-        if (typeChange?.modified) {
-          typesToCheck.push(...typeChange.modified);
-        } else if (typeChange?.original) {
-          typesToCheck.push(...typeChange.original);
-        }
-        if (typesToCheck.length > 0 && !typesToCheck.some(t => t.toLowerCase() === filterType.toLowerCase())) {
+        const romTypes: string[] = rDetail?.types || [];
+        if (!romTypes.some(t => t.toLowerCase() === filterType.toLowerCase())) {
           return false;
         }
       }
 
       return true;
     });
-  }, [pokemonList, search, filterType, onlyTypeChanged, onlyStatsChanged, onlyAbilityChanged]);
+  }, [pokemonList, romDetails, search, filterType, onlyModified, onlyTypeChanged, onlyStatsChanged, onlyAbilityChanged, onlyWildItem]);
 
   const totalPages = Math.max(1, Math.ceil(filteredPokemon.length / itemsPerPage));
   const currentPage = Math.min(page, totalPages);
@@ -98,13 +97,13 @@ export const PokedexPage: React.FC = () => {
       <div>
         <div className="flex items-center gap-2 text-xs font-semibold text-amber-400 uppercase tracking-wider mb-2">
           <Sparkles className="w-4 h-4" />
-          <span>Documento Cambios Pokémon Oficial</span>
+          <span>Pokédex Completa Extraída de la ROM + Cambios Oficiales</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
-          Pokédex de Sacred Gold ({pokemonList.length} Registros)
+          Pokédex Nacional de Sacred Gold ({pokemonList.length} Pokémon)
         </h1>
         <p className="text-slate-400 text-sm mt-2 max-w-3xl leading-relaxed">
-          Catálogo con todas las modificaciones mecánicas introducidas por Drayano: rebalanceo de tipos elementales, incrementos de estadísticas base, habilidades añadidas y nuevos movimientos por nivel.
+          Consulta las fichas completas de los <strong>493 Pokémon</strong>: estadísticas reales en Sacred Gold vs. HGSS original, habilidades, objetos equipados en estado salvaje, <em>learnset</em> completo nivel por nivel y compatibilidad total de MTs/MOs.
         </p>
       </div>
 
@@ -117,7 +116,7 @@ export const PokedexPage: React.FC = () => {
               type="text"
               value={search}
               onChange={(e) => updateParams({ search: e.target.value, page: '1' })}
-              placeholder="Buscar por nombre o número (ej. Venomoth, Farfetch'd, 049)..."
+              placeholder="Buscar por nombre, número o habilidad (ej. Farfetch'd, Leafeon, Impulso, 083)..."
               className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 placeholder-slate-500 text-sm outline-none focus:border-amber-500/50"
             />
           </div>
@@ -139,13 +138,24 @@ export const PokedexPage: React.FC = () => {
 
         {/* Quick Tag Toggles */}
         <div className="flex items-center gap-2 flex-wrap pt-2 border-t border-slate-800/60">
-          <span className="text-xs text-slate-500 font-medium">Filtrar por cambios:</span>
-          
+          <span className="text-xs text-slate-500 font-medium">Filtros:</span>
+
+          <button
+            onClick={() => updateParams({ modified: onlyModified ? 'false' : 'true', page: '1' })}
+            className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
+              onlyModified
+                ? 'bg-amber-500 text-slate-950 shadow-sm'
+                : 'bg-slate-800 text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            Solo Modificados (433)
+          </button>
+
           <button
             onClick={() => updateParams({ typeChanged: onlyTypeChanged ? 'false' : 'true', page: '1' })}
             className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
-              onlyTypeChanged 
-                ? 'bg-amber-500 text-slate-950 shadow-sm' 
+              onlyTypeChanged
+                ? 'bg-amber-500 text-slate-950 shadow-sm'
                 : 'bg-slate-800 text-slate-400 hover:text-slate-200'
             }`}
           >
@@ -155,8 +165,8 @@ export const PokedexPage: React.FC = () => {
           <button
             onClick={() => updateParams({ statsChanged: onlyStatsChanged ? 'false' : 'true', page: '1' })}
             className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
-              onlyStatsChanged 
-                ? 'bg-amber-500 text-slate-950 shadow-sm' 
+              onlyStatsChanged
+                ? 'bg-amber-500 text-slate-950 shadow-sm'
                 : 'bg-slate-800 text-slate-400 hover:text-slate-200'
             }`}
           >
@@ -166,15 +176,26 @@ export const PokedexPage: React.FC = () => {
           <button
             onClick={() => updateParams({ abilityChanged: onlyAbilityChanged ? 'false' : 'true', page: '1' })}
             className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
-              onlyAbilityChanged 
-                ? 'bg-amber-500 text-slate-950 shadow-sm' 
+              onlyAbilityChanged
+                ? 'bg-amber-500 text-slate-950 shadow-sm'
                 : 'bg-slate-800 text-slate-400 hover:text-slate-200'
             }`}
           >
             Habilidad Nueva
           </button>
 
-          {(onlyTypeChanged || onlyStatsChanged || onlyAbilityChanged || filterType !== 'ALL' || search) && (
+          <button
+            onClick={() => updateParams({ wildItem: onlyWildItem ? 'false' : 'true', page: '1' })}
+            className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
+              onlyWildItem
+                ? 'bg-emerald-500 text-slate-950 shadow-sm'
+                : 'bg-slate-800 text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            Objeto Salvaje Equipado
+          </button>
+
+          {(onlyModified || onlyTypeChanged || onlyStatsChanged || onlyAbilityChanged || onlyWildItem || filterType !== 'ALL' || search) && (
             <button
               onClick={() => {
                 setSearchParams(new URLSearchParams(), { replace: true });
@@ -191,6 +212,10 @@ export const PokedexPage: React.FC = () => {
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4">
         {paginatedPokemon.map((pk) => {
           const typeChange = pk.typeChange as any;
+          const rDetail = romDetails[String(pk.dexNumber)];
+          const displayTypes: string[] = rDetail?.types || [];
+          const learnCount = rDetail?.learnset?.length || pk.levelUpMoves.length;
+
           return (
             <NavLink
               key={pk.dexNumber}
@@ -204,16 +229,19 @@ export const PokedexPage: React.FC = () => {
                   <span className="text-[11px] font-mono text-slate-500 group-hover:text-amber-400 transition-colors">
                     #{String(pk.dexNumber).padStart(3, '0')}
                   </span>
-                  {typeChange && (
+                  {typeChange ? (
                     <span className="text-[9px] font-bold px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">
                       Tipo
                     </span>
-                  )}
-                  {pk.statChanges && !typeChange && (
+                  ) : pk.statChanges ? (
                     <span className="text-[9px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                       Stats
                     </span>
-                  )}
+                  ) : !pk.hasChanges ? (
+                    <span className="text-[9px] font-medium px-1.5 py-0.5 rounded bg-slate-800 text-slate-500">
+                      Base
+                    </span>
+                  ) : null}
                 </div>
 
                 {/* Pokemon Sprite */}
@@ -234,25 +262,25 @@ export const PokedexPage: React.FC = () => {
                   {pk.name}
                 </h3>
 
-                {/* Type changed preview or modified abilities */}
-                {typeChange?.modified && (
+                {/* ROM Types */}
+                {displayTypes.length > 0 && (
                   <div className="flex items-center gap-1 mt-1.5 flex-wrap">
-                    {typeChange.modified.map((t: string) => (
+                    {displayTypes.map((t: string) => (
                       <Badge key={t} label={t} variant="type" className="text-[9px] px-1.5 py-0" />
                     ))}
                   </div>
                 )}
 
-                {/* Abilities added */}
-                {pk.abilities.length > 0 && !typeChange && (
-                  <div className="text-[10px] text-slate-400 truncate mt-1">
-                    {pk.abilities[0]}
+                {/* Wild held item indicator if any */}
+                {(rDetail?.wildHeldItems?.rare || rDetail?.wildHeldItems?.common) && (
+                  <div className="text-[10px] text-amber-300/80 truncate mt-1">
+                    Obj: {rDetail.wildHeldItems.common || rDetail.wildHeldItems.rare}
                   </div>
                 )}
               </div>
 
               <div className="flex items-center justify-between text-[11px] text-slate-500 mt-3 pt-2 border-t border-slate-800/60">
-                <span>{pk.levelUpMoves.length} atqs</span>
+                <span>{learnCount} atqs</span>
                 <span className="text-amber-500 group-hover:translate-x-0.5 transition-transform">→</span>
               </div>
             </NavLink>

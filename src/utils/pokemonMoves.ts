@@ -1,7 +1,27 @@
+import movesRomData from '../data/moves_rom.json';
+
 // Diccionario oficial de traducción Inglés -> Español para todos los movimientos de Pokémon
 export interface MoveTranslation {
   es: string;
   en: string;
+  type?: string;
+  category?: string;
+  power?: number;
+  accuracy?: number;
+  pp?: number;
+  descriptionEs?: string;
+}
+
+export interface RomMoveInfo {
+  id: number;
+  nameEs: string;
+  nameEn: string;
+  type: string;
+  category: string;
+  power: number;
+  accuracy: number;
+  pp: number;
+  descriptionEs: string;
 }
 
 export const movesTranslationMap: Record<string, string> = {
@@ -13,6 +33,7 @@ export const movesTranslationMap: Record<string, string> = {
   "Air Slash": "Tajo Aéreo",
   "Amnesia": "Amnesia",
   "AncientPower": "Poder Pasado",
+  "Ancient Power": "Poder Pasado",
   "Aqua Jet": "Acua Jet",
   "Aqua Tail": "Acua Cola",
   "Attract": "Atracción",
@@ -25,6 +46,7 @@ export const movesTranslationMap: Record<string, string> = {
   "Bounce": "Bote",
   "Brave Bird": "Pájaro Osado",
   "BubbleBeam": "Rayo Burbuja",
+  "Bubble Beam": "Rayo Burbuja",
   "Bug Bite": "Picadura",
   "Bug Buzz": "Zumbido",
   "Bullet Punch": "Puño Bala",
@@ -48,15 +70,18 @@ export const movesTranslationMap: Record<string, string> = {
   "Dizzy Punch": "Puño Mareo",
   "Double Team": "Doble Equipo",
   "Double kick": "Doble Patada",
+  "Double Kick": "Doble Patada",
   "Double-Edge": "Doble Filo",
   "Draco Meteor": "Cometa Draco",
   "Dragon Claw": "Garra Dragón",
   "Dragon Dance": "Danza Dragón",
   "Dragon Pulse": "Pulso Dragón",
   "DragonBreath": "Dragoaliento",
+  "Dragon Breath": "Dragoaliento",
   "Dream Eater": "Come Sueños",
   "Drill Peck": "Pico Taladro",
   "DynamicPunch": "Puño Dinámico",
+  "Dynamic Punch": "Puño Dinámico",
   "Earth Power": "Tierra Viva",
   "Earthquake": "Terremoto",
   "Embargo": "Embargo",
@@ -66,7 +91,10 @@ export const movesTranslationMap: Record<string, string> = {
   "Energy Ball": "Energibola",
   "Explosion": "Explosión",
   "ExtremeSpeed": "Velocidad Extrema",
+  "Extreme Speed": "Velocidad Extrema",
   "Faint attack": "Finta",
+  "Faint Attack": "Finta",
+  "Feint Attack": "Finta",
   "Fake Out": "Sorpresa",
   "Fire Blast": "Llamarada",
   "Fire Fang": "Colmillo Ígneo",
@@ -81,6 +109,7 @@ export const movesTranslationMap: Record<string, string> = {
   "Focus Punch": "Puño Certero",
   "Fury Cutter": "Corte Furia",
   "Fury attack": "Furia Ataque",
+  "Fury Attack": "Furia Ataque",
   "Giga Drain": "Gigadrenado",
   "Grass Knot": "Hierba Lazo",
   "Growth": "Desarrollo",
@@ -90,6 +119,7 @@ export const movesTranslationMap: Record<string, string> = {
   "Head Smash": "Testarazo",
   "Heat Wave": "Onda Ígnea",
   "Hi Jump Kick": "Patada Salto Alta",
+  "High Jump Kick": "Patada Salto Alta",
   "Hidden Power (probably grass)": "Poder Oculto (Planta)",
   "Hydro Pump": "Hidrobomba",
   "Hyper Voice": "Vozarrón",
@@ -150,8 +180,9 @@ export const movesTranslationMap: Record<string, string> = {
   "Rock Smash": "Golpe Roca",
   "Rock slide": "Avalancha",
   "Rollout": "Rodar",
-  "Roost": "Respiro",
   "Safequard": "Velo Sagrado",
+  "Safeguard": "Velo Sagrado",
+  "Roost": "Respiro",
   "Screech": "Chirrido",
   "Seed Bomb": "Bomba Germen",
   "Shadow Ball": "Bola Sombra",
@@ -165,6 +196,7 @@ export const movesTranslationMap: Record<string, string> = {
   "Sleep Talk": "Sonámbulo",
   "Sludge Bomb": "Bomba Lodo",
   "SolarBeam": "Rayo Solar",
+  "Solar Beam": "Rayo Solar",
   "SonicBoom": "Bomba Sónica",
   "Spider Web": "Telaraña",
   "Spikes": "Púas",
@@ -217,9 +249,36 @@ export const movesTranslationMap: Record<string, string> = {
   "growl": "Gruñido"
 };
 
+// Build lookup by lowercase English name & lowercase Spanish name from ROM moves
+const romMovesByEn: Record<string, RomMoveInfo> = {};
+const romMovesByEs: Record<string, RomMoveInfo> = {};
+Object.values((movesRomData as any).moves as Record<string, RomMoveInfo>).forEach((m) => {
+  romMovesByEn[m.nameEn.toLowerCase()] = m;
+  romMovesByEn[m.nameEn.toLowerCase().replace(/[^a-z0-9]/g, '')] = m;
+  romMovesByEs[m.nameEs.toLowerCase()] = m;
+});
+
+export function getRomMoveById(id: number): RomMoveInfo | null {
+  return ((movesRomData as any).moves as Record<string, RomMoveInfo>)[String(id)] || null;
+}
+
 export function getMoveTranslation(move: string): MoveTranslation {
   if (!move) return { es: '', en: '' };
   const clean = move.trim();
-  const es = movesTranslationMap[clean] || clean;
-  return { es, en: clean };
+  const romInfo =
+    romMovesByEn[clean.toLowerCase()] ||
+    romMovesByEn[clean.toLowerCase().replace(/[^a-z0-9]/g, '')] ||
+    romMovesByEs[clean.toLowerCase()];
+
+  const mappedEs = movesTranslationMap[clean] || romInfo?.nameEs || clean;
+  return {
+    es: mappedEs,
+    en: romInfo?.nameEn || clean,
+    type: romInfo?.type,
+    category: romInfo?.category,
+    power: romInfo?.power,
+    accuracy: romInfo?.accuracy,
+    pp: romInfo?.pp,
+    descriptionEs: romInfo?.descriptionEs,
+  };
 }

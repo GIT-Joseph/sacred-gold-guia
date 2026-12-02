@@ -1,88 +1,121 @@
 import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import trainersData from '../data/trainers_levelcaps.json';
-import { TrainerBattle, TrainerPokemon } from '../types/trainer';
-import { Badge } from '../components/common/Badge';
-import { Swords, Shield, Trophy, Sparkles, AlertCircle, Award, Languages, Search } from 'lucide-react';
+import { TrainerPokemon } from '../types/trainer';
+import { Swords, Trophy, AlertCircle, Award, Languages, Search, ShieldCheck } from 'lucide-react';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
 import { getMoveTranslation } from '../utils/pokemonMoves';
 
 const trainerImageKeyMap: Record<string, string> = {
   'falkner': 'falkner',
+  'falkner-rematch': 'falkner',
   'bugsy': 'bugsy',
+  'bugsy-rematch': 'bugsy',
   'whitney': 'whitney',
+  'whitney-rematch': 'whitney',
   'morty': 'morty',
+  'morty-rematch': 'morty',
   'chuck': 'chuck',
+  'chuck-rematch': 'chuck',
   'jasmine': 'jasmine',
+  'jasmine-rematch': 'jasmine',
   'pryce': 'pryce',
+  'pryce-rematch': 'pryce',
   'clair': 'clair',
+  'clair-rematch': 'clair',
   'will': 'will',
+  'will-rematch': 'will',
   'koga': 'koga',
+  'koga-rematch': 'koga',
   'bruno': 'bruno',
+  'bruno-rematch': 'bruno',
   'karen': 'karen',
+  'karen-rematch': 'karen',
   'lance': 'lance',
+  'lance-rematch': 'lance',
   'brock': 'brock',
+  'brock-rematch': 'brock',
   'misty': 'misty',
+  'misty-rematch': 'misty',
   'lt-surge': 'ltsurge',
+  'lt-surge-rematch': 'ltsurge',
   'erika': 'erika',
+  'erika-rematch': 'erika',
   'janine': 'janine',
+  'janine-rematch': 'janine',
   'sabrina': 'sabrina',
+  'sabrina-rematch': 'sabrina',
   'blaine': 'blaine',
+  'blaine-rematch': 'blaine',
   'blue': 'blue',
+  'blue-rematch': 'blue',
   'red': 'red',
   'lyra-battle-1': 'lyra',
+  'lyra-rematch': 'lyra',
   'ethan-battle-1': 'ethan',
+  'ethan-rematch': 'ethan',
   'eusine': 'eusine',
+  'eusine-rematch': 'eusine',
   'proton-radio-tower': 'proton',
+  'proton-slowpoke-well': 'proton',
   'underground-rival-if-player-choose-cyndaquil': 'silver',
   'underground-rival-if-player-choose-chikorita': 'silver',
   'underground-rival-if-player-choose-totodile': 'silver',
   'victory-road-rival-if-player-choose-cyndaquil': 'silver',
   'victory-road-rival-if-player-choose-chikorita': 'silver',
   'victory-road-rival-if-player-choose-totodile': 'silver',
+  'silver-rematch-meganium': 'silver',
+  'silver-rematch-typhlosion': 'silver',
+  'silver-rematch-feraligatr': 'silver',
 };
 
 export const GymsPage: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<'all' | 'johto' | 'league' | 'kanto' | 'story'>('all');
+  const [activeTab, setActiveTab] = useState<'all' | 'johto' | 'league' | 'kanto' | 'story' | 'rematches'>('all');
   const [searchTerm, setSearchTerm] = useState('');
   const [moveLang, setMoveLang] = useState<'both' | 'es' | 'en'>('both');
 
-  const filteredTrainers = trainersData.filter((trainer: any) => {
-    // Filter by tab
+  const filteredTrainers = (trainersData as any[]).filter((trainer) => {
+    const isRematchOrChamp = trainer.role.includes('Revancha') || trainer.role.includes('Especial');
+
     if (activeTab === 'johto') {
-      if (trainer.region !== 'Johto' || trainer.role.includes('Alto Mando') || trainer.role.includes('Campeón') || trainer.role.includes('Rival') || trainer.role.includes('Historia') || trainer.role.includes('Rocket')) {
+      if (isRematchOrChamp || trainer.region !== 'Johto' || trainer.role.includes('Alto Mando') || trainer.role.includes('Campeón') || trainer.role.includes('Rival') || trainer.role.includes('Historia') || trainer.role.includes('Rocket')) {
         return false;
       }
     } else if (activeTab === 'league') {
-      if (!trainer.role.includes('Alto Mando') && !trainer.role.includes('Campeón')) {
+      if (isRematchOrChamp || (!trainer.role.includes('Alto Mando') && !trainer.role.includes('Campeón'))) {
         return false;
       }
     } else if (activeTab === 'kanto') {
-      if (trainer.region !== 'Kanto') {
+      if (isRematchOrChamp || trainer.region !== 'Kanto') {
         return false;
       }
     } else if (activeTab === 'story') {
-      if (!trainer.role.includes('Rival') && !trainer.role.includes('Historia') && !trainer.role.includes('Rocket')) {
+      if (isRematchOrChamp || (!trainer.role.includes('Rival') && !trainer.role.includes('Historia') && !trainer.role.includes('Rocket'))) {
+        return false;
+      }
+    } else if (activeTab === 'rematches') {
+      if (!isRematchOrChamp) {
         return false;
       }
     }
 
-    // Filter by search
     if (searchTerm.trim()) {
       const q = searchTerm.toLowerCase();
       const matchName = trainer.name.toLowerCase().includes(q);
+      const matchRole = trainer.role.toLowerCase().includes(q);
       const matchPokemon = trainer.team.some((p: any) => {
         const matchSpecies = p.species.toLowerCase().includes(q);
+        const matchAbility = p.ability && p.ability.toLowerCase().includes(q);
         const matchAttack = p.attacks.some((a: string) => {
           const { es, en } = getMoveTranslation(a);
           return es.toLowerCase().includes(q) || en.toLowerCase().includes(q);
         });
-        return matchSpecies || matchAttack;
+        return matchSpecies || matchAttack || matchAbility;
       });
       const matchType = trainer.specialtyType.toLowerCase().includes(q);
       const matchBadge = trainer.badge && trainer.badge.toLowerCase().includes(q);
-      return matchName || matchPokemon || matchType || matchBadge;
+      return matchName || matchRole || matchPokemon || matchType || matchBadge;
     }
 
     return true;
@@ -94,26 +127,26 @@ export const GymsPage: React.FC = () => {
       <div>
         <div className="flex items-center gap-2 text-xs font-semibold text-amber-400 uppercase tracking-wider mb-2">
           <Award className="w-4 h-4" />
-          <span>Documento Word Oficial de Level Caps</span>
+          <span>Level Caps Oficiales + Equipos Extraídos de la ROM</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
-          Líderes de Gimnasio, Liga Pokémon & Level Caps
+          Líderes, Alto Mando, Rocket & Revanchas ({trainersData.length} Combates)
         </h1>
         <p className="text-slate-400 text-sm mt-2 max-w-3xl leading-relaxed">
-          Los <strong>Level Caps</strong> indican el nivel máximo al que deberías entrenar a tu equipo antes de cada líder o desafío importante para mantener la experiencia justa y retadora diseñada por Drayano. Consulta los equipos completos y movimientos en <strong>Español e Inglés</strong>.
+          Consulta los <strong>Level Caps</strong> de cada combate principal junto con los <strong>Ejecutivos del Team Rocket, Giovanni, Máximo Peñas, Cintia y las 16 Revanchas del Dojo Azafrán</strong> extraídos directamente de la ROM, incluyendo su <strong>habilidad exacta</strong>, IVs y ataques bilingües.
         </p>
       </div>
 
       {/* Tabs and Controls Bar */}
       <div className="flex flex-col gap-3 pb-2 border-b border-slate-800">
-        {/* Category Tabs */}
         <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
           {[
-            { id: 'all', label: 'Todos (32)' },
+            { id: 'all', label: `Todos (${trainersData.length})` },
             { id: 'johto', label: 'Gimnasios Johto (8)' },
             { id: 'league', label: 'Liga Pokémon (5)' },
-            { id: 'kanto', label: 'Gimnasios Kanto & Red (9)' },
-            { id: 'story', label: 'Rivales e Historia (10)' },
+            { id: 'kanto', label: 'Gimnasios Kanto & Rojo (9)' },
+            { id: 'story', label: 'Rivales, Rocket & Historia' },
+            { id: 'rematches', label: 'Revanchas Dojo & Campeones' },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -131,19 +164,17 @@ export const GymsPage: React.FC = () => {
 
         {/* Search & Move Language Switcher */}
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-1">
-          {/* Search Box */}
           <div className="relative flex-1">
             <Search className="w-4 h-4 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              placeholder="Buscar por líder, Pokémon o ataque (ej. 'Terremoto', 'Rayo', 'Gengar')..."
+              placeholder="Buscar por entrenador, Pokémon, habilidad o ataque (ej. 'Cintia', 'Terremoto', 'Intimidación')..."
               className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 placeholder-slate-500 text-xs sm:text-sm outline-none focus:border-amber-500/50"
             />
           </div>
 
-          {/* Language Selector */}
           <div className="flex items-center gap-2 self-start sm:self-auto shrink-0 bg-slate-950 p-1 rounded-xl border border-slate-800">
             <div className="flex items-center gap-1.5 px-2 text-xs font-semibold text-slate-400">
               <Languages className="w-3.5 h-3.5 text-amber-400" />
@@ -152,33 +183,24 @@ export const GymsPage: React.FC = () => {
             <button
               onClick={() => setMoveLang('both')}
               className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
-                moveLang === 'both'
-                  ? 'bg-amber-500 text-slate-950 shadow-sm'
-                  : 'text-slate-400 hover:text-slate-200'
+                moveLang === 'both' ? 'bg-amber-500 text-slate-950 shadow-sm' : 'text-slate-400 hover:text-slate-200'
               }`}
-              title="Mostrar nombres de ataques en español y en inglés simultáneamente"
             >
               ES + EN
             </button>
             <button
               onClick={() => setMoveLang('es')}
               className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
-                moveLang === 'es'
-                  ? 'bg-amber-500 text-slate-950 shadow-sm'
-                  : 'text-slate-400 hover:text-slate-200'
+                moveLang === 'es' ? 'bg-amber-500 text-slate-950 shadow-sm' : 'text-slate-400 hover:text-slate-200'
               }`}
-              title="Mostrar ataques solo en español"
             >
               Solo ES
             </button>
             <button
               onClick={() => setMoveLang('en')}
               className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
-                moveLang === 'en'
-                  ? 'bg-amber-500 text-slate-950 shadow-sm'
-                  : 'text-slate-400 hover:text-slate-200'
+                moveLang === 'en' ? 'bg-amber-500 text-slate-950 shadow-sm' : 'text-slate-400 hover:text-slate-200'
               }`}
-              title="Mostrar ataques solo en inglés"
             >
               Solo EN
             </button>
@@ -188,9 +210,9 @@ export const GymsPage: React.FC = () => {
 
       {/* Trainers Cards List */}
       <div className="flex flex-col gap-6">
-        {filteredTrainers.map((trainer: any) => {
-          const trainerImgFile = trainerImageKeyMap[trainer.id] 
-            ? `images/trainers/${trainerImageKeyMap[trainer.id]}.png` 
+        {filteredTrainers.map((trainer) => {
+          const trainerImgFile = trainerImageKeyMap[trainer.id]
+            ? `images/trainers/${trainerImageKeyMap[trainer.id]}.png`
             : null;
 
           return (
@@ -202,7 +224,6 @@ export const GymsPage: React.FC = () => {
               {/* Trainer Header */}
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-800/60">
                 <div className="flex items-center gap-4">
-                  {/* Authentic Trainer Portrait Thumbnail */}
                   <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-tr from-amber-500/20 to-orange-500/20 border border-amber-500/30 p-1 flex items-center justify-center shrink-0 shadow-inner group">
                     {trainerImgFile ? (
                       <img
@@ -251,7 +272,7 @@ export const GymsPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Team Grid with Pokemon Sprites */}
+              {/* Team Grid */}
               <div>
                 <div className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-3">
                   Equipo Pokémon ({trainer.team.length} miembros)
@@ -267,7 +288,6 @@ export const GymsPage: React.FC = () => {
                         key={`${trainer.id}-${pk.species}-${idx}`}
                         className="p-3.5 rounded-2xl bg-slate-950/70 border border-slate-800/80 hover:border-slate-700 transition-all flex items-start gap-3"
                       >
-                        {/* Pokemon Sprite with direct link to Pokedex */}
                         <NavLink
                           to={`/pokedex/${dexNum}`}
                           className="w-14 h-14 shrink-0 rounded-xl bg-slate-900/80 border border-slate-800 p-1 flex items-center justify-center hover:border-amber-500/40 hover:scale-105 transition-all group"
@@ -284,7 +304,6 @@ export const GymsPage: React.FC = () => {
                           />
                         </NavLink>
 
-                        {/* Pokemon Data */}
                         <div className="flex-1 min-w-0">
                           {/* Species & Level */}
                           <div className="flex items-center justify-between gap-1 mb-1">
@@ -299,41 +318,57 @@ export const GymsPage: React.FC = () => {
                             </span>
                           </div>
 
-                          {/* Held Item */}
-                          <div className="flex items-center gap-1.5 text-xs text-slate-400 mb-2">
-                            <span className="text-slate-500 text-[11px]">Objeto:</span>
-                            <span className={pk.heldItem === 'Ninguno' ? 'text-slate-500' : 'text-amber-300 font-medium truncate'}>
-                              {pk.heldItem}
+                          {/* Held Item + Ability + IV */}
+                          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-slate-400 mb-2">
+                            <span className="truncate">
+                              <span className="text-slate-500">Obj:</span>{' '}
+                              <span className={pk.heldItem === 'Ninguno' ? 'text-slate-500' : 'text-amber-300 font-medium'}>
+                                {pk.heldItem}
+                              </span>
                             </span>
+                            {pk.ability && (
+                              <span className="truncate inline-flex items-center gap-1 text-emerald-300/90 font-medium">
+                                <ShieldCheck className="w-3 h-3 text-emerald-400 shrink-0" />
+                                {pk.ability}
+                              </span>
+                            )}
+                            {pk.iv !== undefined && (
+                              <span className="font-mono text-[10px] text-slate-500">
+                                {pk.iv} IVs
+                              </span>
+                            )}
                           </div>
 
-                          {/* Attacks in Spanish and English */}
+                          {/* Attacks */}
                           <div className="grid grid-cols-2 gap-1.5 mb-1">
                             {pk.attacks.map((atk, aIdx) => {
-                              const { es, en } = getMoveTranslation(atk);
+                              const info = getMoveTranslation(atk);
+                              const tooltip = info.power !== undefined
+                                ? `${info.es} (${info.en}) • ${info.type} • Pot: ${info.power || '—'} • Prec: ${info.accuracy || '—'}`
+                                : `${info.es} (${info.en})`;
 
                               return (
                                 <div
                                   key={aIdx}
                                   className="px-2 py-1 rounded-lg bg-slate-900/90 border border-slate-800/90 hover:border-amber-500/30 transition-colors flex flex-col justify-center min-w-0"
-                                  title={`${es} (${en})`}
+                                  title={tooltip}
                                 >
                                   {moveLang === 'both' ? (
                                     <>
                                       <span className="text-[11px] font-bold text-slate-100 truncate leading-tight">
-                                        {es}
+                                        {info.es}
                                       </span>
                                       <span className="text-[9px] text-slate-400 font-mono truncate leading-tight">
-                                        {en}
+                                        {info.en}
                                       </span>
                                     </>
                                   ) : moveLang === 'es' ? (
                                     <span className="text-[11px] font-bold text-slate-100 truncate leading-tight">
-                                      {es}
+                                      {info.es}
                                     </span>
                                   ) : (
                                     <span className="text-[11px] font-mono text-slate-200 truncate leading-tight">
-                                      {en}
+                                      {info.en}
                                     </span>
                                   )}
                                 </div>
@@ -341,7 +376,6 @@ export const GymsPage: React.FC = () => {
                             })}
                           </div>
 
-                          {/* Note if any */}
                           {pk.notes && (
                             <div className="mt-1.5 p-1.5 rounded-lg bg-amber-500/10 border border-amber-500/20 text-[10px] text-amber-300 flex items-start gap-1">
                               <AlertCircle className="w-3 h-3 shrink-0 mt-0.5 text-amber-400" />

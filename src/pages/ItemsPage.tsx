@@ -5,6 +5,8 @@ import { ItemsData, TMItem, GeneralItem } from '../types/item';
 import { Package, Search, Sparkles, MapPin, Disc, Check, AlertCircle } from 'lucide-react';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
+import { getMoveTranslation } from '../utils/pokemonMoves';
+import { Badge } from '../components/common/Badge';
 
 const FOSSILS_LIST = [
   { name: 'Fósil Hélix', sprite: 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/helix-fossil.png', pokemon: 'Omanyte', dex: 138 },
@@ -107,36 +109,48 @@ export const ItemsPage: React.FC = () => {
       {/* Tab: TMs (Máquinas Técnicas - Sin imágenes según lo solicitado) */}
       {activeTab === 'tms' && (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
-          {filteredTms.map((tm: TMItem) => (
-            <div
-              key={tm.id}
-              id={tm.id}
-              className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700 transition-all flex flex-col justify-between gap-3 shadow-sm"
-            >
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-1.5">
-                  <div className="flex items-center gap-2">
-                    <Disc className="w-4 h-4 text-amber-400" />
-                    <span className="font-extrabold text-sm text-white">
-                      {tm.code}
-                    </span>
+          {filteredTms.map((tm: TMItem) => {
+            const mvInfo = getMoveTranslation(tm.move);
+            return (
+              <div
+                key={tm.id}
+                id={tm.id}
+                className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-slate-700 transition-all flex flex-col justify-between gap-3 shadow-sm"
+                title={mvInfo.descriptionEs}
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-1.5">
+                    <div className="flex items-center gap-2">
+                      <Disc className="w-4 h-4 text-amber-400" />
+                      <span className="font-extrabold text-sm text-white">
+                        {tm.code}
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-1.5">
+                      {mvInfo.type && <Badge label={mvInfo.type} variant="type" className="text-[9px] px-1.5 py-0" />}
+                      <span className="text-xs font-bold text-amber-300 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20">
+                        {tm.move}
+                      </span>
+                    </div>
                   </div>
-                  <span className="text-xs font-bold text-amber-300 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20">
-                    {tm.move}
-                  </span>
+
+                  <div className="text-xs text-slate-300 mt-2 leading-relaxed flex items-start gap-1.5">
+                    <MapPin className="w-3.5 h-3.5 text-slate-500 shrink-0 mt-0.5" />
+                    <span>{tm.location}</span>
+                  </div>
                 </div>
 
-                <div className="text-xs text-slate-300 mt-2 leading-relaxed flex items-start gap-1.5">
-                  <MapPin className="w-3.5 h-3.5 text-slate-500 shrink-0 mt-0.5" />
-                  <span>{tm.location}</span>
+                <div className="text-[10px] text-slate-400 font-mono pt-2 border-t border-slate-800/60 flex items-center justify-between">
+                  <span>Modificada en Sacred Gold</span>
+                  {mvInfo.power !== undefined && (
+                    <span className="text-amber-300/90">
+                      {mvInfo.power > 0 ? `Pot ${mvInfo.power}` : 'Estado'} • PP {mvInfo.pp}
+                    </span>
+                  )}
                 </div>
               </div>
-
-              <div className="text-[10px] text-slate-500 font-mono pt-2 border-t border-slate-800/60">
-                Modificada en Sacred Gold
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       )}
 

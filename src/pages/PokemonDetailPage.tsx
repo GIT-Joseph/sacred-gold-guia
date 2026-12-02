@@ -1,27 +1,37 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { useParams, NavLink, useNavigate } from 'react-router-dom';
 import pokemonData from '../data/pokemon_changes.json';
+import romDetailsData from '../data/pokemon_rom_details.json';
+import movesRomData from '../data/moves_rom.json';
 import locationsData from '../data/locations.json';
 import evolutionsData from '../data/evolutions.json';
 import baseStatsData from '../data/pokemon_base_stats_gen4.json';
 import { PokemonChange, PokeAPIData } from '../types/pokemon';
+import { LocationArea } from '../types/location';
 import { fetchPokemonData, getOfficialArtworkUrl, getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
+import { getRomMoveById, RomMoveInfo } from '../utils/pokemonMoves';
 import { Badge } from '../components/common/Badge';
-import { 
-  ArrowLeft, 
-  ArrowRight, 
-  Sparkles, 
-  MapPin, 
-  GitFork, 
-  Swords, 
-  Zap, 
-  ShieldCheck, 
-  Layers, 
+import {
+  ArrowLeft,
+  ArrowRight,
+  MapPin,
+  GitFork,
+  Swords,
+  Zap,
   TrendingUp,
   TrendingDown,
-  Minus
+  Minus,
+  Disc,
+  Package,
+  TreePine
 } from 'lucide-react';
+
+const CATEGORY_LABELS: Record<string, { label: string; color: string }> = {
+  Physical: { label: 'Físico', color: 'text-orange-300 bg-orange-500/15 border-orange-500/30' },
+  Special: { label: 'Especial', color: 'text-sky-300 bg-sky-500/15 border-sky-500/30' },
+  Status: { label: 'Estado', color: 'text-slate-300 bg-slate-700/40 border-slate-600/40' },
+};
 
 export const PokemonDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -30,59 +40,124 @@ export const PokemonDetailPage: React.FC = () => {
 
   const [pokeApi, setPokeApi] = useState<PokeAPIData | null>(null);
   const [loadingApi, setLoadingApi] = useState(true);
+  const [showTms, setShowTms] = useState(false);
 
-  // Sacred Gold changes
   const sgData = useMemo(() => {
     return (pokemonData as PokemonChange[]).find(p => p.dexNumber === dexNumber) || null;
   }, [dexNumber]);
 
-  // Verified Gen 4 original vs Sacred Gold stats
-  const statComparison = useMemo(() => {
-    const raw = (baseStatsData as any)[String(dexNumber)];
-    return raw || null;
+  const romDetail = useMemo(() => {
+    return (romDetailsData as Record<string, any>)[String(dexNumber)] || null;
   }, [dexNumber]);
 
-  // Locations where this Pokemon appears
+  const statComparison = useMemo(() => {
+    return (baseStatsData as any)[String(dexNumber)] || null;
+  }, [dexNumber]);
+
+  // Locations where this Pokemon appears (including Headbutt + exact levels!)
   const locationsFound = useMemo(() => {
-    if (!sgData) return [];
-    const results: { areaName: string; region: string; page: number; method: string; rate: string }[] = [];
-    
-    const targetName = sgData.name.toLowerCase();
-    locationsData.forEach((loc: any) => {
-      loc.encounterMethods.forEach((method: any) => {
-        method.pokemon.forEach((pk: any) => {
-          if (pk.pokemon.toLowerCase().includes(targetName)) {
+    const targetName = (sgData?.name || statComparison?.name || '').toLowerCase();
+    if (!targetName) return [];
+    const results: { areaId: string; areaName: string; region: string; method: string; rate: string; levels?: string }[] = [];
+
+    (locationsData as unknown as LocationArea[]).forEach((loc) => {
+      loc.encounterMethods.forEach((method) => {
+        method.pokemon.forEach((pk) => {
+          const pkBase = pk.pokemon.split(/[\(\/]/)[0].trim().toLowerCase();
+          if (pkBase === targetName) {
             results.push({
+              areaId: loc.id,
               areaName: loc.name,
               region: loc.region,
-              page: loc.page,
               method: method.method,
-              rate: pk.rate
+              rate: pk.rate,
+              levels: pk.levels,
             });
           }
         });
       });
+
+      if (loc.headbutt) {
+        const hbGroups = [
+          { label: 'Cabezazo (Grupo A)', list: loc.headbutt.groupA },
+          { label: 'Cabezazo (Grupo B)', list: loc.headbutt.groupB },
+          { label: 'Cabezazo (Árbol Especial)', list: loc.headbutt.special },
+        ];
+        hbGroups.forEach((g) => {
+          g.list.forEach((pk) => {
+            if (pk.pokemon.toLowerCase() === targetName) {
+              results.push({
+                areaId: loc.id,
+                areaName: loc.name,
+                region: loc.region,
+                method: g.label,
+                rate: pk.rate,
+                levels: pk.levels,
+              });
+            }
+          });
+        });
+      }
     });
     return results;
-  }, [sgData]);
+  }, [sgData, statComparison]);
 
-  // Evolutions
-  const evolutionsFound = useMemo(() => {
-    if (!sgData) return [];
-    const targetName = sgData.name.toLowerCase();
+  // Evolutions from PDF + ROM
+  const pdfEvolutionsFound = useMemo(() => {
+    const targetName = (sgData?.name || statComparison?.name || '').toLowerCase();
+    if (!targetName) return [];
     const results: any[] = [];
-
     evolutionsData.categories.forEach((cat: any) => {
       cat.methods.forEach((m: any) => {
         if (m.basePokemon.toLowerCase() === targetName || m.targetPokemon.toLowerCase() === targetName) {
-          results.push({
-            categoryName: cat.name,
-            ...m
-          });
+          results.push({ categoryName: cat.name, ...m });
         }
       });
     });
     return results;
+  }, [sgData, statComparison]);
+
+  // Pre-evolutions from ROM
+  const preEvosFromRom = useMemo(() => {
+    const res: { baseDex: number; baseName: string; methodLabel: string }[] = [];
+    const allRom = romDetailsData as Record<string, any>;
+    Object.entries(allRom).forEach(([bDex, info]) => {
+      (info.evolutions || []).forEach((ev: any) => {
+        if (ev.targetDex === dexNumber) {
+          const bStat = (baseStatsData as any)[bDex];
+          res.push({
+            baseDex: parseInt(bDex, 10),
+            baseName: bStat?.name || `#${bDex}`,
+            methodLabel: ev.methodLabel,
+          });
+        }
+      });
+    });
+    return res;
+  }, [dexNumber]);
+
+  // Compatible TMs list resolved with moves_rom.json
+  const compatibleTms = useMemo(() => {
+    if (!romDetail?.tms) return [];
+    const tmsDef = (movesRomData as any).tms as { code: string; moveId: number }[];
+    const movesMap = (movesRomData as any).moves as Record<string, RomMoveInfo>;
+    return (romDetail.tms as number[])
+      .map((idx1Based) => {
+        const tmObj = tmsDef[idx1Based - 1];
+        if (!tmObj) return null;
+        const mv = movesMap[String(tmObj.moveId)];
+        return { code: tmObj.code, move: mv };
+      })
+      .filter(Boolean) as { code: string; move: RomMoveInfo }[];
+  }, [romDetail]);
+
+  // Highlight set of moves added/changed in PDF
+  const pdfAddedMovesSet = useMemo(() => {
+    const set = new Set<string>();
+    (sgData?.levelUpMoves || []).forEach((m) => {
+      if (m.move) set.add(m.move.toLowerCase().replace(/[^a-z0-9]/g, ''));
+    });
+    return set;
   }, [sgData]);
 
   useEffect(() => {
@@ -97,7 +172,7 @@ export const PokemonDetailPage: React.FC = () => {
     return () => { mounted = false; };
   }, [dexNumber]);
 
-  if (!sgData && !pokeApi && !loadingApi) {
+  if (!sgData && !romDetail && !pokeApi && !loadingApi) {
     return (
       <div className="p-12 text-center">
         <h2 className="text-xl font-bold text-white mb-2">Pokémon no encontrado</h2>
@@ -108,8 +183,9 @@ export const PokemonDetailPage: React.FC = () => {
     );
   }
 
-  const name = sgData?.name || pokeApi?.name || `Pokémon #${dexNumber}`;
+  const name = sgData?.name || statComparison?.name || pokeApi?.name || `Pokémon #${dexNumber}`;
   const typeChange = sgData?.typeChange as any;
+  const romTypes: string[] = romDetail?.types || [];
 
   const statLabels: Record<string, string> = {
     hp: 'PS',
@@ -177,13 +253,17 @@ export const PokemonDetailPage: React.FC = () => {
         {/* Core Info */}
         <div className="flex-1 flex flex-col gap-4 text-center md:text-left">
           <div>
-            <div className="flex items-center justify-center md:justify-start gap-2 mb-1">
+            <div className="flex items-center justify-center md:justify-start gap-2 mb-1 flex-wrap">
               <span className="text-sm font-mono font-bold text-amber-400">
                 #{String(dexNumber).padStart(3, '0')}
               </span>
-              {sgData && (
+              {sgData?.hasChanges ? (
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30">
-                  Modificado en Sacred Gold (Pág. {sgData.page})
+                  Modificado en Sacred Gold {sgData.page > 0 ? `(Pág. ${sgData.page})` : ''}
+                </span>
+              ) : (
+                <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700">
+                  Stats y Tipos Base HGSS
                 </span>
               )}
             </div>
@@ -193,10 +273,10 @@ export const PokemonDetailPage: React.FC = () => {
             </h1>
           </div>
 
-          {/* Types (Original vs Sacred Gold) */}
+          {/* Types (Exact ROM Types + Original comparison if changed) */}
           <div className="flex flex-col gap-1.5">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-              {typeChange ? 'Tipos (Modificación en Sacred Gold):' : 'Tipos:'}
+              {typeChange?.modified ? 'Tipos (Modificados en Sacred Gold):' : 'Tipos en Sacred Gold:'}
             </span>
             <div className="flex items-center justify-center md:justify-start gap-2 flex-wrap">
               {typeChange?.modified ? (
@@ -209,65 +289,94 @@ export const PokemonDetailPage: React.FC = () => {
                   </div>
                   <span className="text-amber-400 font-bold">→</span>
                   <div className="flex items-center gap-1">
-                    <span className="text-xs text-amber-400 font-semibold">Sacred Gold:</span>
-                    {typeChange.modified.map((t: string) => (
+                    {(romTypes.length ? romTypes : typeChange.modified).map((t: string) => (
                       <Badge key={t} label={t} variant="type" />
                     ))}
                   </div>
                 </>
               ) : (
-                pokeApi?.types.map((t) => (
-                  <Badge key={t} label={t} variant="type" />
-                )) || <Badge label="Normal" variant="type" />
+                romTypes.map((t) => <Badge key={t} label={t} variant="type" />)
               )}
             </div>
           </div>
 
-          {/* Abilities in Sacred Gold */}
-          {sgData?.abilities && sgData.abilities.length > 0 && (
-            <div className="flex flex-col gap-1">
+          {/* Abilities from ROM */}
+          {romDetail?.abilities && romDetail.abilities.length > 0 && (
+            <div className="flex flex-col gap-1.5">
               <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-                Habilidades Añadidas / Reemplazadas:
+                Habilidades en Sacred Gold:
               </span>
               <div className="flex items-center justify-center md:justify-start gap-2 flex-wrap">
-                {sgData.abilities.map((ab, idx) => (
-                  <span
-                    key={idx}
-                    className="px-3 py-1 rounded-xl text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30"
-                  >
-                    + {ab}
-                  </span>
-                ))}
+                {romDetail.abilities.map((ab: any, idx: number) => {
+                  const isAdded = sgData?.abilities?.some(
+                    (s) => s.toLowerCase().includes(ab.en.toLowerCase()) || ab.en.toLowerCase().includes(s.toLowerCase().split('(')[0].trim())
+                  );
+                  return (
+                    <span
+                      key={idx}
+                      className={`px-3 py-1 rounded-xl text-xs font-semibold border ${
+                        isAdded
+                          ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                          : 'bg-slate-950/70 text-slate-200 border-slate-800'
+                      }`}
+                    >
+                      {isAdded && '+ '}
+                      {ab.es} <span className="text-[10px] text-slate-400 font-mono">({ab.en})</span>
+                    </span>
+                  );
+                })}
               </div>
             </div>
           )}
 
-          {/* Physical Attributes from PokeAPI */}
-          {pokeApi && (
-            <div className="flex items-center justify-center md:justify-start gap-4 text-xs text-slate-400 pt-2 border-t border-slate-800">
-              <div>
-                <span className="text-slate-500">Altura:</span> <span className="text-slate-300 font-medium">{pokeApi.height} m</span>
-              </div>
-              <div>
-                <span className="text-slate-500">Peso:</span> <span className="text-slate-300 font-medium">{pokeApi.weight} kg</span>
-              </div>
-              {sgData?.baseExpChange && (
+          {/* Wild Held Items & Attributes */}
+          <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs text-slate-400 pt-2 border-t border-slate-800">
+            {romDetail && (
+              <>
                 <div>
-                  <span className="text-slate-500">Exp. Base:</span> <span className="text-amber-300 font-medium">{sgData.baseExpChange}</span>
+                  <span className="text-slate-500">Ratio Captura:</span>{' '}
+                  <span className="text-slate-200 font-mono font-semibold">{romDetail.catchRate}</span>
                 </div>
-              )}
+                <div>
+                  <span className="text-slate-500">Exp. Base:</span>{' '}
+                  <span className="text-amber-300 font-mono font-semibold">{romDetail.baseExp}</span>
+                </div>
+              </>
+            )}
+            {pokeApi && (
+              <>
+                <div>
+                  <span className="text-slate-500">Altura:</span> <span className="text-slate-300 font-medium">{pokeApi.height} m</span>
+                </div>
+                <div>
+                  <span className="text-slate-500">Peso:</span> <span className="text-slate-300 font-medium">{pokeApi.weight} kg</span>
+                </div>
+              </>
+            )}
+          </div>
+
+          {/* Wild Held Items Banner */}
+          {(romDetail?.wildHeldItems?.common || romDetail?.wildHeldItems?.rare) && (
+            <div className="p-2.5 rounded-xl bg-amber-500/10 border border-amber-500/25 flex items-center justify-center md:justify-start gap-2.5 text-xs">
+              <Package className="w-4 h-4 text-amber-400 shrink-0" />
+              <span className="text-slate-300">
+                <strong className="text-amber-300">Objeto salvaje equipado:</strong>{' '}
+                {romDetail.wildHeldItems.common && `50% ${romDetail.wildHeldItems.common}`}
+                {romDetail.wildHeldItems.common && romDetail.wildHeldItems.rare && ' • '}
+                {romDetail.wildHeldItems.rare && `5% ${romDetail.wildHeldItems.rare}`}
+              </span>
             </div>
           )}
         </div>
       </div>
 
-      {/* Side-by-side Stats Comparison Section (Original Gen 4 vs Sacred Gold) */}
+      {/* Side-by-side Stats Comparison Section */}
       <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-5 shadow-lg">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
           <div className="flex items-center gap-2">
             <Zap className="w-5 h-5 text-amber-400" />
             <h2 className="text-lg font-bold text-white tracking-tight">
-              Comparativa de Estadísticas Base: Original HGSS vs. Sacred Gold
+              Estadísticas Base: Original HGSS vs. ROM Sacred Gold
             </h2>
           </div>
           {statComparison?.hasStatChanges ? (
@@ -276,14 +385,13 @@ export const PokemonDetailPage: React.FC = () => {
             </span>
           ) : (
             <span className="px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-800 text-slate-400 self-start sm:self-auto">
-              Estadísticas Estándar HGSS
+              Estadísticas Estándar Gen 4
             </span>
           )}
         </div>
 
         {statComparison ? (
           <div className="flex flex-col gap-3">
-            {/* Table Header */}
             <div className="hidden sm:grid grid-cols-12 gap-2 text-xs font-bold text-slate-400 uppercase tracking-wider pb-2 border-b border-slate-800/60 px-3">
               <div className="col-span-3">Estadística</div>
               <div className="col-span-2 text-center">Original (HGSS)</div>
@@ -292,7 +400,6 @@ export const PokemonDetailPage: React.FC = () => {
               <div className="col-span-3 text-right">Comparativa Visual</div>
             </div>
 
-            {/* Stat Rows */}
             {['hp', 'attack', 'defense', 'spAtk', 'spDef', 'speed', 'total'].map((sKey) => {
               const origVal = statComparison.originalStats[sKey] || 0;
               const sgVal = statComparison.sacredGoldStats[sKey] || 0;
@@ -306,26 +413,23 @@ export const PokemonDetailPage: React.FC = () => {
                 <div
                   key={sKey}
                   className={`p-3 rounded-xl transition-all ${
-                    isTotal 
-                      ? 'bg-slate-950/90 border border-slate-700/80 font-bold mt-2' 
+                    isTotal
+                      ? 'bg-slate-950/90 border border-slate-700/80 font-bold mt-2'
                       : 'bg-slate-950/50 border border-slate-800/60 hover:border-slate-700'
                   }`}
                 >
                   <div className="grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
-                    {/* Stat Label */}
                     <div className="sm:col-span-3 flex items-center justify-between sm:justify-start gap-2">
                       <span className={`text-xs ${isTotal ? 'text-amber-400 font-extrabold' : 'text-slate-300 font-medium'}`}>
                         {statLabels[sKey]}
                       </span>
                     </div>
 
-                    {/* Original Value */}
                     <div className="sm:col-span-2 flex items-center justify-between sm:justify-center text-xs font-mono">
                       <span className="sm:hidden text-slate-500">Original:</span>
                       <span className="text-slate-400">{origVal}</span>
                     </div>
 
-                    {/* Sacred Gold Value */}
                     <div className="sm:col-span-2 flex items-center justify-between sm:justify-center text-xs font-mono">
                       <span className="sm:hidden text-slate-500">Sacred Gold:</span>
                       <span className={diff !== 0 ? 'text-amber-300 font-bold' : 'text-slate-200'}>
@@ -333,35 +437,26 @@ export const PokemonDetailPage: React.FC = () => {
                       </span>
                     </div>
 
-                    {/* Difference Pill */}
                     <div className="sm:col-span-2 flex items-center justify-between sm:justify-center text-xs font-mono">
                       <span className="sm:hidden text-slate-500">Diferencia:</span>
                       {diff > 0 ? (
                         <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
-                          <TrendingUp className="w-3 h-3" />
-                          +{diff}
+                          <TrendingUp className="w-3 h-3" />+{diff}
                         </span>
                       ) : diff < 0 ? (
                         <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-md text-[11px] font-bold bg-red-500/15 text-red-300 border border-red-500/30">
-                          <TrendingDown className="w-3 h-3" />
-                          {diff}
+                          <TrendingDown className="w-3 h-3" />{diff}
                         </span>
                       ) : (
                         <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-800 text-slate-400 border border-slate-700/60">
-                          <Minus className="w-3 h-3" />
-                          0
+                          <Minus className="w-3 h-3" />0
                         </span>
                       )}
                     </div>
 
-                    {/* Visual Comparison Bar */}
                     <div className="sm:col-span-3 flex flex-col gap-1 mt-1 sm:mt-0">
                       <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden flex">
-                        <div
-                          style={{ width: `${pctOrig}%` }}
-                          className="bg-slate-600 h-full rounded-full opacity-80"
-                          title={`Original: ${origVal}`}
-                        />
+                        <div style={{ width: `${pctOrig}%` }} className="bg-slate-600 h-full rounded-full opacity-80" title={`Original: ${origVal}`} />
                       </div>
                       <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden flex">
                         <div
@@ -379,47 +474,178 @@ export const PokemonDetailPage: React.FC = () => {
             })}
           </div>
         ) : (
-          <p className="text-xs text-slate-500">Cargando comparativa de estadísticas...</p>
+          <p className="text-xs text-slate-500">Datos no disponibles.</p>
         )}
       </div>
 
-      {/* Level-Up Moves Added in Sacred Gold */}
-      {sgData?.levelUpMoves && sgData.levelUpMoves.length > 0 && (
+      {/* Evolutions from ROM (+ Sacred Gold comparison) */}
+      {(preEvosFromRom.length > 0 || (romDetail?.evolutions && romDetail.evolutions.length > 0) || pdfEvolutionsFound.length > 0) && (
         <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
           <div className="flex items-center gap-2 pb-3 border-b border-slate-800">
-            <Swords className="w-4 h-4 text-amber-400" />
+            <GitFork className="w-4 h-4 text-amber-400" />
             <h2 className="text-base font-bold text-white tracking-tight">
-              Movimientos por Nivel Añadidos / Modificados ({sgData.levelUpMoves.length})
+              Cadena Evolutiva en Sacred Gold (ROM)
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
-            {sgData.levelUpMoves.map((mv, idx) => (
-              <div
-                key={idx}
-                className="flex items-center justify-between p-2.5 rounded-xl bg-slate-950/80 border border-slate-800/80"
-              >
-                <span className="font-medium text-sm text-slate-200">
-                  {mv.move || mv.raw}
+          <div className="flex flex-col gap-3">
+            {preEvosFromRom.map((pe, idx) => (
+              <div key={`pre-${idx}`} className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                <div className="flex items-center gap-3">
+                  <NavLink to={`/pokedex/${pe.baseDex}`} className="flex items-center gap-2 hover:opacity-80">
+                    <img src={getSpriteUrl(pe.baseDex)} alt={pe.baseName} className="w-10 h-10 object-contain" />
+                    <span className="font-bold text-sm text-slate-200">{pe.baseName}</span>
+                  </NavLink>
+                  <ArrowRight className="w-4 h-4 text-amber-400 shrink-0" />
+                  <div className="flex items-center gap-2">
+                    <img src={getSpriteUrl(dexNumber)} alt={name} className="w-10 h-10 object-contain" />
+                    <span className="font-bold text-sm text-amber-300">{name}</span>
+                  </div>
+                </div>
+                <span className="text-xs font-semibold px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 border border-slate-700">
+                  {pe.methodLabel}
                 </span>
-                {mv.level && (
-                  <span className="text-xs font-mono font-bold text-amber-400 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20">
-                    Nv. {mv.level}
-                  </span>
-                )}
+              </div>
+            ))}
+
+            {(romDetail?.evolutions || []).map((ev: any, idx: number) => (
+              <div key={`evo-${idx}`} className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+                <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-2">
+                    <img src={getSpriteUrl(dexNumber)} alt={name} className="w-10 h-10 object-contain" />
+                    <span className="font-bold text-sm text-slate-200">{name}</span>
+                  </div>
+                  <ArrowRight className="w-4 h-4 text-amber-400 shrink-0" />
+                  <NavLink to={`/pokedex/${ev.targetDex}`} className="flex items-center gap-2 hover:opacity-80">
+                    <img src={getSpriteUrl(ev.targetDex)} alt={ev.targetName} className="w-10 h-10 object-contain" />
+                    <span className="font-bold text-sm text-amber-300">{ev.targetName}</span>
+                  </NavLink>
+                </div>
+                <span className="text-xs font-semibold px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                  {ev.methodLabel}
+                </span>
               </div>
             ))}
           </div>
         </div>
       )}
 
-      {/* Sacred Gold Encounter Locations */}
+      {/* Full ROM Level-Up Learnset */}
+      {romDetail?.learnset && romDetail.learnset.length > 0 && (
+        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
+            <div className="flex items-center gap-2">
+              <Swords className="w-4 h-4 text-amber-400" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                Movimientos por Nivel Completos ({romDetail.learnset.length})
+              </h2>
+            </div>
+            {sgData && sgData.levelUpMoves.length > 0 && (
+              <span className="text-[11px] font-semibold text-emerald-300 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/30">
+                Verde = Añadido / modificado en Sacred Gold
+              </span>
+            )}
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            {romDetail.learnset.map(([lv, moveId]: [number, number], idx: number) => {
+              const mv = getRomMoveById(moveId);
+              if (!mv) return null;
+              const isAddedInSG = pdfAddedMovesSet.has(mv.nameEn.toLowerCase().replace(/[^a-z0-9]/g, ''));
+              const catInfo = CATEGORY_LABELS[mv.category] || CATEGORY_LABELS.Status;
+
+              return (
+                <div
+                  key={`${lv}-${moveId}-${idx}`}
+                  className={`flex items-center justify-between gap-2 p-2.5 rounded-xl border ${
+                    isAddedInSG
+                      ? 'bg-emerald-950/25 border-emerald-500/35'
+                      : 'bg-slate-950/75 border-slate-800/80'
+                  }`}
+                  title={mv.descriptionEs}
+                >
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <span className="text-xs font-mono font-bold text-amber-400 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 shrink-0 w-14 text-center">
+                      {lv === 0 || lv === 1 ? 'Nv. 1' : `Nv. ${lv}`}
+                    </span>
+                    <div className="min-w-0">
+                      <div className="font-semibold text-sm text-slate-100 truncate">
+                        {mv.nameEs}
+                      </div>
+                      <div className="text-[10px] font-mono text-slate-400 truncate">
+                        {mv.nameEn}
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-1.5 shrink-0">
+                    <Badge label={mv.type} variant="type" className="text-[9px] px-1.5 py-0" />
+                    <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border ${catInfo.color}`}>
+                      {catInfo.label}
+                    </span>
+                    <span className="text-[10px] font-mono text-slate-300 w-11 text-right">
+                      {mv.power > 0 ? `Pot ${mv.power}` : '—'}
+                    </span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* Full ROM TM / HM Compatibility */}
+      {compatibleTms.length > 0 && (
+        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+            <div className="flex items-center gap-2">
+              <Disc className="w-4 h-4 text-amber-400" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                Compatibilidad con MTs y MOs ({compatibleTms.length})
+              </h2>
+            </div>
+            <button
+              onClick={() => setShowTms(!showTms)}
+              className="text-xs font-semibold text-amber-400 hover:underline"
+            >
+              {showTms ? 'Contraer lista' : 'Mostrar todas las MTs/MOs'}
+            </button>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
+            {(showTms ? compatibleTms : compatibleTms.slice(0, 12)).map(({ code, move }) => (
+              <div
+                key={code}
+                className="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-950/75 border border-slate-800/80 text-xs"
+                title={move?.descriptionEs}
+              >
+                <div className="flex items-center gap-2 min-w-0">
+                  <span className="font-mono font-bold text-amber-400 shrink-0">{code}</span>
+                  <span className="text-slate-200 font-medium truncate">{move?.nameEs}</span>
+                </div>
+                {move && <Badge label={move.type} variant="type" className="text-[8px] px-1.5 py-0 shrink-0" />}
+              </div>
+            ))}
+          </div>
+
+          {!showTms && compatibleTms.length > 12 && (
+            <button
+              onClick={() => setShowTms(true)}
+              className="text-xs text-slate-400 hover:text-amber-400 self-center pt-1"
+            >
+              Ver las {compatibleTms.length - 12} MTs/MOs restantes...
+            </button>
+          )}
+        </div>
+      )}
+
+      {/* Sacred Gold Encounter Locations (including Headbutt + Exact Levels!) */}
       <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
         <div className="flex items-center justify-between pb-3 border-b border-slate-800">
           <div className="flex items-center gap-2">
             <MapPin className="w-4 h-4 text-amber-400" />
             <h2 className="text-base font-bold text-white tracking-tight">
-              Ubicaciones de Encuentro en Sacred Gold ({locationsFound.length})
+              Ubicaciones de Captura en Sacred Gold ({locationsFound.length})
             </h2>
           </div>
           <NavLink to="/locations" className="text-xs text-amber-400 hover:underline">
@@ -429,18 +655,24 @@ export const PokemonDetailPage: React.FC = () => {
 
         {locationsFound.length === 0 ? (
           <p className="text-xs text-slate-500">
-            No se encontraron encuentros salvajes directos documentados en las rutas principales (puede obtenerse por evolución, evento especial o intercambio in-game).
+            No se encontraron encuentros salvajes directos en rutas o árboles (se obtiene por evolución, regalo o evento especial).
           </p>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {locationsFound.map((loc, idx) => (
-              <div
+              <NavLink
                 key={idx}
-                className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 flex items-center justify-between gap-3"
+                to={`/locations#${loc.areaId}`}
+                className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-500/40 transition-colors flex items-center justify-between gap-3"
               >
                 <div>
-                  <h4 className="font-bold text-sm text-slate-200">{loc.areaName}</h4>
-                  <span className="text-xs text-slate-400 mt-0.5 block">{loc.method}</span>
+                  <h4 className="font-bold text-sm text-slate-200 flex items-center gap-1.5">
+                    {loc.method.includes('Cabezazo') && <TreePine className="w-3.5 h-3.5 text-emerald-400 shrink-0" />}
+                    <span>{loc.areaName}</span>
+                  </h4>
+                  <span className="text-xs text-slate-400 mt-0.5 block">
+                    {loc.method} {loc.levels && <strong className="text-amber-400 font-mono">• {loc.levels}</strong>}
+                  </span>
                 </div>
                 <div className="text-right shrink-0">
                   <span className="px-2 py-1 rounded-md text-xs font-bold font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
@@ -448,60 +680,11 @@ export const PokemonDetailPage: React.FC = () => {
                   </span>
                   <span className="text-[10px] text-slate-500 block mt-1">{loc.region}</span>
                 </div>
-              </div>
+              </NavLink>
             ))}
           </div>
         )}
       </div>
-
-      {/* Evolution Methods in Sacred Gold */}
-      {evolutionsFound.length > 0 && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
-          <div className="flex items-center gap-2 pb-3 border-b border-slate-800">
-            <GitFork className="w-4 h-4 text-amber-400" />
-            <h2 className="text-base font-bold text-white tracking-tight">
-              Línea Evolutiva en Sacred Gold
-            </h2>
-          </div>
-
-          <div className="flex flex-col gap-3">
-            {evolutionsFound.map((ev, idx) => {
-              const baseDex = getPokemonDexNumber(ev.basePokemon);
-              const targetDex = getPokemonDexNumber(ev.targetPokemon);
-
-              return (
-                <div
-                  key={idx}
-                  className="p-4 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
-                >
-                  <div className="flex items-center gap-3">
-                    <NavLink to={`/pokedex/${baseDex}`} className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-                      <img src={getSpriteUrl(baseDex)} alt={ev.basePokemon} className="w-10 h-10 object-contain" />
-                      <span className="font-bold text-sm text-slate-200">{ev.basePokemon}</span>
-                    </NavLink>
-
-                    <ArrowRight className="w-4 h-4 text-amber-400 shrink-0" />
-
-                    <NavLink to={`/pokedex/${targetDex}`} className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-                      <img src={getSpriteUrl(targetDex)} alt={ev.targetPokemon} className="w-10 h-10 object-contain" />
-                      <span className="font-bold text-sm text-amber-300">{ev.targetPokemon}</span>
-                    </NavLink>
-                  </div>
-
-                  <div className="text-right self-stretch sm:self-auto">
-                    <span className="text-xs font-semibold px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 border border-amber-500/30 inline-block">
-                      {ev.newMethod}
-                    </span>
-                    <span className="text-[11px] text-slate-500 block mt-1">
-                      Original: {ev.originalMethod}
-                    </span>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      )}
     </div>
   );
 };

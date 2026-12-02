@@ -24,9 +24,9 @@ export const HomePage: React.FC = () => {
     {
       to: '/gyms',
       title: 'Gimnasios & Level Caps',
-      description: 'Líderes de Johto y Kanto, Alto Mando, Lance y Rojo con sus equipos, ataques y límites de nivel oficiales.',
+      description: 'Líderes de Johto y Kanto, Alto Mando, Team Rocket, Máximo, Cintia y las 16 Revanchas del Dojo con habilidades e IVs de la ROM.',
       icon: Swords,
-      stat: '32 Combates',
+      stat: '68 Combates',
       color: 'from-amber-500/20 to-orange-500/20',
       border: 'border-amber-500/30',
       iconColor: 'text-amber-400'
@@ -34,9 +34,9 @@ export const HomePage: React.FC = () => {
     {
       to: '/pokedex',
       title: 'Pokédex & Cambios',
-      description: '433 Pokémon con cambios de estadísticas, nuevos tipos elementales, habilidades ocultas y movimientos ampliados.',
+      description: 'Los 493 Pokémon completos con estadísticas reales de la ROM, learnsets nivel a nivel, compatibilidad MT/MO y objetos salvajes.',
       icon: BookOpen,
-      stat: '433 Modificados',
+      stat: '493 Pokémon',
       color: 'from-blue-500/20 to-cyan-500/20',
       border: 'border-blue-500/30',
       iconColor: 'text-blue-400'
@@ -44,9 +44,9 @@ export const HomePage: React.FC = () => {
     {
       to: '/locations',
       title: 'Ubicaciones & Hábitats',
-      description: 'Guía de encuentros salvajes en 127 áreas de Johto y Kanto con probabilidades exactas y horarios.',
+      description: '125 zonas con niveles exactos por especie, árboles de Cabezazo (Headbutt) y simulador interactivo de Trucos de Repelente.',
       icon: MapPin,
-      stat: '127 Zonas',
+      stat: '125 Zonas + Repel',
       color: 'from-emerald-500/20 to-teal-500/20',
       border: 'border-emerald-500/30',
       iconColor: 'text-emerald-400'

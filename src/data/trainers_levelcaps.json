@@ -19,7 +19,9 @@
           "Quick attack",
           "growl"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Madrugar",
+        "iv": 6
       },
       {
         "species": "Farfetch’d",
@@ -31,7 +33,9 @@
           "Fury attack",
           "Poison Jab"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Afortunado / Foco Interno",
+        "iv": 6
       },
       {
         "species": "Chatot",
@@ -43,7 +47,9 @@
           "Agility",
           "Roost"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Tumbos",
+        "iv": 6
       },
       {
         "species": "Swablu",
@@ -55,7 +61,9 @@
           "Mirror Move",
           "SolarBeam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cura Natural",
+        "iv": 6
       },
       {
         "species": "Murkrow",
@@ -67,7 +75,9 @@
           "Haze",
           "Faint attack"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Afortunado",
+        "iv": 6
       },
       {
         "species": "Pidgeotto",
@@ -79,9 +89,12 @@
           "Tackle",
           "Mud-Slap"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Tumbos",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 20
   },
   {
     "id": "bugsy",
@@ -103,7 +116,9 @@
           "Confusion",
           "Air Cutter"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Ojocompuesto / Cromolente",
+        "iv": 24
       },
       {
         "species": "Beedrill",
@@ -115,7 +130,9 @@
           "Sludge Bomb",
           "Cut"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Enjambre / Francotirad.",
+        "iv": 24
       },
       {
         "species": "Pinsir",
@@ -127,7 +144,9 @@
           "Knock Off",
           "Bind"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Rompemoldes",
+        "iv": 24
       },
       {
         "species": "Yanma",
@@ -139,7 +158,9 @@
           "Air Cutter",
           "AncientPower"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Impulso / Ojocompuesto",
+        "iv": 24
       },
       {
         "species": "Heracross",
@@ -151,7 +172,9 @@
           "Bug Bite",
           "Rain Dance"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Enjambre / Agallas",
+        "iv": 24
       },
       {
         "species": "Scyther",
@@ -163,9 +186,12 @@
           "Quick Attack",
           "Swords Dance"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Experto",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 21
   },
   {
     "id": "whitney",
@@ -187,7 +213,9 @@
           "Body Slam",
           "Attract"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Ritmo Propio / Aclimatación",
+        "iv": 31
       },
       {
         "species": "Lopunny",
@@ -199,7 +227,9 @@
           "Agility",
           "Dizzy Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Flexibilidad / Zoquete",
+        "iv": 31
       },
       {
         "species": "Wigglytuff",
@@ -211,7 +241,9 @@
           "Psychic",
           "Attract"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Gran Encanto / Insonorizar",
+        "iv": 31
       },
       {
         "species": "Stantler",
@@ -223,7 +255,9 @@
           "Zen Headbutt",
           "Attract"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación / Cacheo",
+        "iv": 31
       },
       {
         "species": "Clefable",
@@ -235,7 +269,9 @@
           "Charge Beam",
           "Attract"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Miltank",
@@ -247,9 +283,12 @@
           "Rollout",
           "Attract"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intrépido",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 30
   },
   {
     "id": "lyra-battle-1",
@@ -271,7 +310,9 @@
           "Aerial Ace",
           "Thunder"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Punto Tóxico / Rivalidad",
+        "iv": 31
       },
       {
         "species": "Marill",
@@ -283,7 +324,9 @@
           "Blizzard",
           "Focus Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sebo / Potencia",
+        "iv": 31
       },
       {
         "species": "Roselia",
@@ -295,7 +338,9 @@
           "Grass Knot",
           "Stun Spore"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cura Natural / Punto Tóxico",
+        "iv": 31
       },
       {
         "species": "Ninetales",
@@ -307,9 +352,12 @@
           "Confuse Ray",
           "Ominous Wind"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Absor. Fuego / Sequía",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 11
   },
   {
     "id": "ethan-battle-1",
@@ -331,7 +379,9 @@
           "Peck",
           "Thunder"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Punto Tóxico / Rivalidad",
+        "iv": 31
       },
       {
         "species": "Marill",
@@ -343,7 +393,9 @@
           "Blizzard",
           "Focus Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sebo / Potencia",
+        "iv": 31
       },
       {
         "species": "Tangela",
@@ -355,7 +407,9 @@
           "Grass Knot",
           "SolarBeam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Clorofila / Defensa Hoja",
+        "iv": 31
       },
       {
         "species": "Arcanine",
@@ -367,9 +421,12 @@
           "Roar",
           "Iron Head"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación / Absor. Fuego",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 19
   },
   {
     "id": "morty",
@@ -391,7 +448,9 @@
           "Will-O-Wisp",
           "Shadow Sneak"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Shuppet",
@@ -403,7 +462,9 @@
           "Swagger",
           "Embargo"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Cacheo",
+        "iv": 31
       },
       {
         "species": "Haunter",
@@ -415,7 +476,9 @@
           "Dream Eater",
           "Mean Look"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Misdreavus",
@@ -427,7 +490,9 @@
           "Will-O-Wisp",
           "Mean Look"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Sableye",
@@ -439,7 +504,9 @@
           "Torment",
           "Aerial Ace"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Impasible / Rezagado",
+        "iv": 31
       },
       {
         "species": "Gengar",
@@ -451,9 +518,12 @@
           "Thunderbolt",
           "Giga Drain"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 31
   },
   {
     "id": "eusine",
@@ -475,7 +545,9 @@
           "Focus Blast",
           "Nasty Plot"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Alerta",
+        "iv": 31
       },
       {
         "species": "Rotom",
@@ -487,7 +559,9 @@
           "Will-O-Wisp",
           "Double Team"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Electrode",
@@ -499,7 +573,9 @@
           "Thunder",
           "Explosion"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Resquicio / Elec. Estát.",
+        "iv": 31
       },
       {
         "species": "Jumpluff",
@@ -511,9 +587,12 @@
           "Reflect",
           "Aerial Ace"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Clorofila / Defensa Hoja",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 498
   },
   {
     "id": "chuck",
@@ -535,7 +614,9 @@
           "ThunderPunch",
           "Rock Slide"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Irascible",
+        "iv": 31
       },
       {
         "species": "Breloom",
@@ -547,7 +628,9 @@
           "Bullet Seed",
           "Focus Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Experto / Antídoto",
+        "iv": 31
       },
       {
         "species": "Hitmonlee",
@@ -559,7 +642,9 @@
           "Bounce",
           "Hi Jump Kick"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Audaz",
+        "iv": 31
       },
       {
         "species": "Hitmonchan",
@@ -571,7 +656,9 @@
           "Fire Punch",
           "Ice Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Puño Férreo",
+        "iv": 31
       },
       {
         "species": "Hariyama",
@@ -583,7 +670,9 @@
           "Cross Chop",
           "Earthquake"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sebo",
+        "iv": 31
       },
       {
         "species": "Poliwrath",
@@ -595,9 +684,12 @@
           "Surf",
           "Ice Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Absor. Agua / Humedad",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 34
   },
   {
     "id": "jasmine",
@@ -619,7 +711,9 @@
           "Psychic",
           "Bullet Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cuerpo Puro / Puño Férreo",
+        "iv": 31
       },
       {
         "species": "Magneton",
@@ -631,7 +725,9 @@
           "Magnet Rise",
           "Thunder Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Imán / Robustez",
+        "iv": 31
       },
       {
         "species": "Forretress",
@@ -643,7 +739,9 @@
           "Explosion",
           "Bug Bite"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Robustez",
+        "iv": 31
       },
       {
         "species": "Skarmory",
@@ -655,7 +753,9 @@
           "Toxic",
           "Protect"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cabeza Roca",
+        "iv": 31
       },
       {
         "species": "Bronzong",
@@ -667,7 +767,9 @@
           "Psychic",
           "Gyro Ball"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación / Ignífugo",
+        "iv": 31
       },
       {
         "species": "Steelix",
@@ -679,9 +781,12 @@
           "Stone Edge",
           "Screech"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cabeza Roca / Robustez",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 33
   },
   {
     "id": "pryce",
@@ -703,7 +808,9 @@
           "Focus Blast",
           "Ice Shard"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Nevada / Insonorizar",
+        "iv": 31
       },
       {
         "species": "Dewgong",
@@ -715,7 +822,9 @@
           "Surf",
           "Rest"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sebo / Hidratación",
+        "iv": 31
       },
       {
         "species": "Lapras",
@@ -727,7 +836,9 @@
           "Thunderbolt",
           "Whirlpool"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Absor. Agua / Caparazón",
+        "iv": 31
       },
       {
         "species": "Froslass",
@@ -739,7 +850,9 @@
           "Thunderbolt",
           "Ice Shard"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Glalie",
@@ -751,7 +864,9 @@
           "Explosion",
           "Blizzard"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Mamoswine",
@@ -763,9 +878,12 @@
           "Superpower",
           "Ice Shard"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Manto Níveo",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 32
   },
   {
     "id": "underground-rival-if-player-choose-cyndaquil",
@@ -787,7 +905,9 @@
           "Protect",
           "Roost"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31
       },
       {
         "species": "Magmar",
@@ -799,7 +919,9 @@
           "Psychic",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cuerpo Llama / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Elactabuzz",
@@ -811,7 +933,9 @@
           "Psychic",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Elec. Estát. / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Gengar",
@@ -823,7 +947,9 @@
           "Thunder",
           "Hypnosis"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Alakazam",
@@ -835,7 +961,9 @@
           "Energy Ball",
           "Thunder Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Feraligatr",
@@ -847,9 +975,12 @@
           "Ice Fang",
           "Swords Dance"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Torrente / Intimidación",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 271
   },
   {
     "id": "underground-rival-if-player-choose-chikorita",
@@ -871,7 +1002,9 @@
           "Protect",
           "Roost"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31
       },
       {
         "species": "Seadra",
@@ -883,7 +1016,9 @@
           "Ice Beam",
           "DragonBreath"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Elec. Estát. / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Elactabuzz",
@@ -895,7 +1030,9 @@
           "Psychic",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Punto Tóxico / Francotirad.",
+        "iv": 31
       },
       {
         "species": "Gengar",
@@ -907,7 +1044,9 @@
           "Thunder",
           "Hypnosis"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Alakazam",
@@ -919,7 +1058,9 @@
           "Energy Ball",
           "Thunder Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Typhlosion",
@@ -931,9 +1072,12 @@
           "Rock Slide",
           "Shadow Claw"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Mar Llamas / Absor. Fuego",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 289
   },
   {
     "id": "underground-rival-if-player-choose-totodile",
@@ -955,7 +1099,9 @@
           "Protect",
           "Roost"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31
       },
       {
         "species": "Seadra",
@@ -967,7 +1113,9 @@
           "Ice Beam",
           "DragonBreath"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cuerpo Llama / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Magmar",
@@ -979,7 +1127,9 @@
           "Focus Blast",
           "Psychic"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Punto Tóxico / Francotirad.",
+        "iv": 31
       },
       {
         "species": "Gengar",
@@ -991,7 +1141,9 @@
           "Thunder",
           "Hypnosis"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Alakazam",
@@ -1003,7 +1155,9 @@
           "Energy Ball",
           "Thunder Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Meganium",
@@ -1015,9 +1169,12 @@
           "Swords Dance",
           "Body Slam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Espesura",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 288
   },
   {
     "id": "proton-radio-tower",
@@ -1039,7 +1196,9 @@
           "Explosion",
           "Protect"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Resquicio / Elec. Estát.",
+        "iv": 31
       },
       {
         "species": "Weezing",
@@ -1051,7 +1210,9 @@
           "Psybeam",
           "Will-O-Wisp"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Cacturne",
@@ -1063,7 +1224,9 @@
           "Focus Blast",
           "ThunderPunch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Velo Arena / Absor. Agua",
+        "iv": 31
       },
       {
         "species": "Tauros",
@@ -1075,7 +1238,9 @@
           "Earthquake",
           "Payback"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación / Irascible",
+        "iv": 31
       },
       {
         "species": "Camerupt",
@@ -1087,7 +1252,9 @@
           "Protect",
           "Stone Edge"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Irascible / Roca Sólida",
+        "iv": 31
       },
       {
         "species": "Crobat",
@@ -1099,9 +1266,12 @@
           "Heat Wave",
           "X-Scissor"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Foco Interno / Anticipación",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 706
   },
   {
     "id": "clair",
@@ -1123,7 +1293,9 @@
           "Fire Blast",
           "Dragon Pulse"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Mudar / Escama Esp.",
+        "iv": 31
       },
       {
         "species": "Gyarados",
@@ -1135,7 +1307,9 @@
           "Waterfall",
           "Earthquake"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación",
+        "iv": 31
       },
       {
         "species": "Dragonair",
@@ -1147,7 +1321,9 @@
           "Outrage",
           "Dragon Pulse"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Mudar / Escama Esp.",
+        "iv": 31
       },
       {
         "species": "Salamence",
@@ -1159,7 +1335,9 @@
           "Fire Blast",
           "Dragon Pulse"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación",
+        "iv": 31
       },
       {
         "species": "Altaria",
@@ -1171,7 +1349,9 @@
           "Flamethrower",
           "Dragon Pulse"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cura Natural / Aclimatación",
+        "iv": 31
       },
       {
         "species": "Kingdra",
@@ -1183,9 +1363,12 @@
           "Swagger",
           "Dragon Pulse"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Francotirad.",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 35
   },
   {
     "id": "victory-road-rival-if-player-choose-cyndaquil",
@@ -1207,7 +1390,9 @@
           "Nasty Plot",
           "Heat Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31
       },
       {
         "species": "Magmortar",
@@ -1219,7 +1404,9 @@
           "Thunderbolt",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Electrivire",
@@ -1231,7 +1418,9 @@
           "Earthquake",
           "Light Screen"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Gengar",
@@ -1243,7 +1432,9 @@
           "Destiny Bond",
           "Energy Ball"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Electromotor / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Alakazam",
@@ -1255,7 +1446,9 @@
           "Energy Ball",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cuerpo Llama / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Feraligatr",
@@ -1267,9 +1460,12 @@
           "Ice Fang",
           "Earthquake"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Torrente / Intimidación",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 272
   },
   {
     "id": "victory-road-rival-if-player-choose-chikorita",
@@ -1291,7 +1487,9 @@
           "Nasty Plot",
           "Heat Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31
       },
       {
         "species": "Kingdra",
@@ -1303,7 +1501,9 @@
           "Dragon Pulse",
           "Ice Beam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Electrivire",
@@ -1315,7 +1515,9 @@
           "Earthquake",
           "Light Screen"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Gengar",
@@ -1327,7 +1529,9 @@
           "Destiny Bond",
           "Energy Ball"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Electromotor / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Alakazam",
@@ -1339,7 +1543,9 @@
           "Energy Ball",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Nado Rápido / Francotirad.",
+        "iv": 31
       },
       {
         "species": "Typhlosion",
@@ -1351,9 +1557,12 @@
           "ThunderPunch",
           "Low Kick"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Mar Llamas / Absor. Fuego",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 268
   },
   {
     "id": "victory-road-rival-if-player-choose-totodile",
@@ -1375,7 +1584,9 @@
           "Nasty Plot",
           "Heat Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31
       },
       {
         "species": "Magmortar",
@@ -1387,7 +1598,9 @@
           "Thunderbolt",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Kingdra",
@@ -1399,7 +1612,9 @@
           "Dragon Pulse",
           "Ice Beam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Gengar",
@@ -1411,7 +1626,9 @@
           "Destiny Bond",
           "Energy Ball"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Nado Rápido / Francotirad.",
+        "iv": 31
       },
       {
         "species": "Alakazam",
@@ -1423,7 +1640,9 @@
           "Energy Ball",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cuerpo Llama / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Meganium",
@@ -1435,9 +1654,12 @@
           "Seed Bomb",
           "Earthquake"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Espesura",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 264
   },
   {
     "id": "will",
@@ -1459,7 +1681,9 @@
           "Focus Blast",
           "Lovely Kiss"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Piel Seca / Filtro",
+        "iv": 31
       },
       {
         "species": "Lunatone",
@@ -1471,7 +1695,9 @@
           "Earth Power",
           "Charge Beam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Gardevoir",
@@ -1483,7 +1709,9 @@
           "Thunderbolt",
           "Hypnosis"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Rastro",
+        "iv": 31
       },
       {
         "species": "Slowbro",
@@ -1495,7 +1723,9 @@
           "Flamethrower",
           "Psychic"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Despiste / Ritmo Propio",
+        "iv": 31
       },
       {
         "species": "Solrock",
@@ -1507,7 +1737,9 @@
           "Embargo",
           "Earthquake"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Xatu",
@@ -1519,9 +1751,12 @@
           "Psychic",
           "Thunder Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Madrugar",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 245
   },
   {
     "id": "koga",
@@ -1543,7 +1778,9 @@
           "Sleep Powder",
           "Giga Drain"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Antídoto / Cromolente",
+        "iv": 31
       },
       {
         "species": "Weezing",
@@ -1555,7 +1792,9 @@
           "Protect",
           "Thunder"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Muk",
@@ -1567,7 +1806,9 @@
           "Gunk Shot",
           "Rock slide"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Hedor / Viscosidad",
+        "iv": 31
       },
       {
         "species": "Tentacruel",
@@ -1579,7 +1820,9 @@
           "Waterfall",
           "Protect"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cuerpo Puro / Lodo Líquido",
+        "iv": 31
       },
       {
         "species": "Toxicroak",
@@ -1591,7 +1834,9 @@
           "Earthquake",
           "Sucker Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Anticipación / Piel Seca",
+        "iv": 31
       },
       {
         "species": "Crobat",
@@ -1603,9 +1848,12 @@
           "Heat Wave",
           "X-Scissor"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Foco Interno / Anticipación",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 247
   },
   {
     "id": "bruno",
@@ -1627,7 +1875,9 @@
           "Hi Jump Kick",
           "Sucker Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación / Experto",
+        "iv": 31
       },
       {
         "species": "Hitmontop",
@@ -1639,7 +1889,9 @@
           "Hi Jump Kick",
           "Stone Edge"
         ],
-        "notes": "Documentado como Hitmontop en el archivo original, aunque su moveset (Blaze Kick, Hi Jump Kick, Stone Edge) corresponde a Hitmonlee."
+        "notes": "Documentado como Hitmontop en el archivo original, aunque su moveset (Blaze Kick, Hi Jump Kick, Stone Edge) corresponde a Hitmonlee.",
+        "ability": "Flexibilidad / Audaz",
+        "iv": 31
       },
       {
         "species": "Hariyama",
@@ -1651,7 +1903,9 @@
           "ThunderPunch",
           "Payback"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sebo / Agallas",
+        "iv": 31
       },
       {
         "species": "Lucario",
@@ -1663,7 +1917,9 @@
           "Psychic",
           "ExtremeSpeed"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Impasible / Foco Interno",
+        "iv": 31
       },
       {
         "species": "Hitmonchan",
@@ -1675,7 +1931,9 @@
           "Hi Jump Kick",
           "ThunderPunch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Vista Lince / Puño Férreo",
+        "iv": 31
       },
       {
         "species": "Machamp",
@@ -1687,9 +1945,12 @@
           "ThunderPunch",
           "Bullet Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Agallas / Indefenso",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 418
   },
   {
     "id": "karen",
@@ -1711,7 +1972,9 @@
           "Sucker Punch",
           "Fire Fang"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación / Pies Rápidos",
+        "iv": 31
       },
       {
         "species": "Spiritomb",
@@ -1723,7 +1986,9 @@
           "Nasty Plot",
           "Silver Wind"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Presión",
+        "iv": 31
       },
       {
         "species": "Honchkrow",
@@ -1735,7 +2000,9 @@
           "Sucker Punch",
           "Brave Bird"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31
       },
       {
         "species": "Umbreon",
@@ -1747,7 +2014,9 @@
           "Protect",
           "Toxic"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Absol",
@@ -1759,7 +2028,9 @@
           "Megahorn",
           "Thunder Wave"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Presión / Afortunado",
+        "iv": 31
       },
       {
         "species": "Houndoom",
@@ -1771,9 +2042,12 @@
           "Nasty Plot",
           "Will-O-Wisp"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación / Absor. Fuego",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 246
   },
   {
     "id": "lance",
@@ -1795,7 +2069,9 @@
           "Stone Edge",
           "Payback"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación",
+        "iv": 31
       },
       {
         "species": "Garchomp",
@@ -1807,7 +2083,9 @@
           "Fire Fang",
           "Aerial ace"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Velo Arena",
+        "iv": 31
       },
       {
         "species": "Aerodactyl",
@@ -1819,7 +2097,9 @@
           "Aerial Ace",
           "Torment"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cabeza Roca / Presión",
+        "iv": 31
       },
       {
         "species": "Dragonite",
@@ -1831,7 +2111,9 @@
           "Fire Blast",
           "Blizzard"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Foco Interno / Escama Esp.",
+        "iv": 31
       },
       {
         "species": "Charizard",
@@ -1843,7 +2125,9 @@
           "Aerial Ace",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Mar Llamas / Poder Solar",
+        "iv": 31
       },
       {
         "species": "Dragonite",
@@ -1855,9 +2139,12 @@
           "Earthquake",
           "Roost"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Foco Interno / Escama Esp.",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 244
   },
   {
     "id": "brock",
@@ -1879,7 +2166,9 @@
           "Toxic",
           "Earth Power"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Caparazón",
+        "iv": 31
       },
       {
         "species": "Relicanth",
@@ -1891,7 +2180,9 @@
           "Earthquake",
           "Double-Edge"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cabeza Roca",
+        "iv": 31
       },
       {
         "species": "Kabutops",
@@ -1903,7 +2194,9 @@
           "Stone Edge",
           "Aqua Jet"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Armad. Bat.",
+        "iv": 31
       },
       {
         "species": "Golem",
@@ -1915,7 +2208,9 @@
           "Sucker Punch",
           "Explosion"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Robustez",
+        "iv": 31
       },
       {
         "species": "Sudowoodo",
@@ -1927,7 +2222,9 @@
           "Low Kick",
           "Explosion"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cabeza Roca",
+        "iv": 31
       },
       {
         "species": "Onix",
@@ -1939,9 +2236,12 @@
           "Stone Edge",
           "Explosion"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Robustez",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 253
   },
   {
     "id": "misty",
@@ -1963,7 +2263,9 @@
           "Encore",
           "Ice Beam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Llovizna",
+        "iv": 31
       },
       {
         "species": "Lapras",
@@ -1975,7 +2277,9 @@
           "Thunder",
           "Rain Dance"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Absor. Agua / Caparazón",
+        "iv": 31
       },
       {
         "species": "Lanturn",
@@ -1987,7 +2291,9 @@
           "Signal Beam",
           "Surf"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Absor. Elec.",
+        "iv": 31
       },
       {
         "species": "Golduck",
@@ -1999,7 +2305,9 @@
           "Toxic",
           "Ice Beam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Humedad",
+        "iv": 31
       },
       {
         "species": "Vaporeon",
@@ -2011,7 +2319,9 @@
           "Attract",
           "Surf"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Absor. Agua / Hidratación",
+        "iv": 31
       },
       {
         "species": "Starmie",
@@ -2023,9 +2333,12 @@
           "Ice Beam",
           "Psychic"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cura Natural",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 254
   },
   {
     "id": "lt-surge",
@@ -2047,7 +2360,9 @@
           "Mirror Coat",
           "Zap Cannon"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Imán / Robustez",
+        "iv": 31
       },
       {
         "species": "Electrode",
@@ -2059,7 +2374,9 @@
           "Thunderbolt",
           "Hidden Power (probably grass)"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Elec. Estát.",
+        "iv": 30
       },
       {
         "species": "Ampharos",
@@ -2071,7 +2388,9 @@
           "Fire Punch",
           "Signal Beam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Elec. Estát.",
+        "iv": 31
       },
       {
         "species": "Electrivire",
@@ -2083,7 +2402,9 @@
           "Earthquake",
           "Cross Chop"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Electromotor / Espír. Vital",
+        "iv": 31
       },
       {
         "species": "Jolteon",
@@ -2095,7 +2416,9 @@
           "Thunder Wave",
           "Swagger"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Absor. Elec. / Pies Rápidos",
+        "iv": 31
       },
       {
         "species": "Raichu",
@@ -2107,9 +2430,12 @@
           "Focus Blast",
           "Nasty Plot"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Elec. Estát. / Pararrayos",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 255
   },
   {
     "id": "erika",
@@ -2131,7 +2457,9 @@
           "Sunny Day",
           "Giga Drain"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Clorofila",
+        "iv": 31
       },
       {
         "species": "Meganium",
@@ -2143,7 +2471,9 @@
           "SolarBeam",
           "Toxic"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Espesura",
+        "iv": 31
       },
       {
         "species": "Victreebel",
@@ -2155,7 +2485,9 @@
           "Sludge Bomb",
           "Weather Ball"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Clorofila",
+        "iv": 31
       },
       {
         "species": "Bellosom",
@@ -2167,7 +2499,9 @@
           "Teeter Dance",
           "Flash"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Clorofila",
+        "iv": 31
       },
       {
         "species": "Leafon",
@@ -2179,7 +2513,9 @@
           "X-Scissor",
           "Aerial Ace"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Defensa Hoja / Clorofila",
+        "iv": 31
       },
       {
         "species": "Tangrowth",
@@ -2191,9 +2527,12 @@
           "Focus Blast",
           "Sleep Powder"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Clorofila",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 256
   },
   {
     "id": "janine",
@@ -2215,7 +2554,9 @@
           "Spider Web",
           "Baton Pass"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Francotirad.",
+        "iv": 31
       },
       {
         "species": "Weezing",
@@ -2227,7 +2568,9 @@
           "Will-O-Wisp",
           "Pain Split"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Levitación",
+        "iv": 31
       },
       {
         "species": "Toxicroak",
@@ -2239,7 +2582,9 @@
           "Stone Edge",
           "Sucker Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Piel Seca",
+        "iv": 31
       },
       {
         "species": "Qwilfish",
@@ -2251,7 +2596,9 @@
           "Thunder Wave",
           "Aqua Jet"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación",
+        "iv": 31
       },
       {
         "species": "Drapion",
@@ -2263,7 +2610,9 @@
           "Crunch",
           "Aqua Tail"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Francotirad.",
+        "iv": 31
       },
       {
         "species": "Venomoth",
@@ -2275,9 +2624,12 @@
           "Sleep Powder",
           "Giga Drain"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cromolente",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 257
   },
   {
     "id": "sabrina",
@@ -2299,7 +2651,9 @@
           "Psycho Cut",
           "Skill Swap"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Impasible",
+        "iv": 31
       },
       {
         "species": "Medicham",
@@ -2311,7 +2665,9 @@
           "Fake Out",
           "Bullet Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Energía Pura",
+        "iv": 31
       },
       {
         "species": "Mr. Mime",
@@ -2323,7 +2679,9 @@
           "Thunderbolt",
           "Focus Blast"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Filtro",
+        "iv": 31
       },
       {
         "species": "Hypno",
@@ -2335,7 +2693,9 @@
           "Grass Knot",
           "Baton Pass"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Insomnio",
+        "iv": 31
       },
       {
         "species": "Wobbuffet",
@@ -2347,7 +2707,9 @@
           "Mirror Coat",
           "Safequard"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sombratrampa",
+        "iv": 31
       },
       {
         "species": "Alakazam",
@@ -2359,9 +2721,12 @@
           "Focus Blast",
           "Signal Beam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Muro Mágico",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 258
   },
   {
     "id": "blaine",
@@ -2383,7 +2748,9 @@
           "Overheat",
           "Megahorn"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Absor. Fuego",
+        "iv": 31
       },
       {
         "species": "Ninetales",
@@ -2395,7 +2762,9 @@
           "Confuse Ray",
           "Dark Pulse"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sequía",
+        "iv": 31
       },
       {
         "species": "Magcargo",
@@ -2407,7 +2776,9 @@
           "SolarBeam",
           "Overheat"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cuerpo Llama",
+        "iv": 31
       },
       {
         "species": "Camerupt",
@@ -2419,7 +2790,9 @@
           "SolarBeam",
           "Stone Edge"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Roca Sólida",
+        "iv": 31
       },
       {
         "species": "Arcanine",
@@ -2431,7 +2804,9 @@
           "Overheat",
           "Protect"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación",
+        "iv": 31
       },
       {
         "species": "Magmortar",
@@ -2443,9 +2818,12 @@
           "Thunderbolt",
           "SolarBeam"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Cuerpo Llama / Espír. Vital",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 259
   },
   {
     "id": "blue",
@@ -2467,7 +2845,9 @@
           "Crunch",
           "Toxic Spikes"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Punto Tóxico",
+        "iv": 31
       },
       {
         "species": "Gyarados",
@@ -2479,7 +2859,9 @@
           "Dragon Dance",
           "Bounce"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Intimidación",
+        "iv": 31
       },
       {
         "species": "Rhyperior",
@@ -2491,7 +2873,9 @@
           "Thunder Fang",
           "Earthquake"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Roca Sólida",
+        "iv": 31
       },
       {
         "species": "Exeggutor",
@@ -2503,7 +2887,9 @@
           "Sleep Powder",
           "Psychic"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Clorofila",
+        "iv": 31
       },
       {
         "species": "Machamp",
@@ -2515,7 +2901,9 @@
           "Stone Edge",
           "Fire Punch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Indefenso",
+        "iv": 31
       },
       {
         "species": "Tyranitar",
@@ -2527,9 +2915,12 @@
           "Earthquake",
           "Thunder"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Chorro Arena",
+        "iv": 31
       }
-    ]
+    ],
+    "romTrainerId": 261
   },
   {
     "id": "red",
@@ -2551,7 +2942,9 @@
           "Thunder",
           "Grass Knot"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Elec. Estát. / Pararrayos",
+        "iv": 31
       },
       {
         "species": "Venusaur",
@@ -2563,7 +2956,9 @@
           "Earthquake",
           "Sleep Powder"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Espesura / Clorofila",
+        "iv": 31
       },
       {
         "species": "Charizard",
@@ -2575,7 +2970,9 @@
           "Air Slash",
           "Dragon Pulse"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Mar Llamas / Poder Solar",
+        "iv": 31
       },
       {
         "species": "Blastoise",
@@ -2587,7 +2984,9 @@
           "Blizzard",
           "Fake Out"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Torrente / Cura Lluvia",
+        "iv": 31
       },
       {
         "species": "Espeon",
@@ -2599,7 +2998,9 @@
           "Reflect",
           "Shadow Ball"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31
       },
       {
         "species": "Snorlax",
@@ -2611,7 +3012,3207 @@
           "Body Slam",
           "Crunch"
         ],
-        "notes": ""
+        "notes": "",
+        "ability": "Inmunidad",
+        "iv": 31
+      }
+    ],
+    "romTrainerId": 260
+  },
+  {
+    "id": "proton-slowpoke-well",
+    "rawTitle": "Protón (Pozo Slowpoke)",
+    "name": "Protón (Pozo Slowpoke)",
+    "badge": "Pozo Slowpoke",
+    "specialtyType": "Veneno / Siniestro",
+    "region": "Johto",
+    "role": "Ejecutivo Team Rocket",
+    "levelCap": 18,
+    "romTrainerId": 486,
+    "team": [
+      {
+        "species": "Voltorb",
+        "level": 17,
+        "heldItem": "Ninguno",
+        "ability": "Resquicio / Elec. Estát.",
+        "iv": 12,
+        "attacks": [
+          "Spark",
+          "Screech",
+          "Self-Destruct",
+          "Toxic"
+        ]
+      },
+      {
+        "species": "Zubat",
+        "level": 17,
+        "heldItem": "Ninguno",
+        "ability": "Foco Interno / Anticipación",
+        "iv": 12,
+        "attacks": [
+          "Wing Attack",
+          "Giga Drain",
+          "Supersonic",
+          "Toxic"
+        ]
+      },
+      {
+        "species": "Cacnea",
+        "level": 17,
+        "heldItem": "Ninguno",
+        "ability": "Velo Arena / Absor. Agua",
+        "iv": 12,
+        "attacks": [
+          "Needle Arm",
+          "Sucker Punch",
+          "Leer",
+          "Toxic"
+        ]
+      },
+      {
+        "species": "Koffing",
+        "level": 18,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 12,
+        "attacks": [
+          "Sludge Bomb",
+          "Self-Destruct",
+          "Flamethrower",
+          "Toxic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "petrel-rocket-hideout",
+    "rawTitle": "Petrel (Guarida Rocket)",
+    "name": "Petrel (Guarida Rocket)",
+    "badge": "Pueblo Caoba",
+    "specialtyType": "Veneno / Siniestro",
+    "region": "Johto",
+    "role": "Ejecutivo Team Rocket",
+    "levelCap": 43,
+    "romTrainerId": 488,
+    "team": [
+      {
+        "species": "Skuntank",
+        "level": 41,
+        "heldItem": "Ninguno",
+        "ability": "Hedor / Resquicio",
+        "iv": 31,
+        "attacks": [
+          "Poison Jab",
+          "Flamethrower",
+          "Dig",
+          "Protect"
+        ]
+      },
+      {
+        "species": "Crobat",
+        "level": 41,
+        "heldItem": "Ninguno",
+        "ability": "Foco Interno / Anticipación",
+        "iv": 31,
+        "attacks": [
+          "U-turn",
+          "Sludge Bomb",
+          "Attract",
+          "Aerial Ace"
+        ]
+      },
+      {
+        "species": "Raticate",
+        "level": 41,
+        "heldItem": "Ninguno",
+        "ability": "Entusiasmo / Agallas",
+        "iv": 31,
+        "attacks": [
+          "Super Fang",
+          "Double-Edge",
+          "Crunch",
+          "Quick Attack"
+        ]
+      },
+      {
+        "species": "Toxicroak",
+        "level": 41,
+        "heldItem": "Ninguno",
+        "ability": "Anticipación / Piel Seca",
+        "iv": 31,
+        "attacks": [
+          "Cross Chop",
+          "Sucker Punch",
+          "X-Scissor",
+          "Stone Edge"
+        ]
+      },
+      {
+        "species": "Weezing",
+        "level": 43,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Sludge Bomb",
+          "Fire Blast",
+          "Thunder",
+          "Dark Pulse"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ariana-rocket-hideout",
+    "rawTitle": "Atenea (Guarida Rocket)",
+    "name": "Atenea (Guarida Rocket)",
+    "badge": "Pueblo Caoba",
+    "specialtyType": "Siniestro / Veneno",
+    "region": "Johto",
+    "role": "Ejecutiva Team Rocket",
+    "levelCap": 43,
+    "romTrainerId": 479,
+    "team": [
+      {
+        "species": "Arbok",
+        "level": 42,
+        "heldItem": "Ninguno",
+        "ability": "Intimidación / Mudar",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Fire Fang",
+          "Crunch",
+          "Thunder Fang"
+        ]
+      },
+      {
+        "species": "Vileplume",
+        "level": 42,
+        "heldItem": "Ninguno",
+        "ability": "Clorofila / Efec. Espora",
+        "iv": 31,
+        "attacks": [
+          "Giga Drain",
+          "Growth",
+          "Sleep Powder",
+          "Sludge Bomb"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "level": 43,
+        "heldItem": "Ninguno",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31,
+        "attacks": [
+          "Brave Bird",
+          "Thunder Wave",
+          "Dark Pulse",
+          "Night Shade"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "petrel-radio-tower",
+    "rawTitle": "Petrel (Torre Radio)",
+    "name": "Petrel (Torre Radio)",
+    "badge": "Ciudad Trigal",
+    "specialtyType": "Veneno / Siniestro",
+    "region": "Johto",
+    "role": "Ejecutivo Team Rocket",
+    "levelCap": 45,
+    "romTrainerId": 487,
+    "team": [
+      {
+        "species": "Raticate",
+        "level": 44,
+        "heldItem": "Ninguno",
+        "ability": "Entusiasmo / Agallas",
+        "iv": 31,
+        "attacks": [
+          "Double-Edge",
+          "Flame Wheel",
+          "Crunch",
+          "Toxic"
+        ]
+      },
+      {
+        "species": "Skuntank",
+        "level": 44,
+        "heldItem": "Ninguno",
+        "ability": "Hedor / Resquicio",
+        "iv": 31,
+        "attacks": [
+          "Toxic",
+          "Explosion",
+          "Crunch",
+          "Protect"
+        ]
+      },
+      {
+        "species": "Tangrowth",
+        "level": 44,
+        "heldItem": "Ninguno",
+        "ability": "Clorofila / Defensa Hoja",
+        "iv": 31,
+        "attacks": [
+          "Toxic",
+          "Protect",
+          "Power Whip",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Toxicroak",
+        "level": 44,
+        "heldItem": "Ninguno",
+        "ability": "Anticipación / Piel Seca",
+        "iv": 31,
+        "attacks": [
+          "Cross Chop",
+          "Toxic",
+          "Protect",
+          "Stone Edge"
+        ]
+      },
+      {
+        "species": "Hypno",
+        "level": 44,
+        "heldItem": "Ninguno",
+        "ability": "Insomnio / Alerta",
+        "iv": 31,
+        "attacks": [
+          "Disable",
+          "Toxic",
+          "Protect",
+          "Psychic"
+        ]
+      },
+      {
+        "species": "Weezing",
+        "level": 45,
+        "heldItem": "Baya Zidra",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Sludge Bomb",
+          "Protect",
+          "Destiny Bond",
+          "Toxic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ariana-radio-tower",
+    "rawTitle": "Atenea (Torre Radio)",
+    "name": "Atenea (Torre Radio)",
+    "badge": "Ciudad Trigal",
+    "specialtyType": "Siniestro / Hielo",
+    "region": "Johto",
+    "role": "Ejecutiva Team Rocket",
+    "levelCap": 47,
+    "romTrainerId": 478,
+    "team": [
+      {
+        "species": "Jynx",
+        "level": 45,
+        "heldItem": "Ninguno",
+        "ability": "Piel Seca / Filtro",
+        "iv": 31,
+        "attacks": [
+          "Ice Beam",
+          "Psychic",
+          "Lovely Kiss",
+          "Shadow Ball"
+        ]
+      },
+      {
+        "species": "Vileplume",
+        "level": 45,
+        "heldItem": "Raíz Grande",
+        "ability": "Clorofila / Efec. Espora",
+        "iv": 31,
+        "attacks": [
+          "Giga Drain",
+          "Sleep Powder",
+          "Drain Punch",
+          "Sludge Bomb"
+        ]
+      },
+      {
+        "species": "Arbok",
+        "level": 45,
+        "heldItem": "Ninguno",
+        "ability": "Intimidación / Mudar",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Gunk Shot",
+          "Thunder Fang",
+          "Ice Fang"
+        ]
+      },
+      {
+        "species": "Purugly",
+        "level": 45,
+        "heldItem": "Ninguno",
+        "ability": "Sebo / Ritmo Propio",
+        "iv": 31,
+        "attacks": [
+          "Body Slam",
+          "Protect",
+          "Aerial Ace",
+          "Hypnosis"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "level": 45,
+        "heldItem": "Ninguno",
+        "ability": "Escama Esp. / Gran Encanto",
+        "iv": 31,
+        "attacks": [
+          "Surf",
+          "Sleep Talk",
+          "Toxic",
+          "Rest"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "level": 47,
+        "heldItem": "Baya Zidra",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31,
+        "attacks": [
+          "Sucker Punch",
+          "Roost",
+          "Brave Bird",
+          "Thunder Wave"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "archer-radio-tower",
+    "rawTitle": "Atlas (Torre Radio)",
+    "name": "Atlas (Torre Radio)",
+    "badge": "Ciudad Trigal",
+    "specialtyType": "Fuego / Siniestro",
+    "region": "Johto",
+    "role": "Ejecutivo Team Rocket",
+    "levelCap": 48,
+    "romTrainerId": 485,
+    "team": [
+      {
+        "species": "Zangoose",
+        "level": 46,
+        "heldItem": "Ninguno",
+        "ability": "Inmunidad",
+        "iv": 31,
+        "attacks": [
+          "Close Combat",
+          "Disable",
+          "Shadow Claw",
+          "Crush Claw"
+        ]
+      },
+      {
+        "species": "Gyarados",
+        "level": 46,
+        "heldItem": "Ninguno",
+        "ability": "Intimidación",
+        "iv": 31,
+        "attacks": [
+          "Waterfall",
+          "Bounce",
+          "Ice Fang",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Drapion",
+        "level": 46,
+        "heldItem": "Baya Zidra",
+        "ability": "Armad. Bat. / Francotirad.",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Crunch",
+          "Cross Poison",
+          "Aqua Tail"
+        ]
+      },
+      {
+        "species": "Scizor",
+        "level": 46,
+        "heldItem": "Ninguno",
+        "ability": "Enjambre / Experto",
+        "iv": 31,
+        "attacks": [
+          "X-Scissor",
+          "Swords Dance",
+          "Bullet Punch",
+          "Superpower"
+        ]
+      },
+      {
+        "species": "Machamp",
+        "level": 46,
+        "heldItem": "Ninguno",
+        "ability": "Agallas / Indefenso",
+        "iv": 31,
+        "attacks": [
+          "Cross Chop",
+          "Earthquake",
+          "Stone Edge",
+          "Payback"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "level": 48,
+        "heldItem": "Banda Focus",
+        "ability": "Intimidación / Absor. Fuego",
+        "iv": 31,
+        "attacks": [
+          "Fire Blast",
+          "Dark Pulse",
+          "Sunny Day",
+          "Solar Beam"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "giovanni-celebi-event",
+    "rawTitle": "Giovanni (Evento Celebi)",
+    "name": "Giovanni (Evento Celebi)",
+    "badge": "Cataratas Tohjo",
+    "specialtyType": "Tierra / Normal",
+    "region": "Johto",
+    "role": "Jefe Team Rocket (Evento)",
+    "levelCap": 82,
+    "romTrainerId": 477,
+    "team": [
+      {
+        "species": "Persian",
+        "level": 82,
+        "heldItem": "Baya Zidra",
+        "ability": "Flexibilidad / Experto",
+        "iv": 31,
+        "attacks": [
+          "Hypnosis",
+          "Fake Out",
+          "Slash",
+          "Night Slash"
+        ]
+      },
+      {
+        "species": "Kangaskhan",
+        "level": 76,
+        "heldItem": "Ninguno",
+        "ability": "Madrugar / Intrépido",
+        "iv": 31,
+        "attacks": [
+          "Double-Edge",
+          "Low Kick",
+          "Sucker Punch",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Nidoking",
+        "level": 80,
+        "heldItem": "Ninguno",
+        "ability": "Punto Tóxico / Rivalidad",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Blizzard",
+          "Thunder",
+          "Megahorn"
+        ]
+      },
+      {
+        "species": "Nidoqueen",
+        "level": 80,
+        "heldItem": "Ninguno",
+        "ability": "Punto Tóxico / Rivalidad",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Avalanche",
+          "Stone Edge",
+          "Shadow Claw"
+        ]
+      },
+      {
+        "species": "Rhyperior",
+        "level": 76,
+        "heldItem": "Baya Pasio",
+        "ability": "Audaz / Roca Sólida",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Megahorn",
+          "Stone Edge",
+          "Avalanche"
+        ]
+      },
+      {
+        "species": "Tyranitar",
+        "level": 80,
+        "heldItem": "Ninguno",
+        "ability": "Chorro Arena / Armad. Bat.",
+        "iv": 31,
+        "attacks": [
+          "Crunch",
+          "Thunderbolt",
+          "Substitute",
+          "Focus Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "steven-stone",
+    "rawTitle": "Máximo Peñas (Steven Stone)",
+    "name": "Máximo Peñas (Steven Stone)",
+    "badge": "Saffron / Post-Game",
+    "specialtyType": "Acero / Roca",
+    "region": "Kanto",
+    "role": "Campeón Especial (Hoenn)",
+    "levelCap": 88,
+    "romTrainerId": 521,
+    "team": [
+      {
+        "species": "Skarmory",
+        "level": 84,
+        "heldItem": "Pico Afilado",
+        "ability": "Vista Lince / Cabeza Roca",
+        "iv": 31,
+        "attacks": [
+          "X-Scissor",
+          "Brave Bird",
+          "Toxic",
+          "Roost"
+        ]
+      },
+      {
+        "species": "Bastiodon",
+        "level": 82,
+        "heldItem": "Banda Focus",
+        "ability": "Robustez / Insonorizar",
+        "iv": 31,
+        "attacks": [
+          "Metal Burst",
+          "Earthquake",
+          "Protect"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "level": 80,
+        "heldItem": "Refleluz",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Reflect",
+          "Light Screen",
+          "Earthquake",
+          "Trick Room"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "level": 84,
+        "heldItem": "Baya Yapati",
+        "ability": "Torrente / Entusiasmo",
+        "iv": 31,
+        "attacks": [
+          "Agility",
+          "Surf",
+          "Substitute",
+          "Ice Beam"
+        ]
+      },
+      {
+        "species": "Aggron",
+        "level": 84,
+        "heldItem": "Baya Pomaro",
+        "ability": "Cabeza Roca",
+        "iv": 31,
+        "attacks": [
+          "Head Smash",
+          "Low Kick",
+          "Aqua Tail",
+          "Ice Punch"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "level": 88,
+        "heldItem": "Baya Zidra",
+        "ability": "Cuerpo Puro / Puño Férreo",
+        "iv": 31,
+        "attacks": [
+          "Agility",
+          "Meteor Mash",
+          "Earthquake",
+          "Thunder Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cynthia",
+    "rawTitle": "Cintia (Cynthia)",
+    "name": "Cintia (Cynthia)",
+    "badge": "Ruinas Sinjoh / Post-Game",
+    "specialtyType": "Dragón / Equilibrado",
+    "region": "Johto",
+    "role": "Campeona Especial (Sinnoh)",
+    "levelCap": 88,
+    "romTrainerId": 526,
+    "team": [
+      {
+        "species": "Spiritomb",
+        "level": 84,
+        "heldItem": "Ninguno",
+        "ability": "Presión",
+        "iv": 31,
+        "attacks": [
+          "Nasty Plot",
+          "Dark Pulse",
+          "Psychic",
+          "Silver Wind"
+        ]
+      },
+      {
+        "species": "Ampharos",
+        "level": 80,
+        "heldItem": "Baya Acardo",
+        "ability": "Elec. Estát.",
+        "iv": 31,
+        "attacks": [
+          "Discharge",
+          "Focus Blast",
+          "Signal Beam",
+          "Magnet Rise"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "level": 82,
+        "heldItem": "Ninguno",
+        "ability": "Escama Esp. / Gran Encanto",
+        "iv": 31,
+        "attacks": [
+          "Recover",
+          "Ice Beam",
+          "Toxic",
+          "Surf"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "level": 84,
+        "heldItem": "Ninguno",
+        "ability": "Foco Interno",
+        "iv": 31,
+        "attacks": [
+          "Swords Dance",
+          "Close Combat",
+          "Earthquake",
+          "Ice Punch"
+        ]
+      },
+      {
+        "species": "Togekiss",
+        "level": 84,
+        "heldItem": "Ninguno",
+        "ability": "Dicha",
+        "iv": 31,
+        "attacks": [
+          "Air Slash",
+          "Aura Sphere",
+          "Nasty Plot",
+          "Thunder Wave"
+        ]
+      },
+      {
+        "species": "Garchomp",
+        "level": 88,
+        "heldItem": "Baya Zidra",
+        "ability": "Velo Arena",
+        "iv": 31,
+        "attacks": [
+          "Outrage",
+          "Earthquake",
+          "Swords Dance",
+          "Fire Fang"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "will-rematch",
+    "rawTitle": "Mento (Revancha)",
+    "name": "Mento (Revancha)",
+    "badge": "Liga Pokémon",
+    "specialtyType": "Psíquico",
+    "region": "Johto",
+    "role": "Revancha Alto Mando",
+    "levelCap": 81,
+    "romTrainerId": 702,
+    "team": [
+      {
+        "species": "Exeggutor",
+        "level": 78,
+        "heldItem": "Hier. Blanca",
+        "ability": "Clorofila",
+        "iv": 31,
+        "attacks": [
+          "Sleep Powder",
+          "Psychic",
+          "Trick Room",
+          "Leaf Storm"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "level": 78,
+        "heldItem": "Refleluz",
+        "ability": "Levitación / Ignífugo",
+        "iv": 31,
+        "attacks": [
+          "Psychic",
+          "Earthquake",
+          "Light Screen",
+          "Reflect"
+        ]
+      },
+      {
+        "species": "Gardevoir",
+        "level": 80,
+        "heldItem": "Ninguno",
+        "ability": "Rastro",
+        "iv": 31,
+        "attacks": [
+          "Focus Blast",
+          "Will-O-Wisp",
+          "Psychic",
+          "Thunderbolt"
+        ]
+      },
+      {
+        "species": "Slowbro",
+        "level": 80,
+        "heldItem": "Ninguno",
+        "ability": "Ritmo Propio",
+        "iv": 31,
+        "attacks": [
+          "Trick Room",
+          "Surf",
+          "Flamethrower",
+          "Psychic"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Piel Seca / Filtro",
+        "iv": 31,
+        "attacks": [
+          "Lovely Kiss",
+          "Ice Beam",
+          "Psychic",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Xatu",
+        "level": 81,
+        "heldItem": "Baya Zidra",
+        "ability": "Sincronía / Madrugar",
+        "iv": 31,
+        "attacks": [
+          "Heat Wave",
+          "Air Cutter",
+          "Psychic",
+          "Thunder Wave"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "koga-rematch",
+    "rawTitle": "Koga (Revancha)",
+    "name": "Koga (Revancha)",
+    "badge": "Liga Pokémon",
+    "specialtyType": "Veneno",
+    "region": "Johto",
+    "role": "Revancha Alto Mando",
+    "levelCap": 81,
+    "romTrainerId": 703,
+    "team": [
+      {
+        "species": "Toxicroak",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Anticipación / Piel Seca",
+        "iv": 31,
+        "attacks": [
+          "Cross Chop",
+          "Poison Jab",
+          "Ice Punch",
+          "Sucker Punch"
+        ]
+      },
+      {
+        "species": "Skuntank",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Resquicio",
+        "iv": 31,
+        "attacks": [
+          "Explosion",
+          "Sucker Punch",
+          "Poison Jab",
+          "Frustration"
+        ]
+      },
+      {
+        "species": "Muk",
+        "level": 80,
+        "heldItem": "Lodo Negro",
+        "ability": "Viscosidad",
+        "iv": 31,
+        "attacks": [
+          "Pain Split",
+          "Payback",
+          "Gunk Shot",
+          "Ice Punch"
+        ]
+      },
+      {
+        "species": "Swalot",
+        "level": 80,
+        "heldItem": "Restos",
+        "ability": "Lodo Líquido / Viscosidad",
+        "iv": 31,
+        "attacks": [
+          "Rest",
+          "Sleep Talk",
+          "Sludge Bomb",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Venomoth",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Cromolente",
+        "iv": 31,
+        "attacks": [
+          "Bug Buzz",
+          "Psychic",
+          "U-turn",
+          "Sleep Powder"
+        ]
+      },
+      {
+        "species": "Crobat",
+        "level": 81,
+        "heldItem": "Baya Zidra",
+        "ability": "Foco Interno / Anticipación",
+        "iv": 31,
+        "attacks": [
+          "Brave Bird",
+          "Cross Poison",
+          "U-turn",
+          "Heat Wave"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bruno-rematch",
+    "rawTitle": "Bruno (Revancha)",
+    "name": "Bruno (Revancha)",
+    "badge": "Liga Pokémon",
+    "specialtyType": "Lucha",
+    "region": "Johto",
+    "role": "Revancha Alto Mando",
+    "levelCap": 81,
+    "romTrainerId": 704,
+    "team": [
+      {
+        "species": "Hitmontop",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Experto",
+        "iv": 31,
+        "attacks": [
+          "Fake Out",
+          "Close Combat",
+          "Mach Punch",
+          "Stone Edge"
+        ]
+      },
+      {
+        "species": "Hitmonlee",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Audaz",
+        "iv": 31,
+        "attacks": [
+          "High Jump Kick",
+          "Stone Edge",
+          "Blaze Kick",
+          "Mach Punch"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "level": 80,
+        "heldItem": "Hier. Blanca",
+        "ability": "Mar Llamas / Puño Férreo",
+        "iv": 31,
+        "attacks": [
+          "Close Combat",
+          "Grass Knot",
+          "Stone Edge",
+          "Overheat"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "level": 80,
+        "heldItem": "Ninguno",
+        "ability": "Foco Interno",
+        "iv": 31,
+        "attacks": [
+          "Close Combat",
+          "Crunch",
+          "Ice Punch",
+          "Extreme Speed"
+        ]
+      },
+      {
+        "species": "Hitmonchan",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Puño Férreo",
+        "iv": 31,
+        "attacks": [
+          "Close Combat",
+          "Ice Punch",
+          "Mach Punch",
+          "Thunder Punch"
+        ]
+      },
+      {
+        "species": "Machamp",
+        "level": 81,
+        "heldItem": "Baya Zidra",
+        "ability": "Indefenso",
+        "iv": 31,
+        "attacks": [
+          "Dynamic Punch",
+          "Payback",
+          "Stone Edge",
+          "Bullet Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "karen-rematch",
+    "rawTitle": "Karen (Revancha)",
+    "name": "Karen (Revancha)",
+    "badge": "Liga Pokémon",
+    "specialtyType": "Siniestro",
+    "region": "Johto",
+    "role": "Revancha Alto Mando",
+    "levelCap": 81,
+    "romTrainerId": 705,
+    "team": [
+      {
+        "species": "Weavile",
+        "level": 78,
+        "heldItem": "Banda Focus",
+        "ability": "Presión / Experto",
+        "iv": 31,
+        "attacks": [
+          "Ice Punch",
+          "Fake Out",
+          "Low Kick",
+          "Night Slash"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Madrugar",
+        "iv": 31,
+        "attacks": [
+          "Sucker Punch",
+          "Seed Bomb",
+          "Low Kick",
+          "Explosion"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "level": 80,
+        "heldItem": "Hier. Blanca",
+        "ability": "Afortunado",
+        "iv": 31,
+        "attacks": [
+          "Brave Bird",
+          "Thunder Wave",
+          "Superpower",
+          "Sucker Punch"
+        ]
+      },
+      {
+        "species": "Umbreon",
+        "level": 80,
+        "heldItem": "Baya Zidra",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Payback",
+          "Yawn",
+          "Curse",
+          "Wish"
+        ]
+      },
+      {
+        "species": "Absol",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Afortunado",
+        "iv": 31,
+        "attacks": [
+          "Sucker Punch",
+          "Psycho Cut",
+          "Stone Edge",
+          "Thunder Wave"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "level": 81,
+        "heldItem": "Baya Zidra",
+        "ability": "Absor. Fuego",
+        "iv": 30,
+        "attacks": [
+          "Nasty Plot",
+          "Fire Blast",
+          "Dark Pulse",
+          "Hidden Power"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lance-rematch",
+    "rawTitle": "Lance (Revancha)",
+    "name": "Lance (Revancha)",
+    "badge": "Liga Pokémon",
+    "specialtyType": "Dragón",
+    "region": "Johto",
+    "role": "Revancha Campeón",
+    "levelCap": 88,
+    "romTrainerId": 701,
+    "team": [
+      {
+        "species": "Gyarados",
+        "level": 84,
+        "heldItem": "Vidasfera",
+        "ability": "Intimidación",
+        "iv": 31,
+        "attacks": [
+          "Aqua Tail",
+          "Earthquake",
+          "Stone Edge",
+          "Bounce"
+        ]
+      },
+      {
+        "species": "Garchomp",
+        "level": 80,
+        "heldItem": "Ninguno",
+        "ability": "Velo Arena",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Dragon Claw",
+          "Fire Blast",
+          "Stone Edge"
+        ]
+      },
+      {
+        "species": "Tyranitar",
+        "level": 82,
+        "heldItem": "Hier. Blanca",
+        "ability": "Chorro Arena / Armad. Bat.",
+        "iv": 31,
+        "attacks": [
+          "Stone Edge",
+          "Crunch",
+          "Fire Blast",
+          "Superpower"
+        ]
+      },
+      {
+        "species": "Flygon",
+        "level": 84,
+        "heldItem": "Baya Rimoya",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Outrage",
+          "Earthquake",
+          "U-turn",
+          "Thunder Punch"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "level": 84,
+        "heldItem": "Hier. Blanca",
+        "ability": "Mar Llamas / Poder Solar",
+        "iv": 31,
+        "attacks": [
+          "Sunny Day",
+          "Overheat",
+          "Air Slash",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Dragonite",
+        "level": 88,
+        "heldItem": "Baya Zidra",
+        "ability": "Foco Interno / Escama Esp.",
+        "iv": 31,
+        "attacks": [
+          "Agility",
+          "Outrage",
+          "Earthquake",
+          "Fire Blast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "falkner-rematch",
+    "rawTitle": "Pegaso (Dojo Azafrán)",
+    "name": "Pegaso (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Volador",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 72,
+    "romTrainerId": 712,
+    "team": [
+      {
+        "species": "Fearow",
+        "level": 68,
+        "heldItem": "Ninguno",
+        "ability": "Vista Lince / Francotirad.",
+        "iv": 31,
+        "attacks": [
+          "Drill Peck",
+          "Frustration",
+          "Mirror Move",
+          "U-turn"
+        ]
+      },
+      {
+        "species": "Pelipper",
+        "level": 64,
+        "heldItem": "Ninguno",
+        "ability": "Vista Lince / Cura Lluvia",
+        "iv": 31,
+        "attacks": [
+          "Hydro Pump",
+          "Shock Wave",
+          "Ice Beam",
+          "Roost"
+        ]
+      },
+      {
+        "species": "Swellow",
+        "level": 68,
+        "heldItem": "Llamasfera",
+        "ability": "Agallas / Intrépido",
+        "iv": 31,
+        "attacks": [
+          "Protect",
+          "Facade",
+          "Brave Bird",
+          "U-turn"
+        ]
+      },
+      {
+        "species": "Noctowl",
+        "level": 66,
+        "heldItem": "Ninguno",
+        "ability": "Insomnio / Cromolente",
+        "iv": 31,
+        "attacks": [
+          "Hypnosis",
+          "Air Slash",
+          "Extrasensory",
+          "Roost"
+        ]
+      },
+      {
+        "species": "Staraptor",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Intimidación / Audaz",
+        "iv": 31,
+        "attacks": [
+          "Close Combat",
+          "U-turn",
+          "Frustration",
+          "Brave Bird"
+        ]
+      },
+      {
+        "species": "Pidgeot",
+        "level": 72,
+        "heldItem": "Baya Zidra",
+        "ability": "Vista Lince / Tumbos",
+        "iv": 31,
+        "attacks": [
+          "Brave Bird",
+          "Frustration",
+          "Feather Dance",
+          "Heat Wave"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bugsy-rematch",
+    "rawTitle": "Antón (Dojo Azafrán)",
+    "name": "Antón (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Bicho",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 72,
+    "romTrainerId": 713,
+    "team": [
+      {
+        "species": "Yanmega",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Cromolente",
+        "iv": 31,
+        "attacks": [
+          "Bug Buzz",
+          "Air Slash",
+          "Psychic",
+          "Protect"
+        ]
+      },
+      {
+        "species": "Scizor",
+        "level": 72,
+        "heldItem": "Baya Zidra",
+        "ability": "Enjambre / Experto",
+        "iv": 31,
+        "attacks": [
+          "Bullet Punch",
+          "Bug Bite",
+          "Swords Dance",
+          "Superpower"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "level": 68,
+        "heldItem": "Roca Lluvia",
+        "ability": "Enjambre / Agallas",
+        "iv": 31,
+        "attacks": [
+          "Close Combat",
+          "Megahorn",
+          "Stone Edge",
+          "Rain Dance"
+        ]
+      },
+      {
+        "species": "Masquerain",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Hydro Pump",
+          "Ice Beam",
+          "Air Slash",
+          "Bug Buzz"
+        ]
+      },
+      {
+        "species": "Vespiquen",
+        "level": 68,
+        "heldItem": "Ninguno",
+        "ability": "Presión",
+        "iv": 31,
+        "attacks": [
+          "Attack Order",
+          "Defend Order",
+          "Heal Order",
+          "Swagger"
+        ]
+      },
+      {
+        "species": "Pinsir",
+        "level": 69,
+        "heldItem": "Ninguno",
+        "ability": "Corte Fuerte / Rompemoldes",
+        "iv": 31,
+        "attacks": [
+          "Close Combat",
+          "X-Scissor",
+          "Swords Dance",
+          "Earthquake"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whitney-rematch",
+    "rawTitle": "Blanca (Dojo Azafrán)",
+    "name": "Blanca (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Normal",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 73,
+    "romTrainerId": 714,
+    "team": [
+      {
+        "species": "Stantler",
+        "level": 71,
+        "heldItem": "Ninguno",
+        "ability": "Intimidación / Cacheo",
+        "iv": 31,
+        "attacks": [
+          "Thrash",
+          "Earthquake",
+          "Sucker Punch",
+          "Megahorn"
+        ]
+      },
+      {
+        "species": "Lopunny",
+        "level": 69,
+        "heldItem": "Ninguno",
+        "ability": "Flexibilidad / Zoquete",
+        "iv": 31,
+        "attacks": [
+          "Attract",
+          "Baton Pass",
+          "Agility",
+          "Substitute"
+        ]
+      },
+      {
+        "species": "Blissey",
+        "level": 69,
+        "heldItem": "Ninguno",
+        "ability": "Cura Natural / Dicha",
+        "iv": 31,
+        "attacks": [
+          "Soft-Boiled",
+          "Ice Beam",
+          "Flamethrower",
+          "Thunder Wave"
+        ]
+      },
+      {
+        "species": "Togekiss",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Entusiasmo / Dicha",
+        "iv": 31,
+        "attacks": [
+          "Aura Sphere",
+          "Flamethrower",
+          "Air Slash",
+          "Psychic"
+        ]
+      },
+      {
+        "species": "Clefable",
+        "level": 72,
+        "heldItem": "Vidasfera",
+        "ability": "Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Gravity",
+          "Blizzard",
+          "Thunder",
+          "Fire Blast"
+        ]
+      },
+      {
+        "species": "Miltank",
+        "level": 73,
+        "heldItem": "Baya Ziuela",
+        "ability": "Intrépido",
+        "iv": 31,
+        "attacks": [
+          "Milk Drink",
+          "Attract",
+          "Body Slam",
+          "Earthquake"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "morty-rematch",
+    "rawTitle": "Morti (Dojo Azafrán)",
+    "name": "Morti (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Fantasma",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 74,
+    "romTrainerId": 715,
+    "team": [
+      {
+        "species": "Drifblim",
+        "level": 72,
+        "heldItem": "Baya Zidra",
+        "ability": "Liviano",
+        "iv": 31,
+        "attacks": [
+          "Shadow Ball",
+          "Air Cutter",
+          "Thunderbolt",
+          "Pain Split"
+        ]
+      },
+      {
+        "species": "Banette",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Insomnio / Cacheo",
+        "iv": 31,
+        "attacks": [
+          "Shadow Claw",
+          "Trick Room",
+          "Destiny Bond",
+          "Thunder"
+        ]
+      },
+      {
+        "species": "Dusknoir",
+        "level": 68,
+        "heldItem": "Ninguno",
+        "ability": "Presión",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Will-O-Wisp",
+          "Shadow Punch",
+          "Pain Split"
+        ]
+      },
+      {
+        "species": "Mismagius",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Nasty Plot",
+          "Shadow Ball",
+          "Thunderbolt",
+          "Psychic"
+        ]
+      },
+      {
+        "species": "Spiritomb",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Presión",
+        "iv": 31,
+        "attacks": [
+          "Pain Split",
+          "Toxic",
+          "Protect",
+          "Torment"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "level": 74,
+        "heldItem": "Baya Zidra",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Hypnosis",
+          "Shadow Ball",
+          "Thunder",
+          "Focus Blast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chuck-rematch",
+    "rawTitle": "Aníbal (Dojo Azafrán)",
+    "name": "Aníbal (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Lucha",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 75,
+    "romTrainerId": 718,
+    "team": [
+      {
+        "species": "Hariyama",
+        "level": 73,
+        "heldItem": "Ninguno",
+        "ability": "Sebo / Agallas",
+        "iv": 31,
+        "attacks": [
+          "Fake Out",
+          "Stone Edge",
+          "Cross Chop",
+          "Bullet Punch"
+        ]
+      },
+      {
+        "species": "Primeape",
+        "level": 73,
+        "heldItem": "Ninguno",
+        "ability": "Irascible",
+        "iv": 31,
+        "attacks": [
+          "Cross Chop",
+          "Thunder Punch",
+          "Aerial Ace",
+          "Stone Edge"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "level": 70,
+        "heldItem": "Toxisfera",
+        "ability": "Antídoto",
+        "iv": 31,
+        "attacks": [
+          "Spore",
+          "Seed Bomb",
+          "Mach Punch",
+          "Sky Uppercut"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Energía Pura",
+        "iv": 31,
+        "attacks": [
+          "High Jump Kick",
+          "Fake Out",
+          "Zen Headbutt",
+          "Power Trick"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "level": 72,
+        "heldItem": "Baya Zidra",
+        "ability": "Mar Llamas / Impulso",
+        "iv": 31,
+        "attacks": [
+          "Flare Blitz",
+          "Low Kick",
+          "Thunder Punch",
+          "Stone Edge"
+        ]
+      },
+      {
+        "species": "Poliwrath",
+        "level": 75,
+        "heldItem": "Baya Payapa",
+        "ability": "Absor. Agua / Humedad",
+        "iv": 31,
+        "attacks": [
+          "Hypnosis",
+          "Focus Punch",
+          "Surf",
+          "Ice Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jasmine-rematch",
+    "rawTitle": "Yasmina (Dojo Azafrán)",
+    "name": "Yasmina (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Acero",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 78,
+    "romTrainerId": 717,
+    "team": [
+      {
+        "species": "Metagross",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Cuerpo Puro / Puño Férreo",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Meteor Mash",
+          "Zen Headbutt",
+          "Thunder Punch"
+        ]
+      },
+      {
+        "species": "Magnezone",
+        "level": 74,
+        "heldItem": "Roca Lluvia",
+        "ability": "Imán / Robustez",
+        "iv": 31,
+        "attacks": [
+          "Thunder",
+          "Magnet Rise",
+          "Flash Cannon",
+          "Rain Dance"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "level": 68,
+        "heldItem": "Roca Lluvia",
+        "ability": "Torrente / Entusiasmo",
+        "iv": 31,
+        "attacks": [
+          "Hydro Pump",
+          "Grass Knot",
+          "Rain Dance",
+          "Ice Beam"
+        ]
+      },
+      {
+        "species": "Skarmory",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Vista Lince / Cabeza Roca",
+        "iv": 31,
+        "attacks": [
+          "X-Scissor",
+          "Brave Bird",
+          "Spikes",
+          "Roost"
+        ]
+      },
+      {
+        "species": "Aggron",
+        "level": 68,
+        "heldItem": "Banda Focus",
+        "ability": "Cabeza Roca",
+        "iv": 31,
+        "attacks": [
+          "Head Smash",
+          "Earthquake",
+          "Metal Burst",
+          "Dragon Claw"
+        ]
+      },
+      {
+        "species": "Steelix",
+        "level": 78,
+        "heldItem": "Baya Zidra",
+        "ability": "Cabeza Roca / Robustez",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Stone Edge",
+          "Iron Tail",
+          "Screech"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pryce-rematch",
+    "rawTitle": "Fredo (Dojo Azafrán)",
+    "name": "Fredo (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Hielo",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 76,
+    "romTrainerId": 716,
+    "team": [
+      {
+        "species": "Abomasnow",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Nevada / Insonorizar",
+        "iv": 31,
+        "attacks": [
+          "Blizzard",
+          "Wood Hammer",
+          "Focus Blast",
+          "Ice Shard"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "level": 74,
+        "heldItem": "Baya Atania",
+        "ability": "Sebo / Hidratación",
+        "iv": 31,
+        "attacks": [
+          "Sleep Talk",
+          "Blizzard",
+          "Surf",
+          "Rest"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "level": 74,
+        "heldItem": "Baya Zidra",
+        "ability": "Absor. Agua / Caparazón",
+        "iv": 31,
+        "attacks": [
+          "Perish Song",
+          "Blizzard",
+          "Thunderbolt",
+          "Surf"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Gélido",
+        "iv": 31,
+        "attacks": [
+          "Rock Slide",
+          "Earthquake",
+          "Curse",
+          "Ice Shard"
+        ]
+      },
+      {
+        "species": "Cloyster",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Encadenado",
+        "iv": 31,
+        "attacks": [
+          "Toxic Spikes",
+          "Clamp",
+          "Icicle Spear",
+          "Rock Blast"
+        ]
+      },
+      {
+        "species": "Mamoswine",
+        "level": 76,
+        "heldItem": "Hier. Blanca",
+        "ability": "Manto Níveo",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Ice Shard",
+          "Stone Edge",
+          "Superpower"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clair-rematch",
+    "rawTitle": "Débora (Dojo Azafrán)",
+    "name": "Débora (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Dragón",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 78,
+    "romTrainerId": 719,
+    "team": [
+      {
+        "species": "Dragonair",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Mudar / Escama Esp.",
+        "iv": 31,
+        "attacks": [
+          "Thunder Wave",
+          "Extreme Speed",
+          "Outrage",
+          "Swagger"
+        ]
+      },
+      {
+        "species": "Gyarados",
+        "level": 76,
+        "heldItem": "Baya Gualot",
+        "ability": "Intimidación",
+        "iv": 31,
+        "attacks": [
+          "Dragon Dance",
+          "Stone Edge",
+          "Waterfall",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Aerodactyl",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Presión",
+        "iv": 31,
+        "attacks": [
+          "Stone Edge",
+          "Earthquake",
+          "Roost",
+          "Torment"
+        ]
+      },
+      {
+        "species": "Salamence",
+        "level": 76,
+        "heldItem": "Baya Zidra",
+        "ability": "Intimidación",
+        "iv": 31,
+        "attacks": [
+          "Outrage",
+          "Hydro Pump",
+          "Draco Meteor",
+          "Dragon Pulse"
+        ]
+      },
+      {
+        "species": "Altaria",
+        "level": 74,
+        "heldItem": "Ninguno",
+        "ability": "Cura Natural / Aclimatación",
+        "iv": 31,
+        "attacks": [
+          "Dragon Dance",
+          "Roost",
+          "Outrage",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Kingdra",
+        "level": 78,
+        "heldItem": "Hier. Blanca",
+        "ability": "Francotirad.",
+        "iv": 31,
+        "attacks": [
+          "Dragon Dance",
+          "Waterfall",
+          "Outrage",
+          "Draco Meteor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brock-rematch",
+    "rawTitle": "Brock (Dojo Azafrán)",
+    "name": "Brock (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Roca",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 73,
+    "romTrainerId": 720,
+    "team": [
+      {
+        "species": "Rampardos",
+        "level": 69,
+        "heldItem": "Ninguno",
+        "ability": "Rompemoldes / Audaz",
+        "iv": 31,
+        "attacks": [
+          "Head Smash",
+          "Zen Headbutt",
+          "Avalanche",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Sudowoodo",
+        "level": 71,
+        "heldItem": "Ninguno",
+        "ability": "Cabeza Roca",
+        "iv": 31,
+        "attacks": [
+          "Hammer Arm",
+          "Wood Hammer",
+          "Stone Edge",
+          "Explosion"
+        ]
+      },
+      {
+        "species": "Probopass",
+        "level": 66,
+        "heldItem": "Ninguno",
+        "ability": "Imán",
+        "iv": 31,
+        "attacks": [
+          "Stone Edge",
+          "Magnet Rise",
+          "Thunderbolt",
+          "Earth Power"
+        ]
+      },
+      {
+        "species": "Omastar",
+        "level": 71,
+        "heldItem": "Ninguno",
+        "ability": "Nado Rápido / Caparazón",
+        "iv": 31,
+        "attacks": [
+          "Tickle",
+          "Hydro Pump",
+          "Ice Beam",
+          "Protect"
+        ]
+      },
+      {
+        "species": "Kabutops",
+        "level": 71,
+        "heldItem": "Ninguno",
+        "ability": "Nado Rápido / Armad. Bat.",
+        "iv": 31,
+        "attacks": [
+          "Swords Dance",
+          "Waterfall",
+          "Stone Edge",
+          "Aqua Jet"
+        ]
+      },
+      {
+        "species": "Steelix",
+        "level": 73,
+        "heldItem": "Baya Zidra",
+        "ability": "Robustez",
+        "iv": 31,
+        "attacks": [
+          "Stone Edge",
+          "Earthquake",
+          "Swagger",
+          "Toxic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "misty-rematch",
+    "rawTitle": "Misty (Dojo Azafrán)",
+    "name": "Misty (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Agua",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 72,
+    "romTrainerId": 721,
+    "team": [
+      {
+        "species": "Politoed",
+        "level": 68,
+        "heldItem": "Ninguno",
+        "ability": "Llovizna",
+        "iv": 31,
+        "attacks": [
+          "Rain Dance",
+          "Hydro Pump",
+          "Blizzard",
+          "Psychic"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Escama Esp. / Gran Encanto",
+        "iv": 31,
+        "attacks": [
+          "Surf",
+          "Ice Beam",
+          "Rest",
+          "Sleep Talk"
+        ]
+      },
+      {
+        "species": "Gorebyss",
+        "level": 68,
+        "heldItem": "Ninguno",
+        "ability": "Nado Rápido",
+        "iv": 31,
+        "attacks": [
+          "Hydro Pump",
+          "Ice Beam",
+          "Psychic",
+          "Earth Power"
+        ]
+      },
+      {
+        "species": "Lanturn",
+        "level": 68,
+        "heldItem": "Ninguno",
+        "ability": "Absor. Elec.",
+        "iv": 31,
+        "attacks": [
+          "Surf",
+          "Thunder",
+          "Thunder Wave",
+          "Ice Beam"
+        ]
+      },
+      {
+        "species": "Quagsire",
+        "level": 68,
+        "heldItem": "Baya Tamar",
+        "ability": "Absor. Agua",
+        "iv": 31,
+        "attacks": [
+          "Curse",
+          "Earthquake",
+          "Waterfall",
+          "Recover"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "level": 72,
+        "heldItem": "Baya Zidra",
+        "ability": "Cura Natural",
+        "iv": 31,
+        "attacks": [
+          "Hydro Pump",
+          "Blizzard",
+          "Thunder",
+          "Psychic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lt-surge-rematch",
+    "rawTitle": "Lt. Surge (Dojo Azafrán)",
+    "name": "Lt. Surge (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Eléctrico",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 74,
+    "romTrainerId": 722,
+    "team": [
+      {
+        "species": "Electrode",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Elec. Estát.",
+        "iv": 30,
+        "attacks": [
+          "Double Team",
+          "Thunder Wave",
+          "Thunderbolt",
+          "Hidden Power"
+        ]
+      },
+      {
+        "species": "Magnezone",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Imán / Robustez",
+        "iv": 30,
+        "attacks": [
+          "Thunderbolt",
+          "Flash Cannon",
+          "Mirror Coat",
+          "Hidden Power"
+        ]
+      },
+      {
+        "species": "Manectric",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Elec. Estát. / Pararrayos",
+        "iv": 31,
+        "attacks": [
+          "Thunderbolt",
+          "Flamethrower",
+          "Magnet Rise",
+          "Signal Beam"
+        ]
+      },
+      {
+        "species": "Electivire",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Electromotor / Espír. Vital",
+        "iv": 31,
+        "attacks": [
+          "Thunder Punch",
+          "Ice Punch",
+          "Earthquake",
+          "Cross Chop"
+        ]
+      },
+      {
+        "species": "Luxray",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Intimidación",
+        "iv": 31,
+        "attacks": [
+          "Thunder",
+          "Crunch",
+          "Fire Fang",
+          "Ice Fang"
+        ]
+      },
+      {
+        "species": "Raichu",
+        "level": 74,
+        "heldItem": "Baya Zidra",
+        "ability": "Elec. Estát. / Pararrayos",
+        "iv": 31,
+        "attacks": [
+          "Thunderbolt",
+          "Surf",
+          "Focus Blast",
+          "Grass Knot"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "erika-rematch",
+    "rawTitle": "Erika (Dojo Azafrán)",
+    "name": "Erika (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Planta",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 76,
+    "romTrainerId": 723,
+    "team": [
+      {
+        "species": "Jumpluff",
+        "level": 73,
+        "heldItem": "Roca Calor",
+        "ability": "Clorofila / Defensa Hoja",
+        "iv": 31,
+        "attacks": [
+          "U-turn",
+          "Leech Seed",
+          "Sunny Day",
+          "Giga Drain"
+        ]
+      },
+      {
+        "species": "Roserade",
+        "level": 72,
+        "heldItem": "Hierba Única",
+        "ability": "Experto",
+        "iv": 31,
+        "attacks": [
+          "Shadow Ball",
+          "Extrasensory",
+          "Solar Beam",
+          "Sludge Bomb"
+        ]
+      },
+      {
+        "species": "Victreebel",
+        "level": 75,
+        "heldItem": "Ninguno",
+        "ability": "Clorofila / Gula",
+        "iv": 31,
+        "attacks": [
+          "Leaf Blade",
+          "Synthesis",
+          "Sludge Bomb",
+          "Weather Ball"
+        ]
+      },
+      {
+        "species": "Bellossom",
+        "level": 75,
+        "heldItem": "Baya Zidra",
+        "ability": "Clorofila / Ritmo Propio",
+        "iv": 31,
+        "attacks": [
+          "Petal Dance",
+          "Synthesis",
+          "Teeter Dance",
+          "Sleep Powder"
+        ]
+      },
+      {
+        "species": "Tropius",
+        "level": 73,
+        "heldItem": "Ninguno",
+        "ability": "Clorofila / Poder Solar",
+        "iv": 31,
+        "attacks": [
+          "Seed Bomb",
+          "Dragon Dance",
+          "Earthquake",
+          "Aerial Ace"
+        ]
+      },
+      {
+        "species": "Tangrowth",
+        "level": 76,
+        "heldItem": "Ninguno",
+        "ability": "Clorofila / Defensa Hoja",
+        "iv": 31,
+        "attacks": [
+          "Power Whip",
+          "Synthesis",
+          "Focus Blast",
+          "Sleep Powder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "janine-rematch",
+    "rawTitle": "Sachiko (Dojo Azafrán)",
+    "name": "Sachiko (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Veneno",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 72,
+    "romTrainerId": 724,
+    "team": [
+      {
+        "species": "Toxicroak",
+        "level": 68,
+        "heldItem": "Ninguno",
+        "ability": "Piel Seca",
+        "iv": 31,
+        "attacks": [
+          "Cross Chop",
+          "Poison Jab",
+          "Stone Edge",
+          "Sucker Punch"
+        ]
+      },
+      {
+        "species": "Nidoqueen",
+        "level": 66,
+        "heldItem": "Ninguno",
+        "ability": "Rivalidad",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Blizzard",
+          "Thunder",
+          "Toxic Spikes"
+        ]
+      },
+      {
+        "species": "Ariados",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Francotirad. / Insomnio",
+        "iv": 31,
+        "attacks": [
+          "Bug Bite",
+          "Agility",
+          "Spider Web",
+          "Baton Pass"
+        ]
+      },
+      {
+        "species": "Tentacruel",
+        "level": 68,
+        "heldItem": "Baya Atania",
+        "ability": "Cuerpo Puro / Lodo Líquido",
+        "iv": 31,
+        "attacks": [
+          "Hydro Pump",
+          "Sludge Bomb",
+          "Toxic Spikes",
+          "Rest"
+        ]
+      },
+      {
+        "species": "Drapion",
+        "level": 70,
+        "heldItem": "Baya Zidra",
+        "ability": "Francotirad.",
+        "iv": 31,
+        "attacks": [
+          "Cross Poison",
+          "Earthquake",
+          "Crunch",
+          "Aqua Tail"
+        ]
+      },
+      {
+        "species": "Venomoth",
+        "level": 72,
+        "heldItem": "Baya Payapa",
+        "ability": "Cromolente",
+        "iv": 30,
+        "attacks": [
+          "Psychic",
+          "Bug Buzz",
+          "Sleep Powder",
+          "Hidden Power"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sabrina-rematch",
+    "rawTitle": "Sabrina (Dojo Azafrán)",
+    "name": "Sabrina (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Psíquico",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 76,
+    "romTrainerId": 725,
+    "team": [
+      {
+        "species": "Wobbuffet",
+        "level": 72,
+        "heldItem": "Baya Chiri",
+        "ability": "Sombratrampa",
+        "iv": 31,
+        "attacks": [
+          "Encore",
+          "Counter",
+          "Mirror Coat",
+          "Destiny Bond"
+        ]
+      },
+      {
+        "species": "Gallade",
+        "level": 72,
+        "heldItem": "Ninguno",
+        "ability": "Impasible",
+        "iv": 31,
+        "attacks": [
+          "Close Combat",
+          "Leaf Blade",
+          "Psycho Cut",
+          "Ice Punch"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "level": 70,
+        "heldItem": "Baya Zidra",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Psychic",
+          "Grass Knot",
+          "Signal Beam",
+          "Reflect"
+        ]
+      },
+      {
+        "species": "Mr. Mime",
+        "level": 74,
+        "heldItem": "Ninguno",
+        "ability": "Filtro",
+        "iv": 31,
+        "attacks": [
+          "Nasty Plot",
+          "Psychic",
+          "Thunderbolt",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Piel Seca / Filtro",
+        "iv": 31,
+        "attacks": [
+          "Nasty Plot",
+          "Psychic",
+          "Lovely Kiss",
+          "Blizzard"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "level": 76,
+        "heldItem": "Baya Yecana",
+        "ability": "Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Psychic",
+          "Calm Mind",
+          "Focus Blast",
+          "Signal Beam"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blaine-rematch",
+    "rawTitle": "Blaine (Dojo Azafrán)",
+    "name": "Blaine (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Fuego",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 78,
+    "romTrainerId": 726,
+    "team": [
+      {
+        "species": "Ninetales",
+        "level": 74,
+        "heldItem": "Hier. Blanca",
+        "ability": "Sequía",
+        "iv": 31,
+        "attacks": [
+          "Solar Beam",
+          "Overheat",
+          "Confuse Ray",
+          "Dark Pulse"
+        ]
+      },
+      {
+        "species": "Rapidash",
+        "level": 76,
+        "heldItem": "Hier. Blanca",
+        "ability": "Absor. Fuego",
+        "iv": 31,
+        "attacks": [
+          "Sunny Day",
+          "Solar Beam",
+          "Overheat",
+          "Megahorn"
+        ]
+      },
+      {
+        "species": "Torkoal",
+        "level": 72,
+        "heldItem": "Hier. Blanca",
+        "ability": "Humo Blanco",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Overheat",
+          "Body Slam",
+          "Curse"
+        ]
+      },
+      {
+        "species": "Camerupt",
+        "level": 72,
+        "heldItem": "Hier. Blanca",
+        "ability": "Roca Sólida",
+        "iv": 31,
+        "attacks": [
+          "Overheat",
+          "Earthquake",
+          "Solar Beam",
+          "Stone Edge"
+        ]
+      },
+      {
+        "species": "Typhlosion",
+        "level": 76,
+        "heldItem": "Baya Zidra",
+        "ability": "Mar Llamas / Absor. Fuego",
+        "iv": 31,
+        "attacks": [
+          "Eruption",
+          "Fire Blast",
+          "Focus Blast",
+          "Extrasensory"
+        ]
+      },
+      {
+        "species": "Magmortar",
+        "level": 78,
+        "heldItem": "Baya Pasio",
+        "ability": "Cuerpo Llama / Espír. Vital",
+        "iv": 31,
+        "attacks": [
+          "Fire Blast",
+          "Psychic",
+          "Thunderbolt",
+          "Solar Beam"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blue-rematch",
+    "rawTitle": "Azul (Dojo Azafrán)",
+    "name": "Azul (Dojo Azafrán)",
+    "badge": "Dojo Azafrán",
+    "specialtyType": "Equilibrado",
+    "region": "Kanto",
+    "role": "Revancha Líder",
+    "levelCap": 82,
+    "romTrainerId": 727,
+    "team": [
+      {
+        "species": "Gyarados",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Intimidación",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Aqua Tail",
+          "Stone Edge",
+          "Ice Fang"
+        ]
+      },
+      {
+        "species": "Arcanine",
+        "level": 82,
+        "heldItem": "Baya Acardo",
+        "ability": "Intimidación / Absor. Fuego",
+        "iv": 31,
+        "attacks": [
+          "Flare Blitz",
+          "Extreme Speed",
+          "Will-O-Wisp",
+          "Thunder Fang"
+        ]
+      },
+      {
+        "species": "Rhyperior",
+        "level": 80,
+        "heldItem": "Ninguno",
+        "ability": "Roca Sólida",
+        "iv": 31,
+        "attacks": [
+          "Megahorn",
+          "Stone Edge",
+          "Hammer Arm",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "level": 80,
+        "heldItem": "Baya Zidra",
+        "ability": "Clorofila",
+        "iv": 31,
+        "attacks": [
+          "Explosion",
+          "Sleep Powder",
+          "Psychic",
+          "Wood Hammer"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Psychic",
+          "Thunder Wave",
+          "Focus Blast",
+          "Grass Knot"
+        ]
+      },
+      {
+        "species": "Tyranitar",
+        "level": 80,
+        "heldItem": "Baya Zidra",
+        "ability": "Armad. Bat.",
+        "iv": 31,
+        "attacks": [
+          "Stone Edge",
+          "Crunch",
+          "Earthquake",
+          "Fire Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "silver-rematch-meganium",
+    "rawTitle": "Plata Revancha (Si eligió Chikorita)",
+    "name": "Plata Revancha (Si eligió Chikorita)",
+    "badge": "Mt. Moon / Liga",
+    "specialtyType": "Equilibrado",
+    "region": "Kanto",
+    "role": "Revancha Rival",
+    "levelCap": 78,
+    "romTrainerId": 489,
+    "team": [
+      {
+        "species": "Honchkrow",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31,
+        "attacks": [
+          "Drill Peck",
+          "Sucker Punch",
+          "Thunder Wave",
+          "Superpower"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "level": 76,
+        "heldItem": "Ninguno",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Psychic",
+          "Shadow Ball",
+          "Energy Ball",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "level": 76,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Shadow Ball",
+          "Thunderbolt",
+          "Hypnosis",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Kingdra",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Nado Rápido / Francotirad.",
+        "iv": 31,
+        "attacks": [
+          "Hydro Pump",
+          "Blizzard",
+          "Dragon Pulse",
+          "Yawn"
+        ]
+      },
+      {
+        "species": "Magmortar",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Cuerpo Llama / Espír. Vital",
+        "iv": 31,
+        "attacks": [
+          "Fire Blast",
+          "Thunderbolt",
+          "Psychic",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Meganium",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Espesura",
+        "iv": 31,
+        "attacks": [
+          "Seed Bomb",
+          "Reflect",
+          "Toxic",
+          "Synthesis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "silver-rematch-typhlosion",
+    "rawTitle": "Plata Revancha (Si eligió Cyndaquil)",
+    "name": "Plata Revancha (Si eligió Cyndaquil)",
+    "badge": "Mt. Moon / Liga",
+    "specialtyType": "Equilibrado",
+    "region": "Kanto",
+    "role": "Revancha Rival",
+    "levelCap": 78,
+    "romTrainerId": 490,
+    "team": [
+      {
+        "species": "Honchkrow",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31,
+        "attacks": [
+          "Drill Peck",
+          "Sucker Punch",
+          "Thunder Wave",
+          "Superpower"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "level": 76,
+        "heldItem": "Ninguno",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Psychic",
+          "Shadow Ball",
+          "Energy Ball",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "level": 76,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Shadow Ball",
+          "Thunderbolt",
+          "Hypnosis",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Kingdra",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Nado Rápido / Francotirad.",
+        "iv": 31,
+        "attacks": [
+          "Hydro Pump",
+          "Blizzard",
+          "Dragon Pulse",
+          "Yawn"
+        ]
+      },
+      {
+        "species": "Electivire",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Electromotor / Espír. Vital",
+        "iv": 31,
+        "attacks": [
+          "Thunder",
+          "Ice Punch",
+          "Flamethrower",
+          "Brick Break"
+        ]
+      },
+      {
+        "species": "Typhlosion",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Mar Llamas / Absor. Fuego",
+        "iv": 31,
+        "attacks": [
+          "Eruption",
+          "Focus Blast",
+          "Earthquake",
+          "Fire Blast"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "silver-rematch-feraligatr",
+    "rawTitle": "Plata Revancha (Si eligió Totodile)",
+    "name": "Plata Revancha (Si eligió Totodile)",
+    "badge": "Mt. Moon / Liga",
+    "specialtyType": "Equilibrado",
+    "region": "Kanto",
+    "role": "Revancha Rival",
+    "levelCap": 78,
+    "romTrainerId": 491,
+    "team": [
+      {
+        "species": "Honchkrow",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Insomnio / Afortunado",
+        "iv": 31,
+        "attacks": [
+          "Drill Peck",
+          "Sucker Punch",
+          "Thunder Wave",
+          "Superpower"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "level": 76,
+        "heldItem": "Ninguno",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Psychic",
+          "Shadow Ball",
+          "Energy Ball",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "level": 76,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Shadow Ball",
+          "Thunderbolt",
+          "Hypnosis",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Magmortar",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Cuerpo Llama / Espír. Vital",
+        "iv": 31,
+        "attacks": [
+          "Fire Blast",
+          "Thunderbolt",
+          "Psychic",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Electivire",
+        "level": 77,
+        "heldItem": "Ninguno",
+        "ability": "Electromotor / Espír. Vital",
+        "iv": 31,
+        "attacks": [
+          "Thunder",
+          "Ice Punch",
+          "Flamethrower",
+          "Brick Break"
+        ]
+      },
+      {
+        "species": "Feraligatr",
+        "level": 78,
+        "heldItem": "Ninguno",
+        "ability": "Torrente / Intimidación",
+        "iv": 31,
+        "attacks": [
+          "Aqua Tail",
+          "Ice Fang",
+          "Crunch",
+          "Swords Dance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eusine-rematch",
+    "rawTitle": "Eusine (Revancha Post-Game)",
+    "name": "Eusine (Revancha Post-Game)",
+    "badge": "Ciudad Azulona",
+    "specialtyType": "Eléctrico / Psíquico",
+    "region": "Kanto",
+    "role": "Revancha Místico",
+    "levelCap": 73,
+    "romTrainerId": 529,
+    "team": [
+      {
+        "species": "Jumpluff",
+        "level": 71,
+        "heldItem": "Ninguno",
+        "ability": "Clorofila / Defensa Hoja",
+        "iv": 31,
+        "attacks": [
+          "Sleep Powder",
+          "Aerial Ace",
+          "Leech Seed",
+          "Substitute"
+        ]
+      },
+      {
+        "species": "Rotom",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Thunder",
+          "Shadow Ball",
+          "Overheat",
+          "Will-O-Wisp"
+        ]
+      },
+      {
+        "species": "Electrode",
+        "level": 71,
+        "heldItem": "Ninguno",
+        "ability": "Resquicio / Elec. Estát.",
+        "iv": 31,
+        "attacks": [
+          "Screech",
+          "Magnet Rise",
+          "Thunder",
+          "Explosion"
+        ]
+      },
+      {
+        "species": "Hypno",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Insomnio / Alerta",
+        "iv": 31,
+        "attacks": [
+          "Reflect",
+          "Light Screen",
+          "Psychic",
+          "Focus Blast"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "level": 71,
+        "heldItem": "Ninguno",
+        "ability": "Sincronía / Muro Mágico",
+        "iv": 31,
+        "attacks": [
+          "Thunder Wave",
+          "Shock Wave",
+          "Psychic",
+          "Energy Ball"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "level": 73,
+        "heldItem": "Baya Zidra",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Shadow Ball",
+          "Focus Blast",
+          "Sludge Bomb",
+          "Thunder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ethan-rematch",
+    "rawTitle": "Eco (Revancha)",
+    "name": "Eco (Revancha)",
+    "badge": "Pueblo Primavera",
+    "specialtyType": "Equilibrado",
+    "region": "Johto",
+    "role": "Revancha Historia",
+    "levelCap": 72,
+    "romTrainerId": 531,
+    "team": [
+      {
+        "species": "Nidoking",
+        "level": 69,
+        "heldItem": "Hier. Blanca",
+        "ability": "Punto Tóxico / Rivalidad",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Ice Beam",
+          "Thunderbolt",
+          "Superpower"
+        ]
+      },
+      {
+        "species": "Magnezone",
+        "level": 69,
+        "heldItem": "Ninguno",
+        "ability": "Imán / Robustez",
+        "iv": 31,
+        "attacks": [
+          "Discharge",
+          "Flash Cannon",
+          "Light Screen",
+          "Reflect"
+        ]
+      },
+      {
+        "species": "Tangrowth",
+        "level": 70,
+        "heldItem": "Hier. Blanca",
+        "ability": "Clorofila / Defensa Hoja",
+        "iv": 31,
+        "attacks": [
+          "Leaf Storm",
+          "Synthesis",
+          "Sleep Powder",
+          "Earthquake"
+        ]
+      },
+      {
+        "species": "Arcanine",
+        "level": 68,
+        "heldItem": "Ninguno",
+        "ability": "Intimidación / Absor. Fuego",
+        "iv": 31,
+        "attacks": [
+          "Flare Blitz",
+          "Extreme Speed",
+          "Morning Sun",
+          "Will-O-Wisp"
+        ]
+      },
+      {
+        "species": "Mamoswine",
+        "level": 70,
+        "heldItem": "Hier. Blanca",
+        "ability": "Sebo / Manto Níveo",
+        "iv": 31,
+        "attacks": [
+          "Earthquake",
+          "Ice Shard",
+          "Stone Edge",
+          "Superpower"
+        ]
+      },
+      {
+        "species": "Azumarill",
+        "level": 72,
+        "heldItem": "Baya Zidra",
+        "ability": "Sebo / Potencia",
+        "iv": 31,
+        "attacks": [
+          "Aqua Tail",
+          "Aqua Jet",
+          "Double-Edge",
+          "Ice Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lyra-rematch",
+    "rawTitle": "Lira (Revancha)",
+    "name": "Lira (Revancha)",
+    "badge": "Pueblo Primavera",
+    "specialtyType": "Equilibrado",
+    "region": "Johto",
+    "role": "Revancha Historia",
+    "levelCap": 72,
+    "romTrainerId": 532,
+    "team": [
+      {
+        "species": "Nidoqueen",
+        "level": 69,
+        "heldItem": "Ninguno",
+        "ability": "Punto Tóxico / Rivalidad",
+        "iv": 31,
+        "attacks": [
+          "Toxic Spikes",
+          "Earthquake",
+          "Fire Blast",
+          "Super Fang"
+        ]
+      },
+      {
+        "species": "Ampharos",
+        "level": 69,
+        "heldItem": "Ninguno",
+        "ability": "Elec. Estát.",
+        "iv": 31,
+        "attacks": [
+          "Discharge",
+          "Focus Blast",
+          "Light Screen",
+          "Reflect"
+        ]
+      },
+      {
+        "species": "Roserade",
+        "level": 70,
+        "heldItem": "Hier. Blanca",
+        "ability": "Cura Natural / Experto",
+        "iv": 30,
+        "attacks": [
+          "Leaf Storm",
+          "Hidden Power",
+          "Sleep Powder",
+          "Sludge Bomb"
+        ]
+      },
+      {
+        "species": "Ninetales",
+        "level": 68,
+        "heldItem": "Hier. Blanca",
+        "ability": "Absor. Fuego / Sequía",
+        "iv": 31,
+        "attacks": [
+          "Overheat",
+          "Energy Ball",
+          "Nasty Plot",
+          "Will-O-Wisp"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "level": 70,
+        "heldItem": "Ninguno",
+        "ability": "Levitación",
+        "iv": 31,
+        "attacks": [
+          "Ice Beam",
+          "Thunderbolt",
+          "Shadow Ball",
+          "Sing"
+        ]
+      },
+      {
+        "species": "Azumarill",
+        "level": 72,
+        "heldItem": "Baya Zidra",
+        "ability": "Sebo / Potencia",
+        "iv": 31,
+        "attacks": [
+          "Aqua Tail",
+          "Aqua Jet",
+          "Double-Edge",
+          "Ice Punch"
+        ]
       }
     ]
   }

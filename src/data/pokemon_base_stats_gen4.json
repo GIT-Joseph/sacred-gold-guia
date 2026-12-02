@@ -1,8 +1,6 @@
 {
   "1": {
-    "dexNumber": 1,
     "name": "Bulbasaur",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 49,
@@ -29,12 +27,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "2": {
-    "dexNumber": 2,
     "name": "Ivysaur",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 62,
@@ -61,12 +58,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "3": {
-    "dexNumber": 3,
     "name": "Venusaur",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 82,
@@ -93,12 +89,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "4": {
-    "dexNumber": 4,
     "name": "Charmander",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 39,
       "attack": 52,
@@ -125,12 +120,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "5": {
-    "dexNumber": 5,
     "name": "Charmeleon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 58,
       "attack": 64,
@@ -157,12 +151,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "6": {
-    "dexNumber": 6,
     "name": "Charizard",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 78,
       "attack": 84,
@@ -189,12 +182,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "7": {
-    "dexNumber": 7,
     "name": "Squirtle",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 44,
       "attack": 48,
@@ -221,12 +213,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "8": {
-    "dexNumber": 8,
     "name": "Wartortle",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 59,
       "attack": 63,
@@ -253,12 +244,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "9": {
-    "dexNumber": 9,
     "name": "Blastoise",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 79,
       "attack": 83,
@@ -285,12 +275,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "10": {
-    "dexNumber": 10,
     "name": "Caterpie",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 30,
@@ -317,12 +306,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "11": {
-    "dexNumber": 11,
     "name": "Metapod",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 20,
@@ -349,12 +337,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "12": {
-    "dexNumber": 12,
     "name": "Butterfree",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 45,
@@ -381,12 +368,11 @@
       "spDef": 20,
       "speed": 10,
       "total": 50
-    }
+    },
+    "hasStatChanges": true
   },
   "13": {
-    "dexNumber": 13,
     "name": "Weedle",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 35,
@@ -413,12 +399,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "14": {
-    "dexNumber": 14,
     "name": "Kakuna",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 25,
@@ -445,12 +430,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "15": {
-    "dexNumber": 15,
     "name": "Beedrill",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 80,
@@ -465,24 +449,23 @@
       "attack": 100,
       "defense": 40,
       "spAtk": 45,
-      "spDef": 90,
+      "spDef": 80,
       "speed": 95,
-      "total": 435
+      "total": 425
     },
     "difference": {
       "hp": 0,
       "attack": 20,
       "defense": 0,
       "spAtk": 0,
-      "spDef": 10,
+      "spDef": 0,
       "speed": 20,
-      "total": 50
-    }
+      "total": 40
+    },
+    "hasStatChanges": true
   },
   "16": {
-    "dexNumber": 16,
     "name": "Pidgey",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 45,
@@ -509,12 +492,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "17": {
-    "dexNumber": 17,
     "name": "Pidgeotto",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 63,
       "attack": 60,
@@ -541,12 +523,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "18": {
-    "dexNumber": 18,
     "name": "Pidgeot",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 83,
       "attack": 80,
@@ -573,12 +554,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 31
-    }
+    },
+    "hasStatChanges": true
   },
   "19": {
-    "dexNumber": 19,
     "name": "Rattata",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 56,
@@ -605,12 +585,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "20": {
-    "dexNumber": 20,
     "name": "Raticate",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 55,
       "attack": 81,
@@ -637,12 +616,11 @@
       "spDef": 0,
       "speed": 10,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "21": {
-    "dexNumber": 21,
     "name": "Spearow",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 60,
@@ -669,12 +647,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "22": {
-    "dexNumber": 22,
     "name": "Fearow",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 90,
@@ -701,12 +678,11 @@
       "spDef": 0,
       "speed": 5,
       "total": 10
-    }
+    },
+    "hasStatChanges": true
   },
   "23": {
-    "dexNumber": 23,
     "name": "Ekans",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 60,
@@ -733,12 +709,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "24": {
-    "dexNumber": 24,
     "name": "Arbok",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 95,
@@ -765,27 +740,26 @@
       "spDef": 0,
       "speed": 6,
       "total": 2
-    }
+    },
+    "hasStatChanges": true
   },
   "25": {
-    "dexNumber": 25,
     "name": "Pikachu",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 35,
       "attack": 55,
-      "defense": 40,
+      "defense": 30,
       "spAtk": 50,
-      "spDef": 50,
+      "spDef": 40,
       "speed": 90,
-      "total": 320
+      "total": 300
     },
     "sacredGoldStats": {
       "hp": 35,
       "attack": 65,
-      "defense": 40,
+      "defense": 30,
       "spAtk": 60,
-      "spDef": 50,
+      "spDef": 40,
       "speed": 95,
       "total": 325
     },
@@ -796,13 +770,12 @@
       "spAtk": 10,
       "spDef": 0,
       "speed": 5,
-      "total": 5
-    }
+      "total": 25
+    },
+    "hasStatChanges": true
   },
   "26": {
-    "dexNumber": 26,
     "name": "Raichu",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 90,
@@ -829,12 +802,11 @@
       "spDef": 0,
       "speed": 21,
       "total": 41
-    }
+    },
+    "hasStatChanges": true
   },
   "27": {
-    "dexNumber": 27,
     "name": "Sandshrew",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 75,
@@ -861,12 +833,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "28": {
-    "dexNumber": 28,
     "name": "Sandslash",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 100,
@@ -893,12 +864,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "29": {
-    "dexNumber": 29,
-    "name": "Nidoran-f",
-    "hasStatChanges": false,
+    "name": "Nidoran",
     "originalStats": {
       "hp": 55,
       "attack": 47,
@@ -925,12 +895,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "30": {
-    "dexNumber": 30,
     "name": "Nidorina",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 62,
@@ -957,12 +926,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "31": {
-    "dexNumber": 31,
     "name": "Nidoqueen",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 90,
       "attack": 82,
@@ -989,12 +957,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 10
-    }
+    },
+    "hasStatChanges": true
   },
   "32": {
-    "dexNumber": 32,
-    "name": "Nidoran-m",
-    "hasStatChanges": false,
+    "name": "Nidoran",
     "originalStats": {
       "hp": 46,
       "attack": 57,
@@ -1021,12 +988,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "33": {
-    "dexNumber": 33,
     "name": "Nidorino",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 61,
       "attack": 72,
@@ -1053,12 +1019,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "34": {
-    "dexNumber": 34,
     "name": "Nidoking",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 81,
       "attack": 92,
@@ -1085,12 +1050,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 10
-    }
+    },
+    "hasStatChanges": true
   },
   "35": {
-    "dexNumber": 35,
     "name": "Clefairy",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 45,
@@ -1117,12 +1081,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "36": {
-    "dexNumber": 36,
     "name": "Clefable",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 70,
@@ -1149,12 +1112,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "37": {
-    "dexNumber": 37,
     "name": "Vulpix",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 38,
       "attack": 41,
@@ -1181,12 +1143,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "38": {
-    "dexNumber": 38,
     "name": "Ninetales",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 73,
       "attack": 76,
@@ -1213,12 +1174,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "39": {
-    "dexNumber": 39,
     "name": "Jigglypuff",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 115,
       "attack": 45,
@@ -1245,12 +1205,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "40": {
-    "dexNumber": 40,
     "name": "Wigglytuff",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 140,
       "attack": 70,
@@ -1267,7 +1226,7 @@
       "spAtk": 85,
       "spDef": 65,
       "speed": 45,
-      "total": 450
+      "total": 468
     },
     "difference": {
       "hp": 8,
@@ -1276,13 +1235,12 @@
       "spAtk": 10,
       "spDef": 15,
       "speed": 0,
-      "total": 25
-    }
+      "total": 43
+    },
+    "hasStatChanges": true
   },
   "41": {
-    "dexNumber": 41,
     "name": "Zubat",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 45,
@@ -1309,12 +1267,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "42": {
-    "dexNumber": 42,
     "name": "Golbat",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 80,
@@ -1341,12 +1298,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "43": {
-    "dexNumber": 43,
     "name": "Oddish",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 50,
@@ -1373,12 +1329,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "44": {
-    "dexNumber": 44,
     "name": "Gloom",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 65,
@@ -1405,12 +1360,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "45": {
-    "dexNumber": 45,
     "name": "Vileplume",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 75,
       "attack": 80,
@@ -1437,12 +1391,11 @@
       "spDef": 10,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "46": {
-    "dexNumber": 46,
     "name": "Paras",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 70,
@@ -1469,12 +1422,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "47": {
-    "dexNumber": 47,
     "name": "Parasect",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 95,
@@ -1501,12 +1453,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 40
-    }
+    },
+    "hasStatChanges": true
   },
   "48": {
-    "dexNumber": 48,
     "name": "Venonat",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 55,
@@ -1533,12 +1484,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "49": {
-    "dexNumber": 49,
     "name": "Venomoth",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 65,
@@ -1565,12 +1515,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 25
-    }
+    },
+    "hasStatChanges": true
   },
   "50": {
-    "dexNumber": 50,
     "name": "Diglett",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 10,
       "attack": 55,
@@ -1597,29 +1546,28 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "51": {
-    "dexNumber": 51,
     "name": "Dugtrio",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 35,
-      "attack": 100,
+      "attack": 80,
       "defense": 50,
       "spAtk": 50,
       "spDef": 70,
       "speed": 120,
-      "total": 425
+      "total": 405
     },
     "sacredGoldStats": {
       "hp": 35,
-      "attack": 100,
+      "attack": 80,
       "defense": 50,
       "spAtk": 50,
       "spDef": 70,
       "speed": 120,
-      "total": 425
+      "total": 405
     },
     "difference": {
       "hp": 0,
@@ -1629,12 +1577,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "52": {
-    "dexNumber": 52,
     "name": "Meowth",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 45,
@@ -1661,12 +1608,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "53": {
-    "dexNumber": 53,
     "name": "Persian",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 70,
@@ -1693,12 +1639,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "54": {
-    "dexNumber": 54,
     "name": "Psyduck",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 52,
@@ -1725,12 +1670,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "55": {
-    "dexNumber": 55,
     "name": "Golduck",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 82,
@@ -1757,12 +1701,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "56": {
-    "dexNumber": 56,
     "name": "Mankey",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 80,
@@ -1789,12 +1732,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "57": {
-    "dexNumber": 57,
     "name": "Primeape",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 105,
@@ -1821,12 +1763,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "58": {
-    "dexNumber": 58,
     "name": "Growlithe",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 70,
@@ -1853,12 +1794,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "59": {
-    "dexNumber": 59,
     "name": "Arcanine",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 110,
@@ -1885,12 +1825,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "60": {
-    "dexNumber": 60,
     "name": "Poliwag",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 50,
@@ -1917,12 +1856,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "61": {
-    "dexNumber": 61,
     "name": "Poliwhirl",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 65,
@@ -1949,12 +1887,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "62": {
-    "dexNumber": 62,
     "name": "Poliwrath",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 90,
       "attack": 85,
@@ -1981,12 +1918,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 15
-    }
+    },
+    "hasStatChanges": true
   },
   "63": {
-    "dexNumber": 63,
     "name": "Abra",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 25,
       "attack": 20,
@@ -2013,12 +1949,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "64": {
-    "dexNumber": 64,
     "name": "Kadabra",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 35,
@@ -2045,12 +1980,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "65": {
-    "dexNumber": 65,
     "name": "Alakazam",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 50,
@@ -2077,12 +2011,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "66": {
-    "dexNumber": 66,
     "name": "Machop",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 80,
@@ -2109,12 +2042,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "67": {
-    "dexNumber": 67,
     "name": "Machoke",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 100,
@@ -2141,12 +2073,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "68": {
-    "dexNumber": 68,
     "name": "Machamp",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 130,
@@ -2173,12 +2104,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "69": {
-    "dexNumber": 69,
     "name": "Bellsprout",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 75,
@@ -2205,12 +2135,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "70": {
-    "dexNumber": 70,
     "name": "Weepinbell",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 90,
@@ -2237,12 +2166,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "71": {
-    "dexNumber": 71,
     "name": "Victreebel",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 80,
       "attack": 105,
@@ -2269,12 +2197,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "72": {
-    "dexNumber": 72,
     "name": "Tentacool",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 40,
@@ -2301,12 +2228,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "73": {
-    "dexNumber": 73,
     "name": "Tentacruel",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 70,
@@ -2333,12 +2259,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "74": {
-    "dexNumber": 74,
     "name": "Geodude",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 80,
@@ -2365,12 +2290,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "75": {
-    "dexNumber": 75,
     "name": "Graveler",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 95,
@@ -2397,12 +2321,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "76": {
-    "dexNumber": 76,
     "name": "Golem",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 110,
@@ -2429,12 +2352,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "77": {
-    "dexNumber": 77,
     "name": "Ponyta",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 85,
@@ -2461,12 +2383,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "78": {
-    "dexNumber": 78,
     "name": "Rapidash",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 100,
@@ -2493,12 +2414,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "79": {
-    "dexNumber": 79,
     "name": "Slowpoke",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 65,
@@ -2525,12 +2445,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "80": {
-    "dexNumber": 80,
     "name": "Slowbro",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 75,
@@ -2557,12 +2476,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "81": {
-    "dexNumber": 81,
     "name": "Magnemite",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 25,
       "attack": 35,
@@ -2589,12 +2507,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "82": {
-    "dexNumber": 82,
     "name": "Magneton",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 60,
@@ -2621,12 +2538,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "83": {
-    "dexNumber": 83,
-    "name": "Farfetchd",
-    "hasStatChanges": true,
+    "name": "Farfetch'd",
     "originalStats": {
       "hp": 52,
       "attack": 65,
@@ -2653,12 +2569,11 @@
       "spDef": 3,
       "speed": 45,
       "total": 98
-    }
+    },
+    "hasStatChanges": true
   },
   "84": {
-    "dexNumber": 84,
     "name": "Doduo",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 85,
@@ -2685,20 +2600,19 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "85": {
-    "dexNumber": 85,
     "name": "Dodrio",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 110,
       "defense": 70,
       "spAtk": 60,
       "spDef": 60,
-      "speed": 110,
-      "total": 470
+      "speed": 100,
+      "total": 460
     },
     "sacredGoldStats": {
       "hp": 60,
@@ -2706,8 +2620,8 @@
       "defense": 70,
       "spAtk": 60,
       "spDef": 60,
-      "speed": 110,
-      "total": 470
+      "speed": 100,
+      "total": 460
     },
     "difference": {
       "hp": 0,
@@ -2717,12 +2631,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "86": {
-    "dexNumber": 86,
     "name": "Seel",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 45,
@@ -2749,12 +2662,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "87": {
-    "dexNumber": 87,
     "name": "Dewgong",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 90,
       "attack": 70,
@@ -2781,12 +2693,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 10
-    }
+    },
+    "hasStatChanges": true
   },
   "88": {
-    "dexNumber": 88,
     "name": "Grimer",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 80,
@@ -2813,12 +2724,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "89": {
-    "dexNumber": 89,
     "name": "Muk",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 105,
       "attack": 105,
@@ -2845,12 +2755,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "90": {
-    "dexNumber": 90,
     "name": "Shellder",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 65,
@@ -2877,12 +2786,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "91": {
-    "dexNumber": 91,
     "name": "Cloyster",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 95,
@@ -2909,12 +2817,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "92": {
-    "dexNumber": 92,
     "name": "Gastly",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 35,
@@ -2941,12 +2848,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "93": {
-    "dexNumber": 93,
     "name": "Haunter",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 50,
@@ -2973,12 +2879,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "94": {
-    "dexNumber": 94,
     "name": "Gengar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 65,
@@ -3005,12 +2910,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "95": {
-    "dexNumber": 95,
     "name": "Onix",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 35,
       "attack": 45,
@@ -3037,12 +2941,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 35
-    }
+    },
+    "hasStatChanges": true
   },
   "96": {
-    "dexNumber": 96,
     "name": "Drowzee",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 48,
@@ -3069,12 +2972,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "97": {
-    "dexNumber": 97,
     "name": "Hypno",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 85,
       "attack": 73,
@@ -3101,12 +3003,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "98": {
-    "dexNumber": 98,
     "name": "Krabby",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 105,
@@ -3133,12 +3034,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "99": {
-    "dexNumber": 99,
     "name": "Kingler",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 130,
@@ -3165,12 +3065,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "100": {
-    "dexNumber": 100,
     "name": "Voltorb",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 30,
@@ -3197,20 +3096,19 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "101": {
-    "dexNumber": 101,
     "name": "Electrode",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 50,
       "defense": 70,
       "spAtk": 80,
       "spDef": 80,
-      "speed": 150,
-      "total": 490
+      "speed": 140,
+      "total": 480
     },
     "sacredGoldStats": {
       "hp": 60,
@@ -3218,8 +3116,8 @@
       "defense": 70,
       "spAtk": 80,
       "spDef": 80,
-      "speed": 150,
-      "total": 490
+      "speed": 140,
+      "total": 480
     },
     "difference": {
       "hp": 0,
@@ -3229,12 +3127,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "102": {
-    "dexNumber": 102,
     "name": "Exeggcute",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 40,
@@ -3261,29 +3158,28 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "103": {
-    "dexNumber": 103,
     "name": "Exeggutor",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 95,
       "defense": 85,
       "spAtk": 125,
-      "spDef": 75,
+      "spDef": 65,
       "speed": 55,
-      "total": 530
+      "total": 520
     },
     "sacredGoldStats": {
       "hp": 95,
       "attack": 95,
       "defense": 85,
       "spAtk": 125,
-      "spDef": 75,
+      "spDef": 65,
       "speed": 55,
-      "total": 530
+      "total": 520
     },
     "difference": {
       "hp": 0,
@@ -3293,12 +3189,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "104": {
-    "dexNumber": 104,
     "name": "Cubone",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 50,
@@ -3325,12 +3220,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "105": {
-    "dexNumber": 105,
     "name": "Marowak",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 80,
@@ -3357,12 +3251,11 @@
       "spDef": 0,
       "speed": 25,
       "total": 25
-    }
+    },
+    "hasStatChanges": true
   },
   "106": {
-    "dexNumber": 106,
     "name": "Hitmonlee",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 120,
@@ -3389,12 +3282,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "107": {
-    "dexNumber": 107,
     "name": "Hitmonchan",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 105,
@@ -3421,12 +3313,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "108": {
-    "dexNumber": 108,
     "name": "Lickitung",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 55,
@@ -3453,12 +3344,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "109": {
-    "dexNumber": 109,
     "name": "Koffing",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 65,
@@ -3485,12 +3375,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "110": {
-    "dexNumber": 110,
     "name": "Weezing",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 90,
@@ -3517,12 +3406,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "111": {
-    "dexNumber": 111,
     "name": "Rhyhorn",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 85,
@@ -3549,12 +3437,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "112": {
-    "dexNumber": 112,
     "name": "Rhydon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 105,
       "attack": 130,
@@ -3581,12 +3468,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "113": {
-    "dexNumber": 113,
     "name": "Chansey",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 250,
       "attack": 5,
@@ -3613,12 +3499,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "114": {
-    "dexNumber": 114,
     "name": "Tangela",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 55,
@@ -3645,12 +3530,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "115": {
-    "dexNumber": 115,
     "name": "Kangaskhan",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 105,
       "attack": 95,
@@ -3677,12 +3561,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "116": {
-    "dexNumber": 116,
     "name": "Horsea",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 40,
@@ -3709,12 +3592,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "117": {
-    "dexNumber": 117,
     "name": "Seadra",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 55,
       "attack": 65,
@@ -3741,12 +3623,11 @@
       "spDef": 30,
       "speed": 0,
       "total": 50
-    }
+    },
+    "hasStatChanges": true
   },
   "118": {
-    "dexNumber": 118,
     "name": "Goldeen",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 67,
@@ -3773,12 +3654,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "119": {
-    "dexNumber": 119,
     "name": "Seaking",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 80,
       "attack": 92,
@@ -3805,12 +3685,11 @@
       "spDef": 0,
       "speed": 20,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "120": {
-    "dexNumber": 120,
     "name": "Staryu",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 45,
@@ -3837,12 +3716,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "121": {
-    "dexNumber": 121,
     "name": "Starmie",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 75,
@@ -3869,12 +3747,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "122": {
-    "dexNumber": 122,
-    "name": "Mr-mime",
-    "hasStatChanges": false,
+    "name": "Mr. Mime",
     "originalStats": {
       "hp": 40,
       "attack": 45,
@@ -3901,12 +3778,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "123": {
-    "dexNumber": 123,
     "name": "Scyther",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 110,
@@ -3933,12 +3809,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "124": {
-    "dexNumber": 124,
     "name": "Jynx",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 50,
@@ -3965,12 +3840,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 5
-    }
+    },
+    "hasStatChanges": true
   },
   "125": {
-    "dexNumber": 125,
     "name": "Electabuzz",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 83,
@@ -3997,12 +3871,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "126": {
-    "dexNumber": 126,
     "name": "Magmar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 95,
@@ -4029,12 +3902,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "127": {
-    "dexNumber": 127,
     "name": "Pinsir",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 125,
@@ -4061,12 +3933,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "128": {
-    "dexNumber": 128,
     "name": "Tauros",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 100,
@@ -4093,12 +3964,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "129": {
-    "dexNumber": 129,
     "name": "Magikarp",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 20,
       "attack": 10,
@@ -4125,12 +3995,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "130": {
-    "dexNumber": 130,
     "name": "Gyarados",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 125,
@@ -4157,12 +4026,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "131": {
-    "dexNumber": 131,
     "name": "Lapras",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 130,
       "attack": 85,
@@ -4189,12 +4057,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "132": {
-    "dexNumber": 132,
     "name": "Ditto",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 48,
       "attack": 48,
@@ -4221,12 +4088,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "133": {
-    "dexNumber": 133,
     "name": "Eevee",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 55,
@@ -4253,12 +4119,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "134": {
-    "dexNumber": 134,
     "name": "Vaporeon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 130,
       "attack": 65,
@@ -4285,12 +4150,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "135": {
-    "dexNumber": 135,
     "name": "Jolteon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 65,
@@ -4317,12 +4181,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "136": {
-    "dexNumber": 136,
     "name": "Flareon",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 130,
@@ -4349,12 +4212,11 @@
       "spDef": -45,
       "speed": 30,
       "total": 0
-    }
+    },
+    "hasStatChanges": true
   },
   "137": {
-    "dexNumber": 137,
     "name": "Porygon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 60,
@@ -4381,12 +4243,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "138": {
-    "dexNumber": 138,
     "name": "Omanyte",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 40,
@@ -4413,12 +4274,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "139": {
-    "dexNumber": 139,
     "name": "Omastar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 60,
@@ -4445,12 +4305,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "140": {
-    "dexNumber": 140,
     "name": "Kabuto",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 80,
@@ -4477,12 +4336,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "141": {
-    "dexNumber": 141,
     "name": "Kabutops",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 115,
@@ -4509,12 +4367,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "142": {
-    "dexNumber": 142,
     "name": "Aerodactyl",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 105,
@@ -4541,12 +4398,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "143": {
-    "dexNumber": 143,
     "name": "Snorlax",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 160,
       "attack": 110,
@@ -4573,12 +4429,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "144": {
-    "dexNumber": 144,
     "name": "Articuno",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 85,
@@ -4605,12 +4460,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "145": {
-    "dexNumber": 145,
     "name": "Zapdos",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 90,
@@ -4637,12 +4491,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "146": {
-    "dexNumber": 146,
     "name": "Moltres",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 100,
@@ -4669,12 +4522,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "147": {
-    "dexNumber": 147,
     "name": "Dratini",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 41,
       "attack": 64,
@@ -4701,12 +4553,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "148": {
-    "dexNumber": 148,
     "name": "Dragonair",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 61,
       "attack": 84,
@@ -4733,12 +4584,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "149": {
-    "dexNumber": 149,
     "name": "Dragonite",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 91,
       "attack": 134,
@@ -4765,12 +4615,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "150": {
-    "dexNumber": 150,
     "name": "Mewtwo",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 106,
       "attack": 110,
@@ -4797,12 +4646,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "151": {
-    "dexNumber": 151,
     "name": "Mew",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 100,
@@ -4829,12 +4677,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "152": {
-    "dexNumber": 152,
     "name": "Chikorita",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 49,
@@ -4861,12 +4708,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "153": {
-    "dexNumber": 153,
     "name": "Bayleef",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 62,
@@ -4893,12 +4739,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "154": {
-    "dexNumber": 154,
     "name": "Meganium",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 82,
@@ -4925,12 +4770,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "155": {
-    "dexNumber": 155,
     "name": "Cyndaquil",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 39,
       "attack": 52,
@@ -4957,12 +4801,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "156": {
-    "dexNumber": 156,
     "name": "Quilava",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 58,
       "attack": 64,
@@ -4989,12 +4832,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "157": {
-    "dexNumber": 157,
     "name": "Typhlosion",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 78,
       "attack": 84,
@@ -5021,12 +4863,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "158": {
-    "dexNumber": 158,
     "name": "Totodile",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 65,
@@ -5053,12 +4894,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "159": {
-    "dexNumber": 159,
     "name": "Croconaw",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 80,
@@ -5085,12 +4925,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "160": {
-    "dexNumber": 160,
     "name": "Feraligatr",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 85,
       "attack": 105,
@@ -5117,12 +4956,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "161": {
-    "dexNumber": 161,
     "name": "Sentret",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 46,
@@ -5149,12 +4987,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "162": {
-    "dexNumber": 162,
     "name": "Furret",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 85,
       "attack": 76,
@@ -5181,12 +5018,11 @@
       "spDef": 0,
       "speed": 18,
       "total": 28
-    }
+    },
+    "hasStatChanges": true
   },
   "163": {
-    "dexNumber": 163,
     "name": "Hoothoot",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 30,
@@ -5213,12 +5049,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "164": {
-    "dexNumber": 164,
     "name": "Noctowl",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 100,
       "attack": 50,
@@ -5245,12 +5080,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "165": {
-    "dexNumber": 165,
     "name": "Ledyba",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 40,
       "attack": 20,
@@ -5277,12 +5111,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "166": {
-    "dexNumber": 166,
     "name": "Ledian",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 55,
       "attack": 35,
@@ -5296,7 +5129,7 @@
       "hp": 55,
       "attack": 95,
       "defense": 50,
-      "spAtk": 55,
+      "spAtk": 35,
       "spDef": 110,
       "speed": 85,
       "total": 430
@@ -5305,16 +5138,15 @@
       "hp": 0,
       "attack": 60,
       "defense": 0,
-      "spAtk": 0,
+      "spAtk": -20,
       "spDef": 0,
       "speed": 0,
       "total": 40
-    }
+    },
+    "hasStatChanges": true
   },
   "167": {
-    "dexNumber": 167,
     "name": "Spinarak",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 60,
@@ -5341,27 +5173,26 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "168": {
-    "dexNumber": 168,
     "name": "Ariados",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 90,
       "defense": 70,
       "spAtk": 60,
-      "spDef": 70,
+      "spDef": 60,
       "speed": 40,
-      "total": 400
+      "total": 390
     },
     "sacredGoldStats": {
       "hp": 70,
       "attack": 90,
       "defense": 70,
       "spAtk": 60,
-      "spDef": 70,
+      "spDef": 60,
       "speed": 80,
       "total": 430
     },
@@ -5372,13 +5203,12 @@
       "spAtk": 0,
       "spDef": 0,
       "speed": 40,
-      "total": 30
-    }
+      "total": 40
+    },
+    "hasStatChanges": true
   },
   "169": {
-    "dexNumber": 169,
     "name": "Crobat",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 85,
       "attack": 90,
@@ -5405,12 +5235,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "170": {
-    "dexNumber": 170,
     "name": "Chinchou",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 38,
@@ -5437,12 +5266,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "171": {
-    "dexNumber": 171,
     "name": "Lanturn",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 125,
       "attack": 58,
@@ -5469,12 +5297,11 @@
       "spDef": 10,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "172": {
-    "dexNumber": 172,
     "name": "Pichu",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 20,
       "attack": 40,
@@ -5501,12 +5328,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "173": {
-    "dexNumber": 173,
     "name": "Cleffa",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 25,
@@ -5533,12 +5359,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "174": {
-    "dexNumber": 174,
     "name": "Igglybuff",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 30,
@@ -5565,12 +5390,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "175": {
-    "dexNumber": 175,
     "name": "Togepi",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 20,
@@ -5597,12 +5421,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "176": {
-    "dexNumber": 176,
     "name": "Togetic",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 40,
@@ -5629,12 +5452,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "177": {
-    "dexNumber": 177,
     "name": "Natu",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 50,
@@ -5661,12 +5483,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "178": {
-    "dexNumber": 178,
     "name": "Xatu",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 75,
@@ -5680,25 +5501,24 @@
       "hp": 65,
       "attack": 75,
       "defense": 70,
-      "spAtk": 100,
+      "spAtk": 95,
       "spDef": 70,
-      "speed": 100,
-      "total": 480
+      "speed": 95,
+      "total": 470
     },
     "difference": {
       "hp": 0,
       "attack": 0,
       "defense": 0,
-      "spAtk": 5,
+      "spAtk": 0,
       "spDef": 0,
-      "speed": 5,
-      "total": 10
-    }
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false
   },
   "179": {
-    "dexNumber": 179,
     "name": "Mareep",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 40,
@@ -5725,12 +5545,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "180": {
-    "dexNumber": 180,
     "name": "Flaaffy",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 55,
@@ -5757,12 +5576,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "181": {
-    "dexNumber": 181,
     "name": "Ampharos",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 75,
@@ -5789,12 +5607,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "182": {
-    "dexNumber": 182,
     "name": "Bellossom",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 75,
       "attack": 80,
@@ -5821,12 +5638,11 @@
       "spDef": 10,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "183": {
-    "dexNumber": 183,
     "name": "Marill",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 20,
@@ -5853,12 +5669,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "184": {
-    "dexNumber": 184,
     "name": "Azumarill",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 100,
       "attack": 50,
@@ -5875,7 +5690,7 @@
       "spAtk": 90,
       "spDef": 80,
       "speed": 50,
-      "total": 450
+      "total": 460
     },
     "difference": {
       "hp": 10,
@@ -5884,13 +5699,12 @@
       "spAtk": 40,
       "spDef": 0,
       "speed": 0,
-      "total": 40
-    }
+      "total": 50
+    },
+    "hasStatChanges": true
   },
   "185": {
-    "dexNumber": 185,
     "name": "Sudowoodo",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 100,
@@ -5917,12 +5731,11 @@
       "spDef": 15,
       "speed": 0,
       "total": 50
-    }
+    },
+    "hasStatChanges": true
   },
   "186": {
-    "dexNumber": 186,
     "name": "Politoed",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 90,
       "attack": 75,
@@ -5949,12 +5762,11 @@
       "spDef": 0,
       "speed": 5,
       "total": 15
-    }
+    },
+    "hasStatChanges": true
   },
   "187": {
-    "dexNumber": 187,
     "name": "Hoppip",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 35,
@@ -5981,12 +5793,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "188": {
-    "dexNumber": 188,
     "name": "Skiploom",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 45,
@@ -6013,12 +5824,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "189": {
-    "dexNumber": 189,
     "name": "Jumpluff",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 55,
@@ -6045,12 +5855,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "190": {
-    "dexNumber": 190,
     "name": "Aipom",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 70,
@@ -6077,12 +5886,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "191": {
-    "dexNumber": 191,
     "name": "Sunkern",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 30,
@@ -6109,12 +5917,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "192": {
-    "dexNumber": 192,
     "name": "Sunflora",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 75,
       "attack": 75,
@@ -6141,12 +5948,11 @@
       "spDef": 10,
       "speed": 0,
       "total": 65
-    }
+    },
+    "hasStatChanges": true
   },
   "193": {
-    "dexNumber": 193,
     "name": "Yanma",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 65,
@@ -6173,12 +5979,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "194": {
-    "dexNumber": 194,
     "name": "Wooper",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 45,
@@ -6205,12 +6010,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "195": {
-    "dexNumber": 195,
     "name": "Quagsire",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 95,
       "attack": 85,
@@ -6222,7 +6026,7 @@
     },
     "sacredGoldStats": {
       "hp": 95,
-      "attack": 85,
+      "attack": 95,
       "defense": 95,
       "spAtk": 65,
       "spDef": 65,
@@ -6231,18 +6035,17 @@
     },
     "difference": {
       "hp": 0,
-      "attack": 0,
+      "attack": 10,
       "defense": 10,
       "spAtk": 0,
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "196": {
-    "dexNumber": 196,
     "name": "Espeon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 65,
@@ -6269,12 +6072,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "197": {
-    "dexNumber": 197,
     "name": "Umbreon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 65,
@@ -6301,12 +6103,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "198": {
-    "dexNumber": 198,
     "name": "Murkrow",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 85,
@@ -6333,12 +6134,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "199": {
-    "dexNumber": 199,
     "name": "Slowking",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 75,
@@ -6365,12 +6165,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "200": {
-    "dexNumber": 200,
     "name": "Misdreavus",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 60,
@@ -6397,12 +6196,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "201": {
-    "dexNumber": 201,
     "name": "Unown",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 48,
       "attack": 72,
@@ -6429,12 +6227,11 @@
       "spDef": 20,
       "speed": 20,
       "total": 120
-    }
+    },
+    "hasStatChanges": true
   },
   "202": {
-    "dexNumber": 202,
     "name": "Wobbuffet",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 190,
       "attack": 33,
@@ -6461,12 +6258,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "203": {
-    "dexNumber": 203,
     "name": "Girafarig",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 80,
@@ -6493,12 +6289,11 @@
       "spDef": 0,
       "speed": 20,
       "total": 40
-    }
+    },
+    "hasStatChanges": true
   },
   "204": {
-    "dexNumber": 204,
     "name": "Pineco",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 65,
@@ -6525,12 +6320,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "205": {
-    "dexNumber": 205,
     "name": "Forretress",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 90,
@@ -6557,12 +6351,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "206": {
-    "dexNumber": 206,
     "name": "Dunsparce",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 100,
       "attack": 70,
@@ -6579,7 +6372,7 @@
       "spAtk": 65,
       "spDef": 65,
       "speed": 45,
-      "total": 440
+      "total": 430
     },
     "difference": {
       "hp": 5,
@@ -6588,13 +6381,12 @@
       "spAtk": 0,
       "spDef": 0,
       "speed": 0,
-      "total": 25
-    }
+      "total": 15
+    },
+    "hasStatChanges": true
   },
   "207": {
-    "dexNumber": 207,
     "name": "Gligar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 75,
@@ -6621,12 +6413,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "208": {
-    "dexNumber": 208,
     "name": "Steelix",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 75,
       "attack": 85,
@@ -6653,12 +6444,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 5
-    }
+    },
+    "hasStatChanges": true
   },
   "209": {
-    "dexNumber": 209,
     "name": "Snubbull",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 80,
@@ -6685,12 +6475,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "210": {
-    "dexNumber": 210,
     "name": "Granbull",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 120,
@@ -6717,12 +6506,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "211": {
-    "dexNumber": 211,
     "name": "Qwilfish",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 95,
@@ -6749,12 +6537,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "212": {
-    "dexNumber": 212,
     "name": "Scizor",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 130,
@@ -6781,12 +6568,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "213": {
-    "dexNumber": 213,
     "name": "Shuckle",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 20,
       "attack": 10,
@@ -6813,12 +6599,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "214": {
-    "dexNumber": 214,
     "name": "Heracross",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 125,
@@ -6845,12 +6630,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "215": {
-    "dexNumber": 215,
     "name": "Sneasel",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 95,
@@ -6877,12 +6661,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "216": {
-    "dexNumber": 216,
     "name": "Teddiursa",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 80,
@@ -6909,12 +6692,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "217": {
-    "dexNumber": 217,
     "name": "Ursaring",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 130,
@@ -6941,12 +6723,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "218": {
-    "dexNumber": 218,
     "name": "Slugma",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 40,
@@ -6973,12 +6754,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "219": {
-    "dexNumber": 219,
     "name": "Magcargo",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 50,
       "attack": 50,
@@ -7005,12 +6785,11 @@
       "spDef": 35,
       "speed": 0,
       "total": 85
-    }
+    },
+    "hasStatChanges": true
   },
   "220": {
-    "dexNumber": 220,
     "name": "Swinub",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 50,
@@ -7037,12 +6816,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "221": {
-    "dexNumber": 221,
     "name": "Piloswine",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 100,
@@ -7069,12 +6847,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "222": {
-    "dexNumber": 222,
     "name": "Corsola",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 55,
       "attack": 55,
@@ -7101,12 +6878,11 @@
       "spDef": 25,
       "speed": 0,
       "total": 95
-    }
+    },
+    "hasStatChanges": true
   },
   "223": {
-    "dexNumber": 223,
     "name": "Remoraid",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 65,
@@ -7133,12 +6909,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "224": {
-    "dexNumber": 224,
     "name": "Octillery",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 105,
@@ -7165,12 +6940,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "225": {
-    "dexNumber": 225,
     "name": "Delibird",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 45,
       "attack": 55,
@@ -7181,28 +6955,27 @@
       "total": 330
     },
     "sacredGoldStats": {
-      "hp": 50,
-      "attack": 95,
-      "defense": 55,
-      "spAtk": 105,
-      "spDef": 55,
-      "speed": 115,
-      "total": 475
+      "hp": 45,
+      "attack": 55,
+      "defense": 45,
+      "spAtk": 65,
+      "spDef": 45,
+      "speed": 75,
+      "total": 330
     },
     "difference": {
-      "hp": 5,
-      "attack": 40,
-      "defense": 10,
-      "spAtk": 40,
-      "spDef": 10,
-      "speed": 40,
-      "total": 145
-    }
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false
   },
   "226": {
-    "dexNumber": 226,
     "name": "Mantine",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 40,
@@ -7229,12 +7002,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "227": {
-    "dexNumber": 227,
     "name": "Skarmory",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 80,
@@ -7261,12 +7033,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "228": {
-    "dexNumber": 228,
     "name": "Houndour",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 60,
@@ -7293,12 +7064,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "229": {
-    "dexNumber": 229,
     "name": "Houndoom",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 90,
@@ -7325,12 +7095,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "230": {
-    "dexNumber": 230,
     "name": "Kingdra",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 95,
@@ -7357,12 +7126,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "231": {
-    "dexNumber": 231,
     "name": "Phanpy",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 60,
@@ -7389,12 +7157,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "232": {
-    "dexNumber": 232,
     "name": "Donphan",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 120,
@@ -7421,12 +7188,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "233": {
-    "dexNumber": 233,
     "name": "Porygon2",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 85,
       "attack": 80,
@@ -7453,12 +7219,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "234": {
-    "dexNumber": 234,
     "name": "Stantler",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 73,
       "attack": 95,
@@ -7485,12 +7250,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 5
-    }
+    },
+    "hasStatChanges": true
   },
   "235": {
-    "dexNumber": 235,
     "name": "Smeargle",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 55,
       "attack": 20,
@@ -7517,12 +7281,11 @@
       "spDef": 0,
       "speed": 35,
       "total": 35
-    }
+    },
+    "hasStatChanges": true
   },
   "236": {
-    "dexNumber": 236,
     "name": "Tyrogue",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 35,
@@ -7549,12 +7312,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "237": {
-    "dexNumber": 237,
     "name": "Hitmontop",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 95,
@@ -7581,12 +7343,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "238": {
-    "dexNumber": 238,
     "name": "Smoochum",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 30,
@@ -7613,12 +7374,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "239": {
-    "dexNumber": 239,
     "name": "Elekid",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 63,
@@ -7645,12 +7405,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "240": {
-    "dexNumber": 240,
     "name": "Magby",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 75,
@@ -7677,12 +7436,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "241": {
-    "dexNumber": 241,
     "name": "Miltank",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 80,
@@ -7709,12 +7467,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "242": {
-    "dexNumber": 242,
     "name": "Blissey",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 255,
       "attack": 10,
@@ -7741,12 +7498,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "243": {
-    "dexNumber": 243,
     "name": "Raikou",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 85,
@@ -7773,12 +7529,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "244": {
-    "dexNumber": 244,
     "name": "Entei",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 115,
       "attack": 115,
@@ -7805,12 +7560,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "245": {
-    "dexNumber": 245,
     "name": "Suicune",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 75,
@@ -7837,12 +7591,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "246": {
-    "dexNumber": 246,
     "name": "Larvitar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 64,
@@ -7869,12 +7622,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "247": {
-    "dexNumber": 247,
     "name": "Pupitar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 84,
@@ -7901,12 +7653,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "248": {
-    "dexNumber": 248,
     "name": "Tyranitar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 134,
@@ -7933,12 +7684,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "249": {
-    "dexNumber": 249,
     "name": "Lugia",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 106,
       "attack": 90,
@@ -7965,12 +7715,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "250": {
-    "dexNumber": 250,
     "name": "Ho-oh",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 106,
       "attack": 130,
@@ -7997,12 +7746,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "251": {
-    "dexNumber": 251,
     "name": "Celebi",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 100,
@@ -8029,12 +7777,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "252": {
-    "dexNumber": 252,
     "name": "Treecko",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 45,
@@ -8061,12 +7808,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "253": {
-    "dexNumber": 253,
     "name": "Grovyle",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 65,
@@ -8093,12 +7839,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "254": {
-    "dexNumber": 254,
     "name": "Sceptile",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 85,
@@ -8125,12 +7870,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "255": {
-    "dexNumber": 255,
     "name": "Torchic",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 60,
@@ -8157,12 +7901,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "256": {
-    "dexNumber": 256,
     "name": "Combusken",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 85,
@@ -8189,12 +7932,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "257": {
-    "dexNumber": 257,
     "name": "Blaziken",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 120,
@@ -8221,12 +7963,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "258": {
-    "dexNumber": 258,
     "name": "Mudkip",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 70,
@@ -8253,12 +7994,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "259": {
-    "dexNumber": 259,
     "name": "Marshtomp",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 85,
@@ -8285,12 +8025,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "260": {
-    "dexNumber": 260,
     "name": "Swampert",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 110,
@@ -8317,12 +8056,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "261": {
-    "dexNumber": 261,
     "name": "Poochyena",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 55,
@@ -8349,12 +8087,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "262": {
-    "dexNumber": 262,
     "name": "Mightyena",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 90,
@@ -8381,12 +8118,11 @@
       "spDef": 0,
       "speed": 10,
       "total": 25
-    }
+    },
+    "hasStatChanges": true
   },
   "263": {
-    "dexNumber": 263,
     "name": "Zigzagoon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 38,
       "attack": 30,
@@ -8413,12 +8149,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "264": {
-    "dexNumber": 264,
     "name": "Linoone",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 78,
       "attack": 70,
@@ -8445,12 +8180,11 @@
       "spDef": 0,
       "speed": 5,
       "total": 25
-    }
+    },
+    "hasStatChanges": true
   },
   "265": {
-    "dexNumber": 265,
     "name": "Wurmple",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 45,
@@ -8477,12 +8211,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "266": {
-    "dexNumber": 266,
     "name": "Silcoon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 35,
@@ -8509,12 +8242,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "267": {
-    "dexNumber": 267,
     "name": "Beautifly",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 70,
@@ -8541,12 +8273,11 @@
       "spDef": 15,
       "speed": 20,
       "total": 50
-    }
+    },
+    "hasStatChanges": true
   },
   "268": {
-    "dexNumber": 268,
     "name": "Cascoon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 35,
@@ -8573,12 +8304,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "269": {
-    "dexNumber": 269,
     "name": "Dustox",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 50,
@@ -8594,8 +8324,8 @@
       "defense": 70,
       "spAtk": 65,
       "spDef": 105,
-      "speed": 85,
-      "total": 435
+      "speed": 65,
+      "total": 415
     },
     "difference": {
       "hp": 0,
@@ -8603,14 +8333,13 @@
       "defense": 0,
       "spAtk": 15,
       "spDef": 15,
-      "speed": 20,
-      "total": 50
-    }
+      "speed": 0,
+      "total": 30
+    },
+    "hasStatChanges": true
   },
   "270": {
-    "dexNumber": 270,
     "name": "Lotad",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 30,
@@ -8637,12 +8366,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "271": {
-    "dexNumber": 271,
     "name": "Lombre",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 50,
@@ -8669,12 +8397,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "272": {
-    "dexNumber": 272,
     "name": "Ludicolo",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 70,
@@ -8701,12 +8428,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "273": {
-    "dexNumber": 273,
     "name": "Seedot",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 40,
@@ -8733,12 +8459,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "274": {
-    "dexNumber": 274,
     "name": "Nuzleaf",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 70,
@@ -8765,12 +8490,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "275": {
-    "dexNumber": 275,
     "name": "Shiftry",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 100,
@@ -8797,12 +8521,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "276": {
-    "dexNumber": 276,
     "name": "Taillow",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 55,
@@ -8829,12 +8552,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "277": {
-    "dexNumber": 277,
     "name": "Swellow",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 85,
@@ -8861,12 +8583,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "278": {
-    "dexNumber": 278,
     "name": "Wingull",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 30,
@@ -8893,12 +8614,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "279": {
-    "dexNumber": 279,
     "name": "Pelipper",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 50,
@@ -8925,12 +8645,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "280": {
-    "dexNumber": 280,
     "name": "Ralts",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 28,
       "attack": 25,
@@ -8957,12 +8676,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "281": {
-    "dexNumber": 281,
     "name": "Kirlia",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 38,
       "attack": 35,
@@ -8989,12 +8707,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "282": {
-    "dexNumber": 282,
     "name": "Gardevoir",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 68,
       "attack": 65,
@@ -9021,12 +8738,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "283": {
-    "dexNumber": 283,
     "name": "Surskit",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 30,
@@ -9053,12 +8769,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "284": {
-    "dexNumber": 284,
     "name": "Masquerain",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 60,
@@ -9085,12 +8800,11 @@
       "spDef": 20,
       "speed": 30,
       "total": 70
-    }
+    },
+    "hasStatChanges": true
   },
   "285": {
-    "dexNumber": 285,
     "name": "Shroomish",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 40,
@@ -9117,12 +8831,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "286": {
-    "dexNumber": 286,
     "name": "Breloom",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 130,
@@ -9149,12 +8862,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "287": {
-    "dexNumber": 287,
     "name": "Slakoth",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 60,
@@ -9181,12 +8893,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "288": {
-    "dexNumber": 288,
     "name": "Vigoroth",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 80,
@@ -9213,12 +8924,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "289": {
-    "dexNumber": 289,
     "name": "Slaking",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 150,
       "attack": 160,
@@ -9245,12 +8955,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "290": {
-    "dexNumber": 290,
     "name": "Nincada",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 31,
       "attack": 45,
@@ -9277,12 +8986,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "291": {
-    "dexNumber": 291,
     "name": "Ninjask",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 61,
       "attack": 90,
@@ -9309,12 +9017,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "292": {
-    "dexNumber": 292,
     "name": "Shedinja",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 1,
       "attack": 90,
@@ -9341,12 +9048,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "293": {
-    "dexNumber": 293,
     "name": "Whismur",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 64,
       "attack": 51,
@@ -9373,12 +9079,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "294": {
-    "dexNumber": 294,
     "name": "Loudred",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 84,
       "attack": 71,
@@ -9405,12 +9110,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "295": {
-    "dexNumber": 295,
     "name": "Exploud",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 104,
       "attack": 91,
@@ -9437,12 +9141,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "296": {
-    "dexNumber": 296,
     "name": "Makuhita",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 72,
       "attack": 60,
@@ -9469,12 +9172,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "297": {
-    "dexNumber": 297,
     "name": "Hariyama",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 144,
       "attack": 120,
@@ -9501,12 +9203,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "298": {
-    "dexNumber": 298,
     "name": "Azurill",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 20,
@@ -9533,12 +9234,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "299": {
-    "dexNumber": 299,
     "name": "Nosepass",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 30,
       "attack": 45,
@@ -9565,12 +9265,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "300": {
-    "dexNumber": 300,
     "name": "Skitty",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 45,
@@ -9597,12 +9296,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "301": {
-    "dexNumber": 301,
     "name": "Delcatty",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 65,
@@ -9614,7 +9312,7 @@
     },
     "sacredGoldStats": {
       "hp": 70,
-      "attack": 65,
+      "attack": 75,
       "defense": 65,
       "spAtk": 95,
       "spDef": 55,
@@ -9623,18 +9321,17 @@
     },
     "difference": {
       "hp": 0,
-      "attack": 0,
+      "attack": 10,
       "defense": 0,
       "spAtk": 40,
       "spDef": 0,
       "speed": 20,
       "total": 70
-    }
+    },
+    "hasStatChanges": true
   },
   "302": {
-    "dexNumber": 302,
     "name": "Sableye",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 50,
       "attack": 75,
@@ -9661,12 +9358,11 @@
       "spDef": 20,
       "speed": 0,
       "total": 70
-    }
+    },
+    "hasStatChanges": true
   },
   "303": {
-    "dexNumber": 303,
     "name": "Mawile",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 50,
       "attack": 85,
@@ -9693,12 +9389,11 @@
       "spDef": 35,
       "speed": 0,
       "total": 70
-    }
+    },
+    "hasStatChanges": true
   },
   "304": {
-    "dexNumber": 304,
     "name": "Aron",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 70,
@@ -9725,12 +9420,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "305": {
-    "dexNumber": 305,
     "name": "Lairon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 90,
@@ -9757,12 +9451,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "306": {
-    "dexNumber": 306,
     "name": "Aggron",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 110,
@@ -9789,12 +9482,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "307": {
-    "dexNumber": 307,
     "name": "Meditite",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 40,
@@ -9821,12 +9513,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "308": {
-    "dexNumber": 308,
     "name": "Medicham",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 60,
@@ -9853,12 +9544,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "309": {
-    "dexNumber": 309,
     "name": "Electrike",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 45,
@@ -9885,12 +9575,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "310": {
-    "dexNumber": 310,
     "name": "Manectric",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 75,
@@ -9917,12 +9606,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "311": {
-    "dexNumber": 311,
     "name": "Plusle",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 50,
@@ -9949,12 +9637,11 @@
       "spDef": 10,
       "speed": 20,
       "total": 45
-    }
+    },
+    "hasStatChanges": true
   },
   "312": {
-    "dexNumber": 312,
     "name": "Minun",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 40,
@@ -9981,12 +9668,11 @@
       "spDef": 5,
       "speed": 20,
       "total": 45
-    }
+    },
+    "hasStatChanges": true
   },
   "313": {
-    "dexNumber": 313,
     "name": "Volbeat",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 73,
@@ -9998,27 +9684,26 @@
     },
     "sacredGoldStats": {
       "hp": 80,
-      "attack": 73,
+      "attack": 30,
       "defense": 60,
       "spAtk": 100,
-      "spDef": 75,
+      "spDef": 90,
       "speed": 90,
       "total": 450
     },
     "difference": {
       "hp": 15,
-      "attack": 0,
+      "attack": -43,
       "defense": 5,
       "spAtk": 53,
-      "spDef": 0,
+      "spDef": 15,
       "speed": 5,
       "total": 50
-    }
+    },
+    "hasStatChanges": true
   },
   "314": {
-    "dexNumber": 314,
     "name": "Illumise",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 47,
@@ -10030,27 +9715,26 @@
     },
     "sacredGoldStats": {
       "hp": 80,
-      "attack": 47,
+      "attack": 30,
       "defense": 60,
       "spAtk": 90,
-      "spDef": 75,
+      "spDef": 100,
       "speed": 90,
       "total": 450
     },
     "difference": {
       "hp": 15,
-      "attack": 0,
+      "attack": -17,
       "defense": 5,
       "spAtk": 17,
-      "spDef": 0,
+      "spDef": 25,
       "speed": 5,
       "total": 50
-    }
+    },
+    "hasStatChanges": true
   },
   "315": {
-    "dexNumber": 315,
     "name": "Roselia",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 60,
@@ -10077,12 +9761,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "316": {
-    "dexNumber": 316,
     "name": "Gulpin",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 43,
@@ -10109,12 +9792,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "317": {
-    "dexNumber": 317,
     "name": "Swalot",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 100,
       "attack": 73,
@@ -10141,12 +9823,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "318": {
-    "dexNumber": 318,
     "name": "Carvanha",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 90,
@@ -10173,12 +9854,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "319": {
-    "dexNumber": 319,
     "name": "Sharpedo",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 120,
@@ -10205,12 +9885,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "320": {
-    "dexNumber": 320,
     "name": "Wailmer",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 130,
       "attack": 70,
@@ -10237,12 +9916,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "321": {
-    "dexNumber": 321,
     "name": "Wailord",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 170,
       "attack": 90,
@@ -10269,12 +9947,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "322": {
-    "dexNumber": 322,
     "name": "Numel",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 60,
@@ -10301,12 +9978,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "323": {
-    "dexNumber": 323,
     "name": "Camerupt",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 100,
@@ -10333,12 +10009,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "324": {
-    "dexNumber": 324,
     "name": "Torkoal",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 85,
@@ -10365,12 +10040,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "325": {
-    "dexNumber": 325,
     "name": "Spoink",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 25,
@@ -10397,12 +10071,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "326": {
-    "dexNumber": 326,
     "name": "Grumpig",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 45,
@@ -10429,12 +10102,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "327": {
-    "dexNumber": 327,
     "name": "Spinda",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 60,
@@ -10445,28 +10117,27 @@
       "total": 360
     },
     "sacredGoldStats": {
-      "hp": 60,
-      "attack": 60,
-      "defense": 60,
-      "spAtk": 60,
-      "spDef": 60,
-      "speed": 60,
+      "hp": 80,
+      "attack": 80,
+      "defense": 80,
+      "spAtk": 80,
+      "spDef": 80,
+      "speed": 80,
       "total": 480
     },
     "difference": {
-      "hp": 0,
-      "attack": 0,
-      "defense": 0,
-      "spAtk": 0,
-      "spDef": 0,
-      "speed": 0,
+      "hp": 20,
+      "attack": 20,
+      "defense": 20,
+      "spAtk": 20,
+      "spDef": 20,
+      "speed": 20,
       "total": 120
-    }
+    },
+    "hasStatChanges": true
   },
   "328": {
-    "dexNumber": 328,
     "name": "Trapinch",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 100,
@@ -10493,12 +10164,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "329": {
-    "dexNumber": 329,
     "name": "Vibrava",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 70,
@@ -10525,12 +10195,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "330": {
-    "dexNumber": 330,
     "name": "Flygon",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 80,
       "attack": 100,
@@ -10557,12 +10226,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "331": {
-    "dexNumber": 331,
     "name": "Cacnea",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 85,
@@ -10589,12 +10257,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "332": {
-    "dexNumber": 332,
     "name": "Cacturne",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 115,
@@ -10621,12 +10288,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "333": {
-    "dexNumber": 333,
     "name": "Swablu",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 40,
@@ -10653,12 +10319,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "334": {
-    "dexNumber": 334,
     "name": "Altaria",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 75,
       "attack": 70,
@@ -10685,12 +10350,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "335": {
-    "dexNumber": 335,
     "name": "Zangoose",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 73,
       "attack": 115,
@@ -10717,12 +10381,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "336": {
-    "dexNumber": 336,
     "name": "Seviper",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 73,
       "attack": 100,
@@ -10749,12 +10412,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "337": {
-    "dexNumber": 337,
     "name": "Lunatone",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 55,
@@ -10781,12 +10443,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "338": {
-    "dexNumber": 338,
     "name": "Solrock",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 95,
@@ -10813,12 +10474,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "339": {
-    "dexNumber": 339,
     "name": "Barboach",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 48,
@@ -10845,12 +10505,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "340": {
-    "dexNumber": 340,
     "name": "Whiscash",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 110,
       "attack": 78,
@@ -10877,12 +10536,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "341": {
-    "dexNumber": 341,
     "name": "Corphish",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 43,
       "attack": 80,
@@ -10909,12 +10567,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "342": {
-    "dexNumber": 342,
     "name": "Crawdaunt",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 63,
       "attack": 120,
@@ -10941,12 +10598,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "343": {
-    "dexNumber": 343,
     "name": "Baltoy",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 40,
@@ -10973,12 +10629,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "344": {
-    "dexNumber": 344,
     "name": "Claydol",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 70,
@@ -11005,12 +10660,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "345": {
-    "dexNumber": 345,
     "name": "Lileep",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 66,
       "attack": 41,
@@ -11037,12 +10691,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "346": {
-    "dexNumber": 346,
     "name": "Cradily",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 86,
       "attack": 81,
@@ -11069,12 +10722,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "347": {
-    "dexNumber": 347,
     "name": "Anorith",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 95,
@@ -11101,12 +10753,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "348": {
-    "dexNumber": 348,
     "name": "Armaldo",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 125,
@@ -11133,12 +10784,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "349": {
-    "dexNumber": 349,
     "name": "Feebas",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 20,
       "attack": 15,
@@ -11165,12 +10815,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "350": {
-    "dexNumber": 350,
     "name": "Milotic",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 60,
@@ -11197,12 +10846,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "351": {
-    "dexNumber": 351,
     "name": "Castform",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 70,
@@ -11229,12 +10877,11 @@
       "spDef": 10,
       "speed": 10,
       "total": 60
-    }
+    },
+    "hasStatChanges": true
   },
   "352": {
-    "dexNumber": 352,
     "name": "Kecleon",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 90,
@@ -11261,12 +10908,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 40
-    }
+    },
+    "hasStatChanges": true
   },
   "353": {
-    "dexNumber": 353,
     "name": "Shuppet",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 44,
       "attack": 75,
@@ -11293,12 +10939,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 10
-    }
+    },
+    "hasStatChanges": true
   },
   "354": {
-    "dexNumber": 354,
     "name": "Banette",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 64,
       "attack": 115,
@@ -11325,12 +10970,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "355": {
-    "dexNumber": 355,
     "name": "Duskull",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 20,
       "attack": 40,
@@ -11357,12 +11001,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "356": {
-    "dexNumber": 356,
     "name": "Dusclops",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 70,
@@ -11389,12 +11032,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "357": {
-    "dexNumber": 357,
     "name": "Tropius",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 99,
       "attack": 68,
@@ -11421,12 +11063,11 @@
       "spDef": 3,
       "speed": 14,
       "total": 75
-    }
+    },
+    "hasStatChanges": true
   },
   "358": {
-    "dexNumber": 358,
     "name": "Chimecho",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 65,
       "attack": 50,
@@ -11453,12 +11094,11 @@
       "spDef": 20,
       "speed": 25,
       "total": 60
-    }
+    },
+    "hasStatChanges": true
   },
   "359": {
-    "dexNumber": 359,
     "name": "Absol",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 130,
@@ -11485,12 +11125,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "360": {
-    "dexNumber": 360,
     "name": "Wynaut",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 23,
@@ -11517,12 +11156,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "361": {
-    "dexNumber": 361,
     "name": "Snorunt",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 50,
@@ -11549,12 +11187,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "362": {
-    "dexNumber": 362,
     "name": "Glalie",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 80,
       "attack": 80,
@@ -11569,8 +11206,8 @@
       "attack": 100,
       "defense": 120,
       "spAtk": 80,
-      "spDef": 80,
-      "speed": 80,
+      "spDef": 60,
+      "speed": 60,
       "total": 500
     },
     "difference": {
@@ -11578,15 +11215,14 @@
       "attack": 20,
       "defense": 40,
       "spAtk": 0,
-      "spDef": 0,
-      "speed": 0,
+      "spDef": -20,
+      "speed": -20,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "363": {
-    "dexNumber": 363,
     "name": "Spheal",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 40,
@@ -11613,12 +11249,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "364": {
-    "dexNumber": 364,
     "name": "Sealeo",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 60,
@@ -11645,12 +11280,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "365": {
-    "dexNumber": 365,
     "name": "Walrein",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 110,
       "attack": 80,
@@ -11677,12 +11311,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "366": {
-    "dexNumber": 366,
     "name": "Clamperl",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 35,
       "attack": 64,
@@ -11709,12 +11342,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "367": {
-    "dexNumber": 367,
     "name": "Huntail",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 104,
@@ -11741,12 +11373,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "368": {
-    "dexNumber": 368,
     "name": "Gorebyss",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 84,
@@ -11773,12 +11404,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "369": {
-    "dexNumber": 369,
     "name": "Relicanth",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 90,
@@ -11805,12 +11435,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "370": {
-    "dexNumber": 370,
     "name": "Luvdisc",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 43,
       "attack": 30,
@@ -11837,12 +11466,11 @@
       "spDef": 15,
       "speed": 28,
       "total": 120
-    }
+    },
+    "hasStatChanges": true
   },
   "371": {
-    "dexNumber": 371,
     "name": "Bagon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 75,
@@ -11869,12 +11497,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "372": {
-    "dexNumber": 372,
     "name": "Shelgon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 95,
@@ -11901,12 +11528,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "373": {
-    "dexNumber": 373,
     "name": "Salamence",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 135,
@@ -11933,12 +11559,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "374": {
-    "dexNumber": 374,
     "name": "Beldum",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 55,
@@ -11965,12 +11590,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "375": {
-    "dexNumber": 375,
     "name": "Metang",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 75,
@@ -11997,12 +11621,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "376": {
-    "dexNumber": 376,
     "name": "Metagross",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 135,
@@ -12029,12 +11652,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "377": {
-    "dexNumber": 377,
     "name": "Regirock",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 100,
@@ -12061,12 +11683,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "378": {
-    "dexNumber": 378,
     "name": "Regice",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 50,
@@ -12093,12 +11714,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "379": {
-    "dexNumber": 379,
     "name": "Registeel",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 75,
@@ -12125,12 +11745,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "380": {
-    "dexNumber": 380,
     "name": "Latias",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 80,
@@ -12157,12 +11776,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "381": {
-    "dexNumber": 381,
     "name": "Latios",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 90,
@@ -12189,12 +11807,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "382": {
-    "dexNumber": 382,
     "name": "Kyogre",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 100,
@@ -12221,12 +11838,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "383": {
-    "dexNumber": 383,
     "name": "Groudon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 150,
@@ -12253,12 +11869,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "384": {
-    "dexNumber": 384,
     "name": "Rayquaza",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 105,
       "attack": 150,
@@ -12285,12 +11900,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "385": {
-    "dexNumber": 385,
     "name": "Jirachi",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 100,
@@ -12317,12 +11931,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "386": {
-    "dexNumber": 386,
-    "name": "Deoxys-normal",
-    "hasStatChanges": false,
+    "name": "Deoxys",
     "originalStats": {
       "hp": 50,
       "attack": 150,
@@ -12349,12 +11962,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "387": {
-    "dexNumber": 387,
     "name": "Turtwig",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 68,
@@ -12381,12 +11993,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "388": {
-    "dexNumber": 388,
     "name": "Grotle",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 89,
@@ -12413,12 +12024,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "389": {
-    "dexNumber": 389,
     "name": "Torterra",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 95,
       "attack": 109,
@@ -12445,12 +12055,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "390": {
-    "dexNumber": 390,
     "name": "Chimchar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 44,
       "attack": 58,
@@ -12477,12 +12086,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "391": {
-    "dexNumber": 391,
     "name": "Monferno",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 64,
       "attack": 78,
@@ -12509,12 +12117,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "392": {
-    "dexNumber": 392,
     "name": "Infernape",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 76,
       "attack": 104,
@@ -12541,12 +12148,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "393": {
-    "dexNumber": 393,
     "name": "Piplup",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 53,
       "attack": 51,
@@ -12573,12 +12179,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "394": {
-    "dexNumber": 394,
     "name": "Prinplup",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 64,
       "attack": 66,
@@ -12605,12 +12210,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "395": {
-    "dexNumber": 395,
     "name": "Empoleon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 84,
       "attack": 86,
@@ -12637,12 +12241,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "396": {
-    "dexNumber": 396,
     "name": "Starly",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 55,
@@ -12669,12 +12272,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "397": {
-    "dexNumber": 397,
     "name": "Staravia",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 75,
@@ -12701,12 +12303,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "398": {
-    "dexNumber": 398,
     "name": "Staraptor",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 85,
       "attack": 120,
@@ -12733,12 +12334,11 @@
       "spDef": 15,
       "speed": 0,
       "total": 25
-    }
+    },
+    "hasStatChanges": true
   },
   "399": {
-    "dexNumber": 399,
     "name": "Bidoof",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 59,
       "attack": 45,
@@ -12765,12 +12365,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "400": {
-    "dexNumber": 400,
     "name": "Bibarel",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 79,
       "attack": 85,
@@ -12781,28 +12380,27 @@
       "total": 410
     },
     "sacredGoldStats": {
-      "hp": 79,
-      "attack": 85,
+      "hp": 89,
+      "attack": 95,
       "defense": 60,
-      "spAtk": 55,
+      "spAtk": 67,
       "spDef": 60,
       "speed": 71,
-      "total": 410
+      "total": 442
     },
     "difference": {
-      "hp": 0,
-      "attack": 0,
+      "hp": 10,
+      "attack": 10,
       "defense": 0,
-      "spAtk": 0,
+      "spAtk": 12,
       "spDef": 0,
       "speed": 0,
-      "total": 0
-    }
+      "total": 32
+    },
+    "hasStatChanges": true
   },
   "401": {
-    "dexNumber": 401,
     "name": "Kricketot",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 37,
       "attack": 25,
@@ -12829,12 +12427,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "402": {
-    "dexNumber": 402,
     "name": "Kricketune",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 77,
       "attack": 85,
@@ -12861,12 +12458,11 @@
       "spDef": 8,
       "speed": 9,
       "total": 36
-    }
+    },
+    "hasStatChanges": true
   },
   "403": {
-    "dexNumber": 403,
     "name": "Shinx",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 65,
@@ -12893,12 +12489,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "404": {
-    "dexNumber": 404,
     "name": "Luxio",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 85,
@@ -12925,12 +12520,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "405": {
-    "dexNumber": 405,
     "name": "Luxray",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 80,
       "attack": 120,
@@ -12957,12 +12551,11 @@
       "spDef": 0,
       "speed": 12,
       "total": 12
-    }
+    },
+    "hasStatChanges": true
   },
   "406": {
-    "dexNumber": 406,
     "name": "Budew",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 30,
@@ -12989,12 +12582,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "407": {
-    "dexNumber": 407,
     "name": "Roserade",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 70,
@@ -13021,12 +12613,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "408": {
-    "dexNumber": 408,
     "name": "Cranidos",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 67,
       "attack": 125,
@@ -13053,12 +12644,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "409": {
-    "dexNumber": 409,
     "name": "Rampardos",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 97,
       "attack": 165,
@@ -13085,12 +12675,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "410": {
-    "dexNumber": 410,
     "name": "Shieldon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 42,
@@ -13117,12 +12706,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "411": {
-    "dexNumber": 411,
     "name": "Bastiodon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 52,
@@ -13149,12 +12737,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "412": {
-    "dexNumber": 412,
     "name": "Burmy",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 29,
@@ -13181,12 +12768,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "413": {
-    "dexNumber": 413,
-    "name": "Wormadam-plant",
-    "hasStatChanges": true,
+    "name": "Wormadam",
     "originalStats": {
       "hp": 60,
       "attack": 59,
@@ -13198,8 +12784,8 @@
     },
     "sacredGoldStats": {
       "hp": 60,
-      "attack": 99,
-      "defense": 125,
+      "attack": 59,
+      "defense": 85,
       "spAtk": 99,
       "spDef": 125,
       "speed": 36,
@@ -13207,18 +12793,17 @@
     },
     "difference": {
       "hp": 0,
-      "attack": 40,
-      "defense": 40,
+      "attack": 0,
+      "defense": 0,
       "spAtk": 20,
       "spDef": 20,
       "speed": 0,
       "total": 40
-    }
+    },
+    "hasStatChanges": true
   },
   "414": {
-    "dexNumber": 414,
     "name": "Mothim",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 94,
@@ -13245,12 +12830,11 @@
       "spDef": 0,
       "speed": 25,
       "total": 40
-    }
+    },
+    "hasStatChanges": true
   },
   "415": {
-    "dexNumber": 415,
     "name": "Combee",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 30,
       "attack": 30,
@@ -13277,12 +12861,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "416": {
-    "dexNumber": 416,
     "name": "Vespiquen",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 80,
@@ -13309,12 +12892,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "417": {
-    "dexNumber": 417,
     "name": "Pachirisu",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 45,
@@ -13341,12 +12923,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 55
-    }
+    },
+    "hasStatChanges": true
   },
   "418": {
-    "dexNumber": 418,
     "name": "Buizel",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 65,
@@ -13373,12 +12954,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "419": {
-    "dexNumber": 419,
     "name": "Floatzel",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 85,
       "attack": 105,
@@ -13405,12 +12985,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "420": {
-    "dexNumber": 420,
     "name": "Cherubi",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 35,
@@ -13437,12 +13016,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "421": {
-    "dexNumber": 421,
     "name": "Cherrim",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 60,
@@ -13469,12 +13047,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "422": {
-    "dexNumber": 422,
     "name": "Shellos",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 76,
       "attack": 48,
@@ -13501,12 +13078,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "423": {
-    "dexNumber": 423,
     "name": "Gastrodon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 111,
       "attack": 83,
@@ -13533,12 +13109,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "424": {
-    "dexNumber": 424,
     "name": "Ambipom",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 100,
@@ -13565,12 +13140,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "425": {
-    "dexNumber": 425,
     "name": "Drifloon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 50,
@@ -13597,12 +13171,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "426": {
-    "dexNumber": 426,
     "name": "Drifblim",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 150,
       "attack": 80,
@@ -13629,12 +13202,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "427": {
-    "dexNumber": 427,
     "name": "Buneary",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 55,
       "attack": 66,
@@ -13661,12 +13233,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "428": {
-    "dexNumber": 428,
     "name": "Lopunny",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 76,
@@ -13693,12 +13264,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "429": {
-    "dexNumber": 429,
     "name": "Mismagius",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 60,
@@ -13725,12 +13295,11 @@
       "spDef": 5,
       "speed": 5,
       "total": 15
-    }
+    },
+    "hasStatChanges": true
   },
   "430": {
-    "dexNumber": 430,
     "name": "Honchkrow",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 100,
       "attack": 125,
@@ -13741,28 +13310,27 @@
       "total": 505
     },
     "sacredGoldStats": {
-      "hp": 105,
+      "hp": 100,
       "attack": 125,
       "defense": 52,
       "spAtk": 105,
       "spDef": 52,
       "speed": 71,
-      "total": 510
+      "total": 505
     },
     "difference": {
-      "hp": 5,
+      "hp": 0,
       "attack": 0,
       "defense": 0,
       "spAtk": 0,
       "spDef": 0,
       "speed": 0,
-      "total": 5
-    }
+      "total": 0
+    },
+    "hasStatChanges": false
   },
   "431": {
-    "dexNumber": 431,
     "name": "Glameow",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 49,
       "attack": 55,
@@ -13789,12 +13357,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "432": {
-    "dexNumber": 432,
     "name": "Purugly",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 71,
       "attack": 82,
@@ -13821,12 +13388,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 33
-    }
+    },
+    "hasStatChanges": true
   },
   "433": {
-    "dexNumber": 433,
     "name": "Chingling",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 30,
@@ -13853,12 +13419,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "434": {
-    "dexNumber": 434,
     "name": "Stunky",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 63,
       "attack": 63,
@@ -13885,12 +13450,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "435": {
-    "dexNumber": 435,
     "name": "Skuntank",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 103,
       "attack": 93,
@@ -13917,12 +13481,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 6
-    }
+    },
+    "hasStatChanges": true
   },
   "436": {
-    "dexNumber": 436,
     "name": "Bronzor",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 57,
       "attack": 24,
@@ -13949,12 +13512,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 10
-    }
+    },
+    "hasStatChanges": true
   },
   "437": {
-    "dexNumber": 437,
     "name": "Bronzong",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 67,
       "attack": 89,
@@ -13981,12 +13543,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "438": {
-    "dexNumber": 438,
     "name": "Bonsly",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 80,
@@ -14013,12 +13574,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "439": {
-    "dexNumber": 439,
-    "name": "Mime-jr",
-    "hasStatChanges": false,
+    "name": "Mime Jr.",
     "originalStats": {
       "hp": 20,
       "attack": 25,
@@ -14045,12 +13605,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "440": {
-    "dexNumber": 440,
     "name": "Happiny",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 5,
@@ -14077,12 +13636,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "441": {
-    "dexNumber": 441,
     "name": "Chatot",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 76,
       "attack": 65,
@@ -14109,12 +13667,11 @@
       "spDef": 0,
       "speed": 20,
       "total": 40
-    }
+    },
+    "hasStatChanges": true
   },
   "442": {
-    "dexNumber": 442,
     "name": "Spiritomb",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 50,
       "attack": 92,
@@ -14141,12 +13698,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "443": {
-    "dexNumber": 443,
     "name": "Gible",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 58,
       "attack": 70,
@@ -14173,12 +13729,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "444": {
-    "dexNumber": 444,
     "name": "Gabite",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 68,
       "attack": 90,
@@ -14205,12 +13760,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "445": {
-    "dexNumber": 445,
     "name": "Garchomp",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 108,
       "attack": 130,
@@ -14237,12 +13791,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "446": {
-    "dexNumber": 446,
     "name": "Munchlax",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 135,
       "attack": 85,
@@ -14269,12 +13822,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "447": {
-    "dexNumber": 447,
     "name": "Riolu",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 70,
@@ -14301,12 +13853,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "448": {
-    "dexNumber": 448,
     "name": "Lucario",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 110,
@@ -14333,12 +13884,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "449": {
-    "dexNumber": 449,
     "name": "Hippopotas",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 68,
       "attack": 72,
@@ -14365,12 +13915,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "450": {
-    "dexNumber": 450,
     "name": "Hippowdon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 108,
       "attack": 112,
@@ -14397,12 +13946,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "451": {
-    "dexNumber": 451,
     "name": "Skorupi",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 40,
       "attack": 50,
@@ -14429,12 +13977,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "452": {
-    "dexNumber": 452,
     "name": "Drapion",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 90,
@@ -14461,12 +14008,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "453": {
-    "dexNumber": 453,
     "name": "Croagunk",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 48,
       "attack": 61,
@@ -14493,12 +14039,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "454": {
-    "dexNumber": 454,
     "name": "Toxicroak",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 83,
       "attack": 106,
@@ -14525,12 +14070,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "455": {
-    "dexNumber": 455,
     "name": "Carnivine",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 74,
       "attack": 100,
@@ -14547,7 +14091,7 @@
       "spAtk": 90,
       "spDef": 72,
       "speed": 86,
-      "total": 480
+      "total": 514
     },
     "difference": {
       "hp": 0,
@@ -14556,13 +14100,12 @@
       "spAtk": 0,
       "spDef": 0,
       "speed": 40,
-      "total": 26
-    }
+      "total": 60
+    },
+    "hasStatChanges": true
   },
   "456": {
-    "dexNumber": 456,
     "name": "Finneon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 49,
       "attack": 49,
@@ -14589,12 +14132,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "457": {
-    "dexNumber": 457,
     "name": "Lumineon",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 69,
       "attack": 69,
@@ -14621,12 +14163,11 @@
       "spDef": 0,
       "speed": 10,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "458": {
-    "dexNumber": 458,
     "name": "Mantyke",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 20,
@@ -14653,12 +14194,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "459": {
-    "dexNumber": 459,
     "name": "Snover",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 60,
       "attack": 62,
@@ -14685,12 +14225,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "460": {
-    "dexNumber": 460,
     "name": "Abomasnow",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 90,
       "attack": 92,
@@ -14717,12 +14256,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 26
-    }
+    },
+    "hasStatChanges": true
   },
   "461": {
-    "dexNumber": 461,
     "name": "Weavile",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 120,
@@ -14749,12 +14287,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "462": {
-    "dexNumber": 462,
     "name": "Magnezone",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 70,
@@ -14781,12 +14318,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "463": {
-    "dexNumber": 463,
     "name": "Lickilicky",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 110,
       "attack": 85,
@@ -14813,12 +14349,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "464": {
-    "dexNumber": 464,
     "name": "Rhyperior",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 115,
       "attack": 140,
@@ -14845,12 +14380,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "465": {
-    "dexNumber": 465,
     "name": "Tangrowth",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 100,
@@ -14877,12 +14411,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "466": {
-    "dexNumber": 466,
     "name": "Electivire",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 123,
@@ -14909,12 +14442,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "467": {
-    "dexNumber": 467,
     "name": "Magmortar",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 95,
@@ -14941,12 +14473,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "468": {
-    "dexNumber": 468,
     "name": "Togekiss",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 85,
       "attack": 50,
@@ -14973,12 +14504,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "469": {
-    "dexNumber": 469,
     "name": "Yanmega",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 86,
       "attack": 76,
@@ -15005,12 +14535,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "470": {
-    "dexNumber": 470,
     "name": "Leafeon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 110,
@@ -15037,12 +14566,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "471": {
-    "dexNumber": 471,
     "name": "Glaceon",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 65,
       "attack": 60,
@@ -15069,12 +14597,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "472": {
-    "dexNumber": 472,
     "name": "Gliscor",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 95,
@@ -15101,12 +14628,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "473": {
-    "dexNumber": 473,
     "name": "Mamoswine",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 110,
       "attack": 130,
@@ -15133,12 +14659,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "474": {
-    "dexNumber": 474,
-    "name": "Porygon-z",
-    "hasStatChanges": false,
+    "name": "Porygon-Z",
     "originalStats": {
       "hp": 85,
       "attack": 80,
@@ -15165,12 +14690,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "475": {
-    "dexNumber": 475,
     "name": "Gallade",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 68,
       "attack": 125,
@@ -15197,12 +14721,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "476": {
-    "dexNumber": 476,
     "name": "Probopass",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 60,
       "attack": 55,
@@ -15229,12 +14752,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 10
-    }
+    },
+    "hasStatChanges": true
   },
   "477": {
-    "dexNumber": 477,
     "name": "Dusknoir",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 45,
       "attack": 100,
@@ -15261,12 +14783,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "478": {
-    "dexNumber": 478,
     "name": "Froslass",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 70,
       "attack": 80,
@@ -15293,12 +14814,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "479": {
-    "dexNumber": 479,
     "name": "Rotom",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 50,
       "attack": 50,
@@ -15325,12 +14845,11 @@
       "spDef": 0,
       "speed": 10,
       "total": 20
-    }
+    },
+    "hasStatChanges": true
   },
   "480": {
-    "dexNumber": 480,
     "name": "Uxie",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 75,
@@ -15357,12 +14876,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "481": {
-    "dexNumber": 481,
     "name": "Mesprit",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 80,
       "attack": 105,
@@ -15389,12 +14907,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "482": {
-    "dexNumber": 482,
     "name": "Azelf",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 75,
       "attack": 125,
@@ -15421,12 +14938,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "483": {
-    "dexNumber": 483,
     "name": "Dialga",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 120,
@@ -15453,12 +14969,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "484": {
-    "dexNumber": 484,
     "name": "Palkia",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 90,
       "attack": 120,
@@ -15485,12 +15000,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "485": {
-    "dexNumber": 485,
     "name": "Heatran",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 91,
       "attack": 90,
@@ -15517,12 +15031,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "486": {
-    "dexNumber": 486,
     "name": "Regigigas",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 110,
       "attack": 160,
@@ -15549,12 +15062,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "487": {
-    "dexNumber": 487,
-    "name": "Giratina-altered",
-    "hasStatChanges": false,
+    "name": "Giratina",
     "originalStats": {
       "hp": 150,
       "attack": 100,
@@ -15581,29 +15093,28 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "488": {
-    "dexNumber": 488,
     "name": "Cresselia",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 120,
       "attack": 70,
-      "defense": 110,
+      "defense": 120,
       "spAtk": 75,
-      "spDef": 120,
+      "spDef": 130,
       "speed": 85,
-      "total": 580
+      "total": 600
     },
     "sacredGoldStats": {
       "hp": 120,
       "attack": 70,
-      "defense": 110,
+      "defense": 120,
       "spAtk": 75,
-      "spDef": 120,
+      "spDef": 130,
       "speed": 85,
-      "total": 580
+      "total": 600
     },
     "difference": {
       "hp": 0,
@@ -15613,12 +15124,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "489": {
-    "dexNumber": 489,
     "name": "Phione",
-    "hasStatChanges": true,
     "originalStats": {
       "hp": 80,
       "attack": 80,
@@ -15629,28 +15139,27 @@
       "total": 480
     },
     "sacredGoldStats": {
-      "hp": 80,
-      "attack": 80,
-      "defense": 80,
-      "spAtk": 80,
-      "spDef": 80,
-      "speed": 80,
+      "hp": 85,
+      "attack": 85,
+      "defense": 85,
+      "spAtk": 85,
+      "spDef": 85,
+      "speed": 85,
       "total": 510
     },
     "difference": {
-      "hp": 0,
-      "attack": 0,
-      "defense": 0,
-      "spAtk": 0,
-      "spDef": 0,
-      "speed": 0,
+      "hp": 5,
+      "attack": 5,
+      "defense": 5,
+      "spAtk": 5,
+      "spDef": 5,
+      "speed": 5,
       "total": 30
-    }
+    },
+    "hasStatChanges": true
   },
   "490": {
-    "dexNumber": 490,
     "name": "Manaphy",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 100,
       "attack": 100,
@@ -15677,12 +15186,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "491": {
-    "dexNumber": 491,
     "name": "Darkrai",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 70,
       "attack": 90,
@@ -15709,12 +15217,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "492": {
-    "dexNumber": 492,
-    "name": "Shaymin-land",
-    "hasStatChanges": false,
+    "name": "Shaymin",
     "originalStats": {
       "hp": 100,
       "attack": 100,
@@ -15741,12 +15248,11 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   },
   "493": {
-    "dexNumber": 493,
     "name": "Arceus",
-    "hasStatChanges": false,
     "originalStats": {
       "hp": 120,
       "attack": 120,
@@ -15773,6 +15279,7 @@
       "spDef": 0,
       "speed": 0,
       "total": 0
-    }
+    },
+    "hasStatChanges": false
   }
 }

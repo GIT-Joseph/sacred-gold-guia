@@ -260,6 +260,19 @@
     "rawText": "#010 Caterpie \n+ Ability: Run Away \n+ Level Up Moves: Bug Bite (1), Snore (1)"
   },
   {
+    "dexNumber": 11,
+    "name": "Metapod",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 12,
     "name": "Butterfree",
     "hasChanges": true,
@@ -320,6 +333,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#013 Weedle \n+ Ability: Run Away \n+ Level Up Moves: Bug Bite (1)"
+  },
+  {
+    "dexNumber": 14,
+    "name": "Kakuna",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 15,
@@ -1192,6 +1218,19 @@
     "rawText": "#049 Venomoth \n+ Type Change: Bug / Poison -> Bug / Psychic \n+ Ability: Poison Heal {1} \n+ TM: Compatibility with TM04, Calm Mind. \n+ Stat Change: Special Attack (115), Total (475)  \n+ Level Up Moves: Signal Beam (19), Ominous Wind {31}, Baton Pass {37}, Giga Drain \n{41}, Sludge Bomb {47}"
   },
   {
+    "dexNumber": 50,
+    "name": "Diglett",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 51,
     "name": "Dugtrio",
     "hasChanges": true,
@@ -1205,6 +1244,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#051 Dugtrio \n+ Stat Changes: Attack (100), Total (425)"
+  },
+  {
+    "dexNumber": 52,
+    "name": "Meowth",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 53,
@@ -1281,6 +1333,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#055 Golduck \n+ Level Up Moves: Cross Chop (33), Hypnosis (62), Psychic (68), Petal Dance (73)"
+  },
+  {
+    "dexNumber": 56,
+    "name": "Mankey",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 57,
@@ -1798,6 +1863,32 @@
     "rawText": "#078 Rapidash \n+ Ability: Flame Body {1} \n+ Level Up Moves: Double Kick (1), Hypnosis (65), Jump Kick (74)"
   },
   {
+    "dexNumber": 79,
+    "name": "Slowpoke",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 80,
+    "name": "Slowbro",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 81,
     "name": "Magnemite",
     "hasChanges": true,
@@ -1992,6 +2083,19 @@
     "rawText": "#085 Dodrio \n+ Ability: Tangled Feet {1} \n+ Level Up Moves: Jump Kick (61), Brave Bird (68)"
   },
   {
+    "dexNumber": 86,
+    "name": "Seel",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 87,
     "name": "Dewgong",
     "hasChanges": true,
@@ -2063,6 +2167,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#090 Shellder \n+ Level Up Moves: BubbleBeam (1)"
+  },
+  {
+    "dexNumber": 91,
+    "name": "Cloyster",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 92,
@@ -2594,6 +2711,19 @@
     "rawText": "#113 Chansey \n+ Level Up Moves: Counter {27}, Fling (50)"
   },
   {
+    "dexNumber": 114,
+    "name": "Tangela",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 115,
     "name": "Kangaskhan",
     "hasChanges": true,
@@ -2616,6 +2746,19 @@
     "rawText": "#115 Kangaskhan \n+ Level Up Moves: Elemental Punches (1), Double-Edge (53)"
   },
   {
+    "dexNumber": 116,
+    "name": "Horsea",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 117,
     "name": "Seadra",
     "hasChanges": true,
@@ -2634,6 +2777,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#117 Seadra \n+ Stat Changes: HP (65), Attack (75), Special Defense (75), Total (490) \n+ Level Up Moves: DragonBreath (32)"
+  },
+  {
+    "dexNumber": 118,
+    "name": "Goldeen",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 119,
@@ -2702,6 +2858,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#121 Starmie \n+ Level Up Moves: Aura Sphere (52)"
+  },
+  {
+    "dexNumber": 122,
+    "name": "Mr. Mime",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 123,
@@ -2913,6 +3082,19 @@
     "rawText": "#131 Lapras \n+ Level Up Moves: Dragon Dance {55}, Sheer Cold [61], Outrage (67)"
   },
   {
+    "dexNumber": 132,
+    "name": "Ditto",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 133,
     "name": "Eevee",
     "hasChanges": true,
@@ -3057,6 +3239,45 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#139 Omastar \n+ Level Up Moves: Earth Power (75)"
+  },
+  {
+    "dexNumber": 140,
+    "name": "Kabuto",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 141,
+    "name": "Kabutops",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 142,
+    "name": "Aerodactyl",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 143,
@@ -3459,33 +3680,6 @@
     "tmCompatibility": [],
     "baseExpChange": "116 -> 126",
     "rawText": "#162 Furret \n+ Ability: Scrappy {1} \n+ Stat Changes: Attack (86), Speed (108), Total (443) \n+ Level Up Moves: Dizzy Punch (1), Elemental Punches (15), Super Fang (60) \n+ Base Experience Change: 116 -> 126"
-  },
-  {
-    "dexNumber": 163,
-    "name": "Hoothoot",
-    "hasChanges": true,
-    "page": 1,
-    "typeChange": null,
-    "abilities": [
-      "Tinted Lens {2}"
-    ],
-    "statChanges": null,
-    "levelUpMoves": [
-      {
-        "level": 1,
-        "move": "Peck"
-      },
-      {
-        "raw": "Air Cutter {9}"
-      },
-      {
-        "level": 53,
-        "move": "Nasty Plot"
-      }
-    ],
-    "tmCompatibility": [],
-    "baseExpChange": null,
-    "rawText": "#163 Hoothoot \n+ Ability: Tinted Lens {2} \n+ Level Up Moves: Peck (1), Air Cutter {9}, Nasty Plot (53)"
   },
   {
     "dexNumber": 163,
@@ -4845,6 +5039,19 @@
     "rawText": "#222 Corsola \n+ Stat Changes: Defense (115), Special Attack (105), Special Defense (110), Total (475) \n+ Base Experience Change: 113 -> 128 \n+ Level Up Moves: Spikes, Toxic Spikes (57)"
   },
   {
+    "dexNumber": 223,
+    "name": "Remoraid",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 224,
     "name": "Octillery",
     "hasChanges": true,
@@ -5138,6 +5345,32 @@
     "rawText": "#235 Smeargle \n+ Stat Changes: Speed (110), Total (285)"
   },
   {
+    "dexNumber": 236,
+    "name": "Tyrogue",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 237,
+    "name": "Hitmontop",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 238,
     "name": "Smoochum",
     "hasChanges": true,
@@ -5360,6 +5593,32 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#248 Tyranitar \n+ Ability: Battle Armor \n+ Level Up Moves: Dragon Dance (55)"
+  },
+  {
+    "dexNumber": 249,
+    "name": "Lugia",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 250,
+    "name": "Ho-oh",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 251,
@@ -5626,6 +5885,19 @@
     "rawText": "#262 Mightyena \n+ Stat Changes: Attack (105), Speed (80), Total (445) \n+ Level Up Moves: Odor Sleuth [1], Crunch [{17}], Elemental Fangs (20), Super Fang (67)"
   },
   {
+    "dexNumber": 263,
+    "name": "Zigzagoon",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 264,
     "name": "Linoone",
     "hasChanges": true,
@@ -5667,6 +5939,19 @@
     "rawText": "#265 Wurmple \n+ Ability: Run Away \n+ Level Up Moves: Poison Sting [1], Bug Bite [1]"
   },
   {
+    "dexNumber": 266,
+    "name": "Silcoon",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 267,
     "name": "Beautifly",
     "hasChanges": true,
@@ -5702,6 +5987,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#267 Beautifly \n+ Stat Changes: Special Attack (105), Special Defense (65), Speed (85), Total (435) \n+ Ability: Shield Dust \n+ Level Up Moves: Stun Spore [15], Air Cutter (17), Signal Beam (22), Sleep Powder (29), \nAir Slash (44)"
+  },
+  {
+    "dexNumber": 268,
+    "name": "Cascoon",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 269,
@@ -6228,6 +6526,19 @@
     "rawText": "#291 Ninjask \n+ Level Up Moves: Night Slash (59), ExtremeSpeed (66)"
   },
   {
+    "dexNumber": 292,
+    "name": "Shedinja",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 293,
     "name": "Whismur",
     "hasChanges": true,
@@ -6281,6 +6592,32 @@
     "rawText": "#295 Exploud \n+ Ability: Scrappy \n+ Level Up Moves: Hammer Arm (80)"
   },
   {
+    "dexNumber": 296,
+    "name": "Makuhita",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 297,
+    "name": "Hariyama",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 298,
     "name": "Azurill",
     "hasChanges": true,
@@ -6326,6 +6663,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#299 Nosepass \n+ Stat Changes: Special Attack (65), Total (395) \n+ Level Up Moves: Block [17], AncientPower (21), Earth Power [37], Sandstorm [79]"
+  },
+  {
+    "dexNumber": 300,
+    "name": "Skitty",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 301,
@@ -6498,6 +6848,32 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#308 Medicham \n+ Level Up Moves: Bullet Punch (1), Psycho Cut {22}, Zen Headbutt (63)"
+  },
+  {
+    "dexNumber": 309,
+    "name": "Electrike",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 310,
+    "name": "Manectric",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 311,
@@ -7517,6 +7893,32 @@
     "rawText": "#354 Banette \n+ Stat Change: Special Attack (103), Total (475) \n+ Level Up Moves: Pain Split (74), Gunk Shot (82)"
   },
   {
+    "dexNumber": 355,
+    "name": "Duskull",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 356,
+    "name": "Dusclops",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 357,
     "name": "Tropius",
     "hasChanges": true,
@@ -7590,6 +7992,32 @@
     "rawText": "#359 Absol \n+ Level Up Moves: Megahorn (71)"
   },
   {
+    "dexNumber": 360,
+    "name": "Wynaut",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 361,
+    "name": "Snorunt",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 362,
     "name": "Glalie",
     "hasChanges": true,
@@ -7624,6 +8052,32 @@
     ],
     "baseExpChange": null,
     "rawText": "#362 Glalie \n+ Ability: Levitate {1, 2} \n+ TM: Compatibility with TM71, Stone Edge, TM80, Rock Slide, HM04, Strength and \nHM06 Rock Smash. \n+ Type Change: Ice -> Ice / Rock \n+ Stat Change: Attack (100), Defense (120), Special Defense (80 -> 60), Speed (80 -> 60), \nTotal (500) \n+ Level Up Moves: Head Smash (42), Rock Wrecker (67)"
+  },
+  {
+    "dexNumber": 363,
+    "name": "Spheal",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 364,
+    "name": "Sealeo",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 365,
@@ -7663,6 +8117,32 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#366 Clamperl \n+ Level Up Moves: Muddy Water (26)"
+  },
+  {
+    "dexNumber": 367,
+    "name": "Huntail",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 368,
+    "name": "Gorebyss",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 369,
@@ -7888,6 +8368,71 @@
     "rawText": "#379 Registeel \n+ Ability: Sturdy"
   },
   {
+    "dexNumber": 380,
+    "name": "Latias",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 381,
+    "name": "Latios",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 382,
+    "name": "Kyogre",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 383,
+    "name": "Groudon",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 384,
+    "name": "Rayquaza",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 385,
     "name": "Jirachi",
     "hasChanges": true,
@@ -7901,6 +8446,19 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#385 Jirachi \n+ Ability: Magic Guard"
+  },
+  {
+    "dexNumber": 386,
+    "name": "Deoxys",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 387,
@@ -8629,6 +9187,19 @@
     "rawText": "#419 Floatzel \n+ Ability: Technician \n+ Level Up Moves: Low Kick (1), Aqua Tail (29), Agility [60]"
   },
   {
+    "dexNumber": 420,
+    "name": "Cherubi",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 421,
     "name": "Cherrim",
     "hasChanges": true,
@@ -9023,6 +9594,32 @@
     "rawText": "#437 Bronzong \n+ TM: Compatibility with HM02, Fly. \n+ Level Up Moves: Night Shade (16), Rollout (21), Curse (24)"
   },
   {
+    "dexNumber": 438,
+    "name": "Bonsly",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 439,
+    "name": "Mime Jr.",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 440,
     "name": "Happiny",
     "hasChanges": true,
@@ -9279,6 +9876,19 @@
     "rawText": "#450 Hippowdon \n+ Level Up Moves: Slack Off (70), Superpower (80)"
   },
   {
+    "dexNumber": 451,
+    "name": "Skorupi",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 452,
     "name": "Drapion",
     "hasChanges": true,
@@ -9399,6 +10009,19 @@
     ],
     "baseExpChange": null,
     "rawText": "#455 Carnivine \n+ Type Change: Grass -> Grass / Dark \n+ Stat Changes: Attack (120), Speed (86), Total (480) \n+ TM: Compatibility with TM12, Taunt, TM41, Torment and TM79, Dark Pulse. \n+ Level Up Moves: Poison Fang (7), Bullet Seed (14), Sleep Powder, Stun Spore (24), \nSeed Bomb (34), Bug Bite (44)"
+  },
+  {
+    "dexNumber": 456,
+    "name": "Finneon",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 457,
@@ -9847,6 +10470,19 @@
     "rawText": "#476 Probopass \n+ Stat Changes: Special Attack (85), Total (535) \n+ Level Up Moves: Block [17], AncientPower (21), Earth Power [37], Sandstorm [79]"
   },
   {
+    "dexNumber": 477,
+    "name": "Dusknoir",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 478,
     "name": "Froslass",
     "hasChanges": true,
@@ -9892,6 +10528,71 @@
     "rawText": "#479 Rotom \n+ Type Change: Rotom forms changed to their 5th gen type combos. \n+ Stat Change: Special Attack (105), Speed (101), Total (460) [Regular] \n+ Stat Change: Defense (107 -> 92), Special Defense (107 -> 92), Speed (86 -> 116) [Fan] \n+ Ability: Motor Drive [Fan Rotom]"
   },
   {
+    "dexNumber": 480,
+    "name": "Uxie",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 481,
+    "name": "Mesprit",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 482,
+    "name": "Azelf",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 483,
+    "name": "Dialga",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 484,
+    "name": "Palkia",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 485,
     "name": "Heatran",
     "hasChanges": true,
@@ -9922,6 +10623,32 @@
     "rawText": "#486 Regigigas \n+ Ability: Pressure"
   },
   {
+    "dexNumber": 487,
+    "name": "Giratina",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 488,
+    "name": "Cresselia",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
     "dexNumber": 489,
     "name": "Phione",
     "hasChanges": true,
@@ -9935,6 +10662,45 @@
     "tmCompatibility": [],
     "baseExpChange": null,
     "rawText": "#489 Phione \n+ Stat Change: All Stats (80 -> 85), Total (510)"
+  },
+  {
+    "dexNumber": 490,
+    "name": "Manaphy",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 491,
+    "name": "Darkrai",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
+  },
+  {
+    "dexNumber": 492,
+    "name": "Shaymin",
+    "hasChanges": false,
+    "page": 0,
+    "typeChange": null,
+    "abilities": [],
+    "statChanges": null,
+    "levelUpMoves": [],
+    "tmCompatibility": [],
+    "baseExpChange": null,
+    "rawText": ""
   },
   {
     "dexNumber": 493,

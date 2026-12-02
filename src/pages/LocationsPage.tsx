@@ -1,14 +1,17 @@
 import React, { useState, useMemo } from 'react';
 import { NavLink } from 'react-router-dom';
 import locationsData from '../data/locations.json';
-import { LocationArea, EncounterMethod } from '../types/location';
-import { MapPin, Search, Sun, Moon, Compass, Waves, Fish, Radio, Mountain, TreePine, Landmark, Building2 } from 'lucide-react';
+import { LocationArea, EncounterMethod, EncounterPokemon } from '../types/location';
+import { MapPin, Search, Sun, Moon, Compass, Waves, Fish, Radio, Mountain, TreePine, Landmark, Building2, Sparkles } from 'lucide-react';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
+import { RepelSimulatorPanel } from '../components/locations/RepelSimulatorPanel';
 
 export const LocationsPage: React.FC = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedRegion, setSelectedRegion] = useState<'ALL' | 'Johto' | 'Kanto'>('ALL');
+  const [onlyRepel, setOnlyRepel] = useState(false);
+  const [onlyHeadbutt, setOnlyHeadbutt] = useState(false);
   const [page, setPage] = useState(1);
   const itemsPerPage = 10;
 
@@ -19,33 +22,45 @@ export const LocationsPage: React.FC = () => {
       if (selectedRegion !== 'ALL' && loc.region !== selectedRegion) {
         return false;
       }
+      if (onlyRepel && (!loc.repelTricks || loc.repelTricks.length === 0)) {
+        return false;
+      }
+      if (onlyHeadbutt && !loc.headbutt) {
+        return false;
+      }
       if (searchTerm.trim()) {
         const q = searchTerm.toLowerCase();
         const matchName = loc.name.toLowerCase().includes(q);
-        const matchPokemon = loc.encounterMethods.some(m => 
+        const matchPokemon = loc.encounterMethods.some(m =>
           m.pokemon.some(p => p.pokemon.toLowerCase().includes(q))
         );
-        return matchName || matchPokemon;
+        const matchHeadbutt = loc.headbutt && (
+          loc.headbutt.groupA.some(p => p.pokemon.toLowerCase().includes(q)) ||
+          loc.headbutt.groupB.some(p => p.pokemon.toLowerCase().includes(q)) ||
+          loc.headbutt.special.some(p => p.pokemon.toLowerCase().includes(q))
+        );
+        return matchName || matchPokemon || Boolean(matchHeadbutt);
       }
       return true;
     });
-  }, [locationsList, searchTerm, selectedRegion]);
+  }, [locationsList, searchTerm, selectedRegion, onlyRepel, onlyHeadbutt]);
 
-  const totalPages = Math.ceil(filteredLocations.length / itemsPerPage);
+  const totalPages = Math.max(1, Math.ceil(filteredLocations.length / itemsPerPage));
+  const currentPage = Math.min(page, totalPages);
   const paginatedLocations = useMemo(() => {
-    const start = (page - 1) * itemsPerPage;
+    const start = (currentPage - 1) * itemsPerPage;
     return filteredLocations.slice(start, start + itemsPerPage);
-  }, [filteredLocations, page]);
+  }, [filteredLocations, currentPage]);
 
   const getMethodIcon = (method: string) => {
     const m = method.toLowerCase();
-    if (m.includes('morning') || m.includes('day')) return <Sun className="w-3.5 h-3.5 text-amber-400" />;
-    if (m.includes('night')) return <Moon className="w-3.5 h-3.5 text-indigo-400" />;
+    if (m.includes('mañana') || m.includes('día') || m.includes('morning') || m.includes('day')) return <Sun className="w-3.5 h-3.5 text-amber-400" />;
+    if (m.includes('noche') || m.includes('night')) return <Moon className="w-3.5 h-3.5 text-indigo-400" />;
     if (m.includes('surf')) return <Waves className="w-3.5 h-3.5 text-blue-400" />;
-    if (m.includes('rod')) return <Fish className="w-3.5 h-3.5 text-cyan-400" />;
-    if (m.includes('sound') || m.includes('radio')) return <Radio className="w-3.5 h-3.5 text-purple-400" />;
-    if (m.includes('cave') || m.includes('rock')) return <Mountain className="w-3.5 h-3.5 text-stone-400" />;
-    if (m.includes('tree') || m.includes('headbutt')) return <TreePine className="w-3.5 h-3.5 text-emerald-400" />;
+    if (m.includes('caña') || m.includes('rod')) return <Fish className="w-3.5 h-3.5 text-cyan-400" />;
+    if (m.includes('sonido') || m.includes('radio') || m.includes('sound')) return <Radio className="w-3.5 h-3.5 text-purple-400" />;
+    if (m.includes('cueva') || m.includes('golpe roca') || m.includes('cave') || m.includes('rock')) return <Mountain className="w-3.5 h-3.5 text-stone-400" />;
+    if (m.includes('enjambre') || m.includes('swarm')) return <Sparkles className="w-3.5 h-3.5 text-emerald-400" />;
     return <Compass className="w-3.5 h-3.5 text-emerald-400" />;
   };
 
@@ -63,7 +78,7 @@ export const LocationsPage: React.FC = () => {
     if (n.includes('torre')) {
       return { label: 'Torre Ancestral', icon: <Building2 className="w-4 h-4 text-orange-400" />, theme: 'from-orange-950/40 to-slate-950' };
     }
-    if (n.includes('bosque') || n.includes('encinar') || n.includes('parque')) {
+    if (n.includes('bosque') || n.includes('encinar') || n.includes('parque') || n.includes('safari')) {
       return { label: 'Espacio Natural / Bosque', icon: <TreePine className="w-4 h-4 text-teal-400" />, theme: 'from-teal-950/40 to-slate-950' };
     }
     if (n.includes('isla') || n.includes('lago') || n.includes('cataratas') || n.includes('pozo')) {
@@ -72,49 +87,127 @@ export const LocationsPage: React.FC = () => {
     return { label: 'Hábitat Salvaje', icon: <MapPin className="w-4 h-4 text-amber-400" />, theme: 'from-slate-900 to-slate-950' };
   };
 
+  const renderPokemonPill = (pk: EncounterPokemon, keyIdx: number) => {
+    const dexId = getPokemonDexNumber(pk.pokemon);
+    const spriteUrl = getSpriteUrl(dexId);
+    const cleanSearchName = pk.pokemon.split(/[\(\/]/)[0].trim();
+
+    return (
+      <NavLink
+        key={keyIdx}
+        to={`/pokedex/${dexId}`}
+        className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800/90 hover:border-amber-500/40 text-xs text-slate-200 hover:text-amber-300 transition-all group shadow-sm"
+        title={`Ver ficha completa de ${cleanSearchName} (#${dexId})`}
+      >
+        <img
+          src={spriteUrl}
+          alt={pk.pokemon}
+          loading="lazy"
+          className="w-7 h-7 object-contain group-hover:scale-110 transition-transform shrink-0"
+          onError={(e) => {
+            (e.target as HTMLElement).style.display = 'none';
+          }}
+        />
+        <div className="flex flex-col">
+          <span className="font-semibold text-slate-200 group-hover:text-amber-300 leading-tight">
+            {pk.pokemon}
+          </span>
+          {pk.levels && (
+            <span className="text-[10px] font-mono text-emerald-400/90 font-semibold leading-tight">
+              {pk.levels}
+            </span>
+          )}
+        </div>
+        <span className="font-mono text-[10px] text-amber-400 font-bold bg-amber-500/15 border border-amber-500/20 px-1.5 py-0.5 rounded">
+          {pk.rate}
+        </span>
+      </NavLink>
+    );
+  };
+
   return (
     <div className="flex flex-col gap-6">
       {/* Header */}
       <div>
         <div className="flex items-center gap-2 text-xs font-semibold text-amber-400 uppercase tracking-wider mb-2">
           <MapPin className="w-4 h-4" />
-          <span>Documento Ubicación Pokémon Oficial</span>
+          <span>Datos Verificados de la ROM Sacred Gold + Ubicación Pokémon</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
-          Ubicaciones y Hábitats Salvajes ({locationsList.length} Zonas)
+          Ubicaciones, Niveles Exactos & Repelente ({locationsList.length} Zonas)
         </h1>
         <p className="text-slate-400 text-sm mt-2 max-w-3xl leading-relaxed">
-          Consulta todos los encuentros salvajes por ruta, piso de cueva, surf y cañas de pesca con las probabilidades matemáticas exactas, niveles de Sacred Gold y sprites oficiales de cada Pokémon.
+          Consulta todos los encuentros salvajes con los <strong>niveles exactos de cada Pokémon</strong> extraídos directamente de la ROM, árboles de <strong>Cabezazo (Headbutt)</strong> y un <strong>Simulador de Trucos de Repelente</strong> para forzar apariciones raras.
         </p>
       </div>
 
       {/* Filter and Search Bar */}
-      <div className="p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-        <div className="relative flex-1">
-          <Search className="w-4 h-4 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
-          <input
-            type="text"
-            value={searchTerm}
-            onChange={(e) => { setSearchTerm(e.target.value); setPage(1); }}
-            placeholder="Buscar por ruta (ej. 'Ruta 29', 'Cueva Unión') o Pokémon (ej. 'Larvitar')..."
-            className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 placeholder-slate-500 text-sm outline-none focus:border-amber-500/50"
-          />
+      <div className="p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex flex-col gap-3">
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+          <div className="relative flex-1">
+            <Search className="w-4 h-4 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              value={searchTerm}
+              onChange={(e) => { setSearchTerm(e.target.value); setPage(1); }}
+              placeholder="Buscar por ruta (ej. 'Ruta 33', 'Azalea') o Pokémon (ej. 'Heracross', 'Rhyhorn', 'Larvitar')..."
+              className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 placeholder-slate-500 text-sm outline-none focus:border-amber-500/50"
+            />
+          </div>
+
+          <div className="flex items-center gap-1.5">
+            {['ALL', 'Johto', 'Kanto'].map((reg) => (
+              <button
+                key={reg}
+                onClick={() => { setSelectedRegion(reg as any); setPage(1); }}
+                className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${
+                  selectedRegion === reg
+                    ? 'bg-amber-500 text-slate-950 shadow-sm font-bold'
+                    : 'bg-slate-950 text-slate-400 hover:text-slate-200 border border-slate-800'
+                }`}
+              >
+                {reg === 'ALL' ? 'Todas las Regiones' : reg}
+              </button>
+            ))}
+          </div>
         </div>
 
-        <div className="flex items-center gap-1.5">
-          {['ALL', 'Johto', 'Kanto'].map((reg) => (
+        {/* Special Mechanics Filters */}
+        <div className="flex items-center gap-2 flex-wrap pt-2 border-t border-slate-800/60">
+          <span className="text-xs text-slate-500 font-medium">Filtros rápidos:</span>
+
+          <button
+            onClick={() => { setOnlyRepel(!onlyRepel); setPage(1); }}
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
+              onlyRepel
+                ? 'bg-indigo-500 text-white shadow-sm'
+                : 'bg-slate-800 text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Sparkles className="w-3.5 h-3.5" />
+            <span>Con Truco de Repelente</span>
+          </button>
+
+          <button
+            onClick={() => { setOnlyHeadbutt(!onlyHeadbutt); setPage(1); }}
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
+              onlyHeadbutt
+                ? 'bg-emerald-500 text-slate-950 shadow-sm'
+                : 'bg-slate-800 text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <TreePine className="w-3.5 h-3.5" />
+            <span>Con Árboles Cabezazo (Headbutt)</span>
+          </button>
+
+          {(onlyRepel || onlyHeadbutt || selectedRegion !== 'ALL' || searchTerm) && (
             <button
-              key={reg}
-              onClick={() => { setSelectedRegion(reg as any); setPage(1); }}
-              className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${
-                selectedRegion === reg
-                  ? 'bg-amber-500 text-slate-950 shadow-sm font-bold'
-                  : 'bg-slate-950 text-slate-400 hover:text-slate-200 border border-slate-800'
-              }`}
+              onClick={() => { setOnlyRepel(false); setOnlyHeadbutt(false); setSelectedRegion('ALL'); setSearchTerm(''); setPage(1); }}
+              className="text-xs text-amber-400 hover:underline ml-auto"
             >
-              {reg === 'ALL' ? 'Todas las Regiones' : reg}
+              Limpiar filtros
             </button>
-          ))}
+          )}
         </div>
       </div>
 
@@ -124,17 +217,21 @@ export const LocationsPage: React.FC = () => {
           const validMethods = loc.encounterMethods.filter(em => em.pokemon && em.pokemon.length > 0);
           const typeInfo = getLocationTypeInfo(loc.name);
 
-          // Extract top unique pokemon for the habitat card preview
+          // Extract top unique pokemon for habitat preview (fallback to Headbutt if town)
           const distinctPokemon: string[] = [];
           for (const m of validMethods) {
             for (const p of m.pokemon) {
               const clean = p.pokemon.split(/[\(\/]/)[0].trim();
-              if (!distinctPokemon.includes(clean)) {
-                distinctPokemon.push(clean);
-              }
+              if (!distinctPokemon.includes(clean)) distinctPokemon.push(clean);
               if (distinctPokemon.length >= 4) break;
             }
             if (distinctPokemon.length >= 4) break;
+          }
+          if (distinctPokemon.length === 0 && loc.headbutt) {
+            for (const p of [...loc.headbutt.groupA, ...loc.headbutt.special]) {
+              if (!distinctPokemon.includes(p.pokemon)) distinctPokemon.push(p.pokemon);
+              if (distinctPokemon.length >= 4) break;
+            }
           }
 
           return (
@@ -157,7 +254,7 @@ export const LocationsPage: React.FC = () => {
                     <h2 className="text-lg sm:text-xl font-bold text-white tracking-tight">
                       {loc.name}
                     </h2>
-                    <div className="flex items-center gap-2 mt-0.5">
+                    <div className="flex items-center gap-2 mt-0.5 flex-wrap">
                       <span className={`text-xs font-semibold ${
                         loc.region === 'Johto' ? 'text-amber-400/90' : 'text-cyan-400/90'
                       }`}>
@@ -167,6 +264,15 @@ export const LocationsPage: React.FC = () => {
                       <span className="text-xs font-mono text-slate-300 font-medium">
                         Niveles salvajes: <strong className="text-amber-400">{loc.wildLevels || 'N/A'}</strong>
                       </span>
+                      {loc.headbutt && (
+                        <>
+                          <span className="text-slate-600">•</span>
+                          <span className="text-[11px] font-semibold text-emerald-400 inline-flex items-center gap-1">
+                            <TreePine className="w-3 h-3" />
+                            Cabezazo disponible
+                          </span>
+                        </>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -235,61 +341,83 @@ export const LocationsPage: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Encounters Grid */}
+                {/* Encounters Grid + Repel Simulator + Headbutt */}
                 <div className="flex-1 w-full flex flex-col gap-3">
-                  {validMethods.length > 0 ? (
-                    validMethods.map((em: EncounterMethod, emIdx: number) => (
-                      <div
-                        key={emIdx}
-                        className="p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/70 shadow-sm"
-                      >
-                        <div className="flex items-center gap-2 mb-2.5 pb-1.5 border-b border-slate-800/50">
-                          {getMethodIcon(em.method)}
-                          <span className="font-semibold text-xs text-slate-200">
-                            {em.method}
-                          </span>
-                          <span className="text-[10px] font-mono text-slate-500 ml-auto">
-                            {em.pokemon.length} especie{em.pokemon.length !== 1 ? 's' : ''}
-                          </span>
-                        </div>
-
-                        <div className="flex flex-wrap gap-2">
-                          {em.pokemon.map((pk, pkIdx) => {
-                            const dexId = getPokemonDexNumber(pk.pokemon);
-                            const spriteUrl = getSpriteUrl(dexId);
-                            const cleanSearchName = pk.pokemon.split(/[\(\/]/)[0].trim();
-
-                            return (
-                              <NavLink
-                                key={pkIdx}
-                                to={`/pokedex?search=${encodeURIComponent(cleanSearchName)}`}
-                                className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-800/90 hover:border-amber-500/40 text-xs text-slate-200 hover:text-amber-300 transition-all group shadow-sm"
-                                title={`Ver ficha de ${pk.pokemon} en la Pokédex`}
-                              >
-                                <img
-                                  src={spriteUrl}
-                                  alt={pk.pokemon}
-                                  loading="lazy"
-                                  className="w-7 h-7 object-contain group-hover:scale-110 transition-transform shrink-0"
-                                  onError={(e) => {
-                                    (e.target as HTMLElement).style.display = 'none';
-                                  }}
-                                />
-                                <span className="font-medium text-slate-200 group-hover:text-amber-300">
-                                  {pk.pokemon}
-                                </span>
-                                <span className="font-mono text-[10px] text-amber-400 font-bold bg-amber-500/15 border border-amber-500/20 px-1.5 py-0.5 rounded">
-                                  {pk.rate}
-                                </span>
-                              </NavLink>
-                            );
-                          })}
-                        </div>
+                  {validMethods.map((em: EncounterMethod, emIdx: number) => (
+                    <div
+                      key={emIdx}
+                      className="p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/70 shadow-sm"
+                    >
+                      <div className="flex items-center gap-2 mb-2.5 pb-1.5 border-b border-slate-800/50">
+                        {getMethodIcon(em.method)}
+                        <span className="font-semibold text-xs text-slate-200">
+                          {em.method}
+                        </span>
+                        <span className="text-[10px] font-mono text-slate-500 ml-auto">
+                          {em.pokemon.length} especie{em.pokemon.length !== 1 ? 's' : ''}
+                        </span>
                       </div>
-                    ))
-                  ) : (
-                    <div className="p-4 rounded-xl bg-slate-950/40 border border-slate-800/50 text-slate-500 text-xs text-center italic">
-                      No hay encuentros salvajes convencionales en esta sección (ver eventos o regalos).
+
+                      <div className="flex flex-wrap gap-2">
+                        {em.pokemon.map((pk, pkIdx) => renderPokemonPill(pk, pkIdx))}
+                      </div>
+                    </div>
+                  ))}
+
+                  {/* Interactive Repel Trick Panel */}
+                  {loc.walkSlots && (
+                    <RepelSimulatorPanel walkSlots={loc.walkSlots} repelTricks={loc.repelTricks} />
+                  )}
+
+                  {/* Headbutt Trees Section */}
+                  {loc.headbutt && (
+                    <div className="p-3.5 rounded-2xl bg-emerald-950/15 border border-emerald-500/25 flex flex-col gap-3">
+                      <div className="flex items-center justify-between pb-1.5 border-b border-emerald-500/20">
+                        <div className="flex items-center gap-2">
+                          <TreePine className="w-4 h-4 text-emerald-400" />
+                          <span className="font-semibold text-xs text-emerald-300">
+                            Árboles de Cabezazo (Headbutt)
+                          </span>
+                        </div>
+                        <span className="text-[10px] font-mono text-emerald-400/80">
+                          {loc.headbutt.normalTrees} árboles normales{loc.headbutt.specialTrees > 0 ? ` + ${loc.headbutt.specialTrees} especiales` : ''}
+                        </span>
+                      </div>
+
+                      <div className="flex flex-col gap-2.5">
+                        {loc.headbutt.groupA.length > 0 && (
+                          <div className="flex flex-col gap-1.5">
+                            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                              Grupo A (Árboles Estándar):
+                            </span>
+                            <div className="flex flex-wrap gap-2">
+                              {loc.headbutt.groupA.map((pk, i) => renderPokemonPill(pk, i))}
+                            </div>
+                          </div>
+                        )}
+
+                        {loc.headbutt.groupB.length > 0 && (
+                          <div className="flex flex-col gap-1.5">
+                            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                              Grupo B (Árboles Secundarios / Alternos):
+                            </span>
+                            <div className="flex flex-wrap gap-2">
+                              {loc.headbutt.groupB.map((pk, i) => renderPokemonPill(pk, i))}
+                            </div>
+                          </div>
+                        )}
+
+                        {loc.headbutt.special.length > 0 && (
+                          <div className="flex flex-col gap-1.5">
+                            <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400">
+                              Árboles Especiales (Raros):
+                            </span>
+                            <div className="flex flex-wrap gap-2">
+                              {loc.headbutt.special.map((pk, i) => renderPokemonPill(pk, i))}
+                            </div>
+                          </div>
+                        )}
+                      </div>
                     </div>
                   )}
                 </div>
@@ -303,23 +431,23 @@ export const LocationsPage: React.FC = () => {
       {totalPages > 1 && (
         <div className="flex items-center justify-between pt-4 border-t border-slate-800">
           <span className="text-xs text-slate-400">
-            Mostrando {((page - 1) * itemsPerPage) + 1} - {Math.min(page * itemsPerPage, filteredLocations.length)} de {filteredLocations.length} Zonas
+            Mostrando {((currentPage - 1) * itemsPerPage) + 1} - {Math.min(currentPage * itemsPerPage, filteredLocations.length)} de {filteredLocations.length} Zonas
           </span>
 
           <div className="flex items-center gap-2">
             <button
               onClick={() => setPage(p => Math.max(1, p - 1))}
-              disabled={page === 1}
+              disabled={currentPage === 1}
               className="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs font-semibold text-slate-300 disabled:opacity-40 hover:bg-slate-800 transition-colors"
             >
               Anterior
             </button>
             <span className="text-xs text-slate-400 font-medium px-2">
-              Página {page} de {totalPages}
+              Página {currentPage} de {totalPages}
             </span>
             <button
               onClick={() => setPage(p => Math.min(totalPages, p + 1))}
-              disabled={page === totalPages}
+              disabled={currentPage === totalPages}
               className="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs font-semibold text-slate-300 disabled:opacity-40 hover:bg-slate-800 transition-colors"
             >
               Siguiente
