@@ -1,0 +1,7292 @@
+{
+  "blockCategories": [
+    {
+      "id": "Prado",
+      "blocks": [
+        "Arbusto",
+        "Geranio",
+        "Rosa"
+      ]
+    },
+    {
+      "id": "Arboleda",
+      "blocks": [
+        "Árbol",
+        "Tocón",
+        "Ramas"
+      ]
+    },
+    {
+      "id": "Peña",
+      "blocks": [
+        "Roca pequeña",
+        "Roca grande",
+        "Roca musgo"
+      ]
+    },
+    {
+      "id": "Agua",
+      "blocks": [
+        "Charco",
+        "Géiser",
+        "Fuente"
+      ]
+    }
+  ],
+  "biomes": [
+    {
+      "id": "safari-prado",
+      "index": 0,
+      "name": "Terreno Prado",
+      "hasUniqueWater": false,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Rattata",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Abra",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Girafarig",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Smeargle",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Raticate",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Abra",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Girafarig",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Stantler",
+              "rate": "20%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "60%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            },
+            {
+              "pokemon": "Tentacool",
+              "rate": "40%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 42,
+              "maxLevel": 43,
+              "levels": "Nv. 42–43"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            },
+            {
+              "pokemon": "Dratini",
+              "rate": "20%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Girafarig",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Girafarig",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Stantler",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Shinx",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Shinx",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Shinx",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Manectric",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Manectric",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Manectric",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Smeargle",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Smeargle",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Stantler",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Zigzagoon",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Zigzagoon",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Zigzagoon",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Ponyta",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Ponyta",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Ponyta",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Houndoom",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Houndoom",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Houndoom",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Zangoose",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Zangoose",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Zangoose",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Lotad",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Lotad",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Lotad",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-parterre",
+      "index": 1,
+      "name": "Terreno Parterre",
+      "hasUniqueWater": true,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana",
+          "pokemon": [
+            {
+              "pokemon": "Jigglypuff",
+              "rate": "50%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Hoppip",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Skiploom",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Día",
+          "pokemon": [
+            {
+              "pokemon": "Jigglypuff",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Sunkern",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Hoppip",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Skiploom",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Jigglypuff",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Marill",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Wooper",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Clefairy",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "50%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Wooper",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Marill",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 15,
+              "levels": "Nv. 12–15"
+            },
+            {
+              "pokemon": "Poliwag",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 15,
+              "levels": "Nv. 12–15"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Poliwag",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Poliwag",
+              "rate": "40%",
+              "minLevel": 35,
+              "maxLevel": 36,
+              "levels": "Nv. 35–36"
+            },
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "60%",
+              "minLevel": 35,
+              "maxLevel": 38,
+              "levels": "Nv. 35–38"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Raticate",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Raticate",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Raticate",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Chansey",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Chansey",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Chansey",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Seedot",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Seedot",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Seedot",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Skiploom",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Skiploom",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Skiploom",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Nuzleaf",
+            "level": 38
+          },
+          "day": {
+            "pokemon": "Nuzleaf",
+            "level": 38
+          },
+          "night": {
+            "pokemon": "Nuzleaf",
+            "level": 38
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Nuzleaf",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Nuzleaf",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Nuzleaf",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Geodude",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Geodude",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Clefairy",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Nosepass",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Nosepass",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Nosepass",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Riolu",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Riolu",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Riolu",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 42
+            },
+            {
+              "category": "Arboleda",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Wooper",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Wooper",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Wooper",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Skiploom",
+            "level": 47
+          },
+          "day": {
+            "pokemon": "Skiploom",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Skiploom",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Masquerain",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Masquerain",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Masquerain",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Masquerain",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Masquerain",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Masquerain",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 14
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Poliwhirl",
+            "level": 15
+          },
+          "day": {
+            "pokemon": "Poliwhirl",
+            "level": 15
+          },
+          "night": {
+            "pokemon": "Poliwhirl",
+            "level": 15
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Poliwhirl",
+            "level": 16
+          },
+          "day": {
+            "pokemon": "Poliwhirl",
+            "level": 16
+          },
+          "night": {
+            "pokemon": "Poliwhirl",
+            "level": 16
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Poliwhirl",
+            "level": 27
+          },
+          "day": {
+            "pokemon": "Poliwhirl",
+            "level": 27
+          },
+          "night": {
+            "pokemon": "Poliwhirl",
+            "level": 27
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Gyarados",
+            "level": 28
+          },
+          "day": {
+            "pokemon": "Gyarados",
+            "level": 28
+          },
+          "night": {
+            "pokemon": "Gyarados",
+            "level": 28
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 7
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Gyarados",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Gyarados",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Gyarados",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Gyarados",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Gyarados",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Gyarados",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-sabana",
+      "index": 2,
+      "name": "Terreno Sabana",
+      "hasUniqueWater": false,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Nidoran♀",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Nidoran♂",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Tauros",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Rhyhorn",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Nidorina",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Nidorino",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Zubat",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Golbat",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "60%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            },
+            {
+              "pokemon": "Tentacool",
+              "rate": "40%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 42,
+              "maxLevel": 43,
+              "levels": "Nv. 42–43"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            },
+            {
+              "pokemon": "Dratini",
+              "rate": "20%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Tauros",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Tauros",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Tauros",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Zigzagoon",
+            "level": 38
+          },
+          "day": {
+            "pokemon": "Zigzagoon",
+            "level": 38
+          },
+          "night": {
+            "pokemon": "Zigzagoon",
+            "level": 38
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Luxio",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Luxio",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Luxio",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Houndour",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Houndour",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Houndour",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Cacturne",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Cacturne",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Cacturne",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Shroomish",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Shroomish",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Shroomish",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 35
+            },
+            {
+              "category": "Prado",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Rhyhorn",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Rhyhorn",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Rhyhorn",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Rhydon",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Rhydon",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Rhydon",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Torkoal",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Torkoal",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Torkoal",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Azurill",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Azurill",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Azurill",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-pena",
+      "index": 3,
+      "name": "Terreno Peña",
+      "hasUniqueWater": false,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Geodude",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Magnemite",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Graveler",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            },
+            {
+              "pokemon": "Magneton",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            },
+            {
+              "pokemon": "Magmar",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Geodude",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Magnemite",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Wobbuffet",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            },
+            {
+              "pokemon": "Magneton",
+              "rate": "20%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "60%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            },
+            {
+              "pokemon": "Tentacool",
+              "rate": "40%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 42,
+              "maxLevel": 43,
+              "levels": "Nv. 42–43"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            },
+            {
+              "pokemon": "Dratini",
+              "rate": "20%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Linoone",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Linoone",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Linoone",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Zangoose",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Zangoose",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Zangoose",
+            "level": 43
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Paras",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Paras",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Paras",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Fearow",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Fearow",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Fearow",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Vigoroth",
+            "level": 47
+          },
+          "day": {
+            "pokemon": "Vigoroth",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Vigoroth",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 56
+            },
+            {
+              "category": "Prado",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Magmar",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Magmar",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Wobbuffet",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Lairon",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Lairon",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Lairon",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Bronzor",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Bronzor",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Bronzor",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 35
+            },
+            {
+              "category": "Arboleda",
+              "count": 14
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Slowbro",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Slowbro",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Slowbro",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Spheal",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Spheal",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Spheal",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-laguna",
+      "index": 4,
+      "name": "Terreno Laguna",
+      "hasUniqueWater": true,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Doduo",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Slowpoke",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Krabby",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Slowbro",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Zubat",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Slowpoke",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Krabby",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Slowbro",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Poliwag",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            },
+            {
+              "pokemon": "Lapras",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 14,
+              "levels": "Nv. 12–14"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "30%",
+              "minLevel": 13,
+              "maxLevel": 15,
+              "levels": "Nv. 13–15"
+            },
+            {
+              "pokemon": "Krabby",
+              "rate": "30%",
+              "minLevel": 13,
+              "maxLevel": 15,
+              "levels": "Nv. 13–15"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "30%",
+              "minLevel": 22,
+              "maxLevel": 23,
+              "levels": "Nv. 22–23"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "30%",
+              "minLevel": 22,
+              "maxLevel": 23,
+              "levels": "Nv. 22–23"
+            },
+            {
+              "pokemon": "Krabby",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 35,
+              "maxLevel": 38,
+              "levels": "Nv. 35–38"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 35,
+              "maxLevel": 38,
+              "levels": "Nv. 35–38"
+            },
+            {
+              "pokemon": "Kingler",
+              "rate": "20%",
+              "minLevel": 38,
+              "maxLevel": 39,
+              "levels": "Nv. 38–39"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dodrio",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Dodrio",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Dodrio",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Electrike",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Electrike",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Electrike",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Gible",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Gible",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Gible",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 49
+            },
+            {
+              "category": "Peña",
+              "count": 49
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Mareep",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Mareep",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Mareep",
+            "level": 43
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Manectric",
+            "level": 37
+          },
+          "day": {
+            "pokemon": "Manectric",
+            "level": 37
+          },
+          "night": {
+            "pokemon": "Manectric",
+            "level": 37
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Budew",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Budew",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Budew",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 18
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Slowbro",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Slowbro",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Slowbro",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Kingler",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Kingler",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Kingler",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Aron",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Aron",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Aron",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Slowbro",
+            "level": 37
+          },
+          "day": {
+            "pokemon": "Slowbro",
+            "level": 37
+          },
+          "night": {
+            "pokemon": "Slowbro",
+            "level": 37
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Lapras",
+            "level": 37
+          },
+          "day": {
+            "pokemon": "Lapras",
+            "level": 37
+          },
+          "night": {
+            "pokemon": "Lapras",
+            "level": 36
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Lapras",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Lapras",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Lapras",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 14
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Lapras",
+            "level": 47
+          },
+          "day": {
+            "pokemon": "Lapras",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Lapras",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 18
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Krabby",
+            "level": 17
+          },
+          "day": {
+            "pokemon": "Krabby",
+            "level": 17
+          },
+          "night": {
+            "pokemon": "Krabby",
+            "level": 17
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Krabby",
+            "level": 18
+          },
+          "day": {
+            "pokemon": "Krabby",
+            "level": 18
+          },
+          "night": {
+            "pokemon": "Krabby",
+            "level": 18
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Kingler",
+            "level": 26
+          },
+          "day": {
+            "pokemon": "Kingler",
+            "level": 26
+          },
+          "night": {
+            "pokemon": "Kingler",
+            "level": 26
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Kingler",
+            "level": 27
+          },
+          "day": {
+            "pokemon": "Kingler",
+            "level": 27
+          },
+          "night": {
+            "pokemon": "Kingler",
+            "level": 27
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Corphish",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Corphish",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Corphish",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Corphish",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Corphish",
+            "level": 48
+          },
+          "night": {
+            "pokemon": "Corphish",
+            "level": 48
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-pantano",
+      "index": 5,
+      "name": "Terreno Pantano",
+      "hasUniqueWater": true,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Spearow",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Sentret",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Farfetch'd",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Ditto",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Psyduck",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Quagsire",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            },
+            {
+              "pokemon": "Golduck",
+              "rate": "20%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Poliwag",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Wooper",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Psyduck",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            },
+            {
+              "pokemon": "Quagsire",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 15,
+              "levels": "Nv. 12–15"
+            },
+            {
+              "pokemon": "Poliwag",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 15,
+              "levels": "Nv. 12–15"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Poliwag",
+              "rate": "70%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "30%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Poliwag",
+              "rate": "70%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "30%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Poliwag",
+              "rate": "50%",
+              "minLevel": 35,
+              "maxLevel": 37,
+              "levels": "Nv. 35–37"
+            },
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "50%",
+              "minLevel": 35,
+              "maxLevel": 37,
+              "levels": "Nv. 35–37"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Furret",
+            "level": 37
+          },
+          "day": {
+            "pokemon": "Furret",
+            "level": 37
+          },
+          "night": {
+            "pokemon": "Furret",
+            "level": 37
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Lombre",
+            "level": 47
+          },
+          "day": {
+            "pokemon": "Lombre",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Lombre",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 14
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Farfetch'd",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Farfetch'd",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Farfetch'd",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Pachirisu",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Pachirisu",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Pachirisu",
+            "level": 43
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Doduo",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Doduo",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Doduo",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Golduck",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Golduck",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Golduck",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Shelgon",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Shelgon",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Shelgon",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 63
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Ditto",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Ditto",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Ditto",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Buizel",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Buizel",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Buizel",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 37
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 37
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 37
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Golduck",
+            "level": 37
+          },
+          "day": {
+            "pokemon": "Golduck",
+            "level": 37
+          },
+          "night": {
+            "pokemon": "Golduck",
+            "level": 37
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Golduck",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Golduck",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Golduck",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Poliwhirl",
+            "level": 17
+          },
+          "day": {
+            "pokemon": "Poliwhirl",
+            "level": 17
+          },
+          "night": {
+            "pokemon": "Poliwhirl",
+            "level": 17
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Poliwhirl",
+            "level": 18
+          },
+          "day": {
+            "pokemon": "Poliwhirl",
+            "level": 18
+          },
+          "night": {
+            "pokemon": "Poliwhirl",
+            "level": 18
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Corphish",
+            "level": 26
+          },
+          "day": {
+            "pokemon": "Corphish",
+            "level": 26
+          },
+          "night": {
+            "pokemon": "Corphish",
+            "level": 26
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Corphish",
+            "level": 28
+          },
+          "day": {
+            "pokemon": "Corphish",
+            "level": 28
+          },
+          "night": {
+            "pokemon": "Corphish",
+            "level": 28
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 14
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Gyarados",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Gyarados",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Gyarados",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Gyarados",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Gyarados",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Gyarados",
+            "level": 48
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-arboleda",
+      "index": 6,
+      "name": "Terreno Arboleda",
+      "hasUniqueWater": false,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Bellsprout",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Pidgey",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Mr. Mime",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            },
+            {
+              "pokemon": "Misdreavus",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Bellsprout",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Gastly",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Misdreavus",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Haunter",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "60%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            },
+            {
+              "pokemon": "Tentacool",
+              "rate": "40%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 42,
+              "maxLevel": 43,
+              "levels": "Nv. 42–43"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            },
+            {
+              "pokemon": "Dratini",
+              "rate": "20%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Mr. Mime",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Mr. Mime",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Mr. Mime",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Budew",
+            "level": 47
+          },
+          "day": {
+            "pokemon": "Budew",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Budew",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Misdreavus",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Misdreavus",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Misdreavus",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Shuppet",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Shuppet",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Shuppet",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Electabuzz",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Electabuzz",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Electabuzz",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Bronzong",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Bronzong",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Bronzong",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 56
+            },
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Beldum",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Beldum",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Beldum",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 63
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Lickitung",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Lickitung",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Lickitung",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Bidoof",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Bidoof",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Bidoof",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-lagos",
+      "index": 7,
+      "name": "Terreno Lagos",
+      "hasUniqueWater": true,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Sentret",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Jigglypuff",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Paras",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Murkrow",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Sentret",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Drowzee",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Murkrow",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Hypno",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "100%",
+              "minLevel": 12,
+              "maxLevel": 15,
+              "levels": "Nv. 12–15"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 35,
+              "maxLevel": 37,
+              "levels": "Nv. 35–37"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 35,
+              "maxLevel": 37,
+              "levels": "Nv. 35–37"
+            },
+            {
+              "pokemon": "Dratini",
+              "rate": "20%",
+              "minLevel": 36,
+              "maxLevel": 37,
+              "levels": "Nv. 36–37"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Parasect",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Parasect",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Parasect",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Furret",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Furret",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Furret",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Pachirisu",
+            "level": 47
+          },
+          "day": {
+            "pokemon": "Pachirisu",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Pachirisu",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Murkrow",
+            "level": 37
+          },
+          "day": {
+            "pokemon": "Murkrow",
+            "level": 37
+          },
+          "night": {
+            "pokemon": "Hypno",
+            "level": 37
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Weepinbell",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Weepinbell",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Weepinbell",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Chimecho",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Chimecho",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Chimecho",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Voltorb",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Voltorb",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Voltorb",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Duskull",
+            "level": 38
+          },
+          "day": {
+            "pokemon": "Duskull",
+            "level": 38
+          },
+          "night": {
+            "pokemon": "Duskull",
+            "level": 38
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Bagon",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Bagon",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Bagon",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 56
+            },
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Floatzel",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Floatzel",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Floatzel",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Murkrow",
+            "level": 47
+          },
+          "day": {
+            "pokemon": "Murkrow",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Murkrow",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Duskull",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Duskull",
+            "level": 48
+          },
+          "night": {
+            "pokemon": "Duskull",
+            "level": 48
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Goldeen",
+            "level": 17
+          },
+          "day": {
+            "pokemon": "Goldeen",
+            "level": 17
+          },
+          "night": {
+            "pokemon": "Goldeen",
+            "level": 17
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 17
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 17
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 17
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 27
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 27
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 27
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 29
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 29
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 29
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-albufera",
+      "index": 8,
+      "name": "Terreno Albufera",
+      "hasUniqueWater": true,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Ekans",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Koffing",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Weezing",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Arbok",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            },
+            {
+              "pokemon": "Grimer",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Koffing",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Oddish",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Gloom",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Poliwag",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Wooper",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Grimer",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 15,
+              "levels": "Nv. 12–15"
+            },
+            {
+              "pokemon": "Poliwag",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 15,
+              "levels": "Nv. 12–15"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "60%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "60%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "80%",
+              "minLevel": 35,
+              "maxLevel": 38,
+              "levels": "Nv. 35–38"
+            },
+            {
+              "pokemon": "Gyarados",
+              "rate": "20%",
+              "minLevel": 36,
+              "maxLevel": 37,
+              "levels": "Nv. 36–37"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Poliwhirl",
+              "rate": "80%",
+              "minLevel": 35,
+              "maxLevel": 38,
+              "levels": "Nv. 35–38"
+            },
+            {
+              "pokemon": "Gyarados",
+              "rate": "20%",
+              "minLevel": 36,
+              "maxLevel": 37,
+              "levels": "Nv. 36–37"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Gloom",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Gloom",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Gloom",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Jumpluff",
+            "level": 38
+          },
+          "day": {
+            "pokemon": "Jumpluff",
+            "level": 38
+          },
+          "night": {
+            "pokemon": "Jumpluff",
+            "level": 38
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Seviper",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Seviper",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Seviper",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Carnivine",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Carnivine",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Carnivine",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Croagunk",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Croagunk",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Croagunk",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 42
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Roselia",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Roselia",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Roselia",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 49
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Diglett",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Diglett",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Diglett",
+            "level": 43
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Shuckle",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Shuckle",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Shuckle",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Banette",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Banette",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Banette",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 49
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Muk",
+            "level": 38
+          },
+          "day": {
+            "pokemon": "Muk",
+            "level": 38
+          },
+          "night": {
+            "pokemon": "Muk",
+            "level": 38
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Jumpluff",
+            "level": 47
+          },
+          "day": {
+            "pokemon": "Jumpluff",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Jumpluff",
+            "level": 47
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 43
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 13
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Muk",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Muk",
+            "level": 48
+          },
+          "night": {
+            "pokemon": "Muk",
+            "level": 48
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 16
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Poliwag",
+            "level": 16
+          },
+          "day": {
+            "pokemon": "Poliwag",
+            "level": 16
+          },
+          "night": {
+            "pokemon": "Poliwag",
+            "level": 16
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Poliwag",
+            "level": 18
+          },
+          "day": {
+            "pokemon": "Poliwag",
+            "level": 18
+          },
+          "night": {
+            "pokemon": "Poliwag",
+            "level": 18
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Gyarados",
+            "level": 26
+          },
+          "day": {
+            "pokemon": "Gyarados",
+            "level": 26
+          },
+          "night": {
+            "pokemon": "Gyarados",
+            "level": 26
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Gyarados",
+            "level": 29
+          },
+          "day": {
+            "pokemon": "Gyarados",
+            "level": 29
+          },
+          "night": {
+            "pokemon": "Gyarados",
+            "level": 29
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Barboach",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Barboach",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Barboach",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Barboach",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Barboach",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Barboach",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-paramo",
+      "index": 9,
+      "name": "Terreno Páramo",
+      "hasUniqueWater": false,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana",
+          "pokemon": [
+            {
+              "pokemon": "Kangaskhan",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Onix",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Magnemite",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Machop",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            },
+            {
+              "pokemon": "Machoke",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Día",
+          "pokemon": [
+            {
+              "pokemon": "Kangaskhan",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Onix",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Magnemite",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Machop",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Fearow",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Onix",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Magnemite",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "60%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            },
+            {
+              "pokemon": "Tentacool",
+              "rate": "40%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 42,
+              "maxLevel": 43,
+              "levels": "Nv. 42–43"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            },
+            {
+              "pokemon": "Dratini",
+              "rate": "20%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Manectric",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Manectric",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Manectric",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Illumise",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Illumise",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Illumise",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Bellsprout",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Bellsprout",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Bellsprout",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Medicham",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Medicham",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Medicham",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Breloom",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Breloom",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Breloom",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 42
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Machoke",
+            "level": 40
+          },
+          "day": {
+            "pokemon": "Machoke",
+            "level": 40
+          },
+          "night": {
+            "pokemon": "Machoke",
+            "level": 40
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Skorupi",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Skorupi",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Skorupi",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Solrock",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Solrock",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Solrock",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 42
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Golduck",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Golduck",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Golduck",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Kingler",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Kingler",
+            "level": 48
+          },
+          "night": {
+            "pokemon": "Kingler",
+            "level": 48
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-montana",
+      "index": 10,
+      "name": "Terreno Montaña",
+      "hasUniqueWater": false,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Raticate",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Lickitung",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Rattata",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Magneton",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            },
+            {
+              "pokemon": "Larvitar",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Zubat",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Golbat",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Rattata",
+              "rate": "20%",
+              "minLevel": 15,
+              "maxLevel": 16,
+              "levels": "Nv. 15–16"
+            },
+            {
+              "pokemon": "Magneton",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "60%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            },
+            {
+              "pokemon": "Tentacool",
+              "rate": "40%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 42,
+              "maxLevel": 43,
+              "levels": "Nv. 42–43"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            },
+            {
+              "pokemon": "Dratini",
+              "rate": "20%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Magneton",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Magneton",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Magneton",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Volbeat",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Volbeat",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Volbeat",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Chingling",
+            "level": 38
+          },
+          "day": {
+            "pokemon": "Chingling",
+            "level": 38
+          },
+          "night": {
+            "pokemon": "Chingling",
+            "level": 38
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Meditite",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Meditite",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Meditite",
+            "level": 43
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Dusclops",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dusclops",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dusclops",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Larvitar",
+            "level": 42
+          },
+          "day": {
+            "pokemon": "Larvitar",
+            "level": 42
+          },
+          "night": {
+            "pokemon": "Larvitar",
+            "level": 42
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Lunatone",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Lunatone",
+            "level": 46
+          },
+          "night": {
+            "pokemon": "Lunatone",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 15
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Metang",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Metang",
+            "level": 44
+          },
+          "night": {
+            "pokemon": "Metang",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 56
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Krabby",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Krabby",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Krabby",
+            "level": 43
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Sealeo",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Sealeo",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Sealeo",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 49
+            },
+            {
+              "category": "Peña",
+              "count": 21
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safari-desierto",
+      "index": 11,
+      "name": "Terreno Desierto",
+      "hasUniqueWater": false,
+      "baseEncounters": [
+        {
+          "method": "Hierba",
+          "timeOfDay": "Mañana / Día",
+          "pokemon": [
+            {
+              "pokemon": "Sandshrew",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Sandslash",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Cubone",
+              "rate": "20%",
+              "minLevel": 16,
+              "maxLevel": 17,
+              "levels": "Nv. 16–17"
+            },
+            {
+              "pokemon": "Marowak",
+              "rate": "10%",
+              "minLevel": 17,
+              "maxLevel": 17,
+              "levels": "Nv. 17"
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "timeOfDay": "Noche",
+          "pokemon": [
+            {
+              "pokemon": "Sandshrew",
+              "rate": "40%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Sandslash",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            },
+            {
+              "pokemon": "Fearow",
+              "rate": "30%",
+              "minLevel": 15,
+              "maxLevel": 17,
+              "levels": "Nv. 15–17"
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Wooper",
+              "rate": "60%",
+              "minLevel": 22,
+              "maxLevel": 25,
+              "levels": "Nv. 22–25"
+            },
+            {
+              "pokemon": "Tentacool",
+              "rate": "40%",
+              "minLevel": 23,
+              "maxLevel": 25,
+              "levels": "Nv. 23–25"
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "60%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 12,
+              "maxLevel": 13,
+              "levels": "Nv. 12–13"
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Magikarp",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 22,
+              "maxLevel": 24,
+              "levels": "Nv. 22–24"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "20%",
+              "minLevel": 24,
+              "maxLevel": 25,
+              "levels": "Nv. 24–25"
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "timeOfDay": "Todo el día",
+          "pokemon": [
+            {
+              "pokemon": "Goldeen",
+              "rate": "40%",
+              "minLevel": 42,
+              "maxLevel": 43,
+              "levels": "Nv. 42–43"
+            },
+            {
+              "pokemon": "Seaking",
+              "rate": "40%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            },
+            {
+              "pokemon": "Dratini",
+              "rate": "20%",
+              "minLevel": 44,
+              "maxLevel": 45,
+              "levels": "Nv. 44–45"
+            }
+          ]
+        }
+      ],
+      "blockEncounters": [
+        {
+          "method": "Hierba",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Fearow",
+            "level": 38
+          },
+          "day": {
+            "pokemon": "Fearow",
+            "level": 38
+          },
+          "night": {
+            "pokemon": "Fearow",
+            "level": 38
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Spinda",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Spinda",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Spinda",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 14
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Carnivine",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Carnivine",
+            "level": 48
+          },
+          "night": {
+            "pokemon": "Carnivine",
+            "level": 48
+          },
+          "requirements": [
+            {
+              "category": "Prado",
+              "count": 49
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 3,
+          "morning": {
+            "pokemon": "Cacnea",
+            "level": 35
+          },
+          "day": {
+            "pokemon": "Cacnea",
+            "level": 35
+          },
+          "night": {
+            "pokemon": "Cacnea",
+            "level": 35
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 35
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 4,
+          "morning": {
+            "pokemon": "Vibrava",
+            "level": 44
+          },
+          "day": {
+            "pokemon": "Vibrava",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Vibrava",
+            "level": 44
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 49
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 5,
+          "morning": {
+            "pokemon": "Marowak",
+            "level": 41
+          },
+          "day": {
+            "pokemon": "Marowak",
+            "level": 41
+          },
+          "night": {
+            "pokemon": "Fearow",
+            "level": 41
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 6,
+          "morning": {
+            "pokemon": "Hippopotas",
+            "level": 43
+          },
+          "day": {
+            "pokemon": "Hippopotas",
+            "level": 43
+          },
+          "night": {
+            "pokemon": "Hippopotas",
+            "level": 43
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 28
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 7,
+          "morning": {
+            "pokemon": "Trapinch",
+            "level": 46
+          },
+          "day": {
+            "pokemon": "Trapinch",
+            "level": 47
+          },
+          "night": {
+            "pokemon": "Trapinch",
+            "level": 46
+          },
+          "requirements": [
+            {
+              "category": "Peña",
+              "count": 49
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 8,
+          "morning": {
+            "pokemon": "Lotad",
+            "level": 38
+          },
+          "day": {
+            "pokemon": "Lotad",
+            "level": 38
+          },
+          "night": {
+            "pokemon": "Lotad",
+            "level": 38
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "method": "Hierba",
+          "slotIndex": 9,
+          "morning": {
+            "pokemon": "Cacturne",
+            "level": 48
+          },
+          "day": {
+            "pokemon": "Cacturne",
+            "level": 48
+          },
+          "night": {
+            "pokemon": "Cacturne",
+            "level": 48
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 42
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Quagsire",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Surf",
+          "slotIndex": 2,
+          "morning": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Surskit",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Arboleda",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Vieja",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "day": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "night": {
+            "pokemon": "Seaking",
+            "level": 20
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 10
+            }
+          ]
+        },
+        {
+          "method": "Caña Buena",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "day": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "night": {
+            "pokemon": "Dratini",
+            "level": 25
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 0,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "method": "Supercaña",
+          "slotIndex": 1,
+          "morning": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "day": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "night": {
+            "pokemon": "Dragonair",
+            "level": 45
+          },
+          "requirements": [
+            {
+              "category": "Agua",
+              "count": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

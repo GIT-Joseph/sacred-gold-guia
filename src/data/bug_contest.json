@@ -1,0 +1,605 @@
+{
+  "locationName": "Parque Nacional (Concurso de Captura de Bichos)",
+  "tables": [
+    {
+      "id": "pre-national",
+      "title": "Antes de la Pokédex Nacional",
+      "phase": "Pre-Pokédex Nacional",
+      "days": "Martes, Jueves y Sábado",
+      "entries": [
+        {
+          "pokemon": "Caterpie",
+          "minLevel": 7,
+          "maxLevel": 18,
+          "levels": "Nv. 7–18",
+          "rate": "20%",
+          "ratePercent": 20,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Weedle",
+          "minLevel": 7,
+          "maxLevel": 18,
+          "levels": "Nv. 7–18",
+          "rate": "20%",
+          "ratePercent": 20,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Metapod",
+          "minLevel": 9,
+          "maxLevel": 18,
+          "levels": "Nv. 9–18",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Kakuna",
+          "minLevel": 9,
+          "maxLevel": 18,
+          "levels": "Nv. 9–18",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Butterfree",
+          "minLevel": 12,
+          "maxLevel": 15,
+          "levels": "Nv. 12–15",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Beedrill",
+          "minLevel": 12,
+          "maxLevel": 15,
+          "levels": "Nv. 12–15",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Venonat",
+          "minLevel": 10,
+          "maxLevel": 16,
+          "levels": "Nv. 10–16",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Paras",
+          "minLevel": 10,
+          "maxLevel": 17,
+          "levels": "Nv. 10–17",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Scyther",
+          "minLevel": 13,
+          "maxLevel": 14,
+          "levels": "Nv. 13–14",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 100
+        },
+        {
+          "pokemon": "Pinsir",
+          "minLevel": 13,
+          "maxLevel": 14,
+          "levels": "Nv. 13–14",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 100
+        }
+      ],
+      "rivalPokemon": [
+        {
+          "pokemon": "Scyther",
+          "basePoints": 320,
+          "maxBonusPoints": 20
+        },
+        {
+          "pokemon": "Pinsir",
+          "basePoints": 300,
+          "maxBonusPoints": 30
+        },
+        {
+          "pokemon": "Paras",
+          "basePoints": 280,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Venonat",
+          "basePoints": 280,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Beedrill",
+          "basePoints": 260,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Butterfree",
+          "basePoints": 260,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Kakuna",
+          "basePoints": 240,
+          "maxBonusPoints": 90
+        },
+        {
+          "pokemon": "Metapod",
+          "basePoints": 240,
+          "maxBonusPoints": 90
+        },
+        {
+          "pokemon": "Weedle",
+          "basePoints": 220,
+          "maxBonusPoints": 110
+        },
+        {
+          "pokemon": "Caterpie",
+          "basePoints": 220,
+          "maxBonusPoints": 110
+        }
+      ]
+    },
+    {
+      "id": "post-tuesday",
+      "title": "Martes (Post-Pokédex Nacional)",
+      "phase": "Post-Pokédex Nacional",
+      "days": "Martes",
+      "entries": [
+        {
+          "pokemon": "Caterpie",
+          "minLevel": 24,
+          "maxLevel": 36,
+          "levels": "Nv. 24–36",
+          "rate": "20%",
+          "ratePercent": 20,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Weedle",
+          "minLevel": 24,
+          "maxLevel": 36,
+          "levels": "Nv. 24–36",
+          "rate": "20%",
+          "ratePercent": 20,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Metapod",
+          "minLevel": 26,
+          "maxLevel": 36,
+          "levels": "Nv. 26–36",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Kakuna",
+          "minLevel": 26,
+          "maxLevel": 36,
+          "levels": "Nv. 26–36",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Butterfree",
+          "minLevel": 27,
+          "maxLevel": 30,
+          "levels": "Nv. 27–30",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Beedrill",
+          "minLevel": 27,
+          "maxLevel": 30,
+          "levels": "Nv. 27–30",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Venonat",
+          "minLevel": 25,
+          "maxLevel": 32,
+          "levels": "Nv. 25–32",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Paras",
+          "minLevel": 27,
+          "maxLevel": 34,
+          "levels": "Nv. 27–34",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Scyther",
+          "minLevel": 27,
+          "maxLevel": 28,
+          "levels": "Nv. 27–28",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 100
+        },
+        {
+          "pokemon": "Pinsir",
+          "minLevel": 27,
+          "maxLevel": 28,
+          "levels": "Nv. 27–28",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 100
+        }
+      ],
+      "rivalPokemon": [
+        {
+          "pokemon": "Scyther",
+          "basePoints": 320,
+          "maxBonusPoints": 20
+        },
+        {
+          "pokemon": "Pinsir",
+          "basePoints": 300,
+          "maxBonusPoints": 30
+        },
+        {
+          "pokemon": "Paras",
+          "basePoints": 280,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Venonat",
+          "basePoints": 280,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Beedrill",
+          "basePoints": 260,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Butterfree",
+          "basePoints": 260,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Kakuna",
+          "basePoints": 240,
+          "maxBonusPoints": 90
+        },
+        {
+          "pokemon": "Metapod",
+          "basePoints": 240,
+          "maxBonusPoints": 90
+        },
+        {
+          "pokemon": "Weedle",
+          "basePoints": 220,
+          "maxBonusPoints": 110
+        },
+        {
+          "pokemon": "Caterpie",
+          "basePoints": 220,
+          "maxBonusPoints": 110
+        }
+      ]
+    },
+    {
+      "id": "post-thursday",
+      "title": "Jueves (Post-Pokédex Nacional)",
+      "phase": "Post-Pokédex Nacional",
+      "days": "Jueves",
+      "entries": [
+        {
+          "pokemon": "Wurmple",
+          "minLevel": 24,
+          "maxLevel": 36,
+          "levels": "Nv. 24–36",
+          "rate": "20%",
+          "ratePercent": 20,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Silcoon",
+          "minLevel": 24,
+          "maxLevel": 36,
+          "levels": "Nv. 24–36",
+          "rate": "20%",
+          "ratePercent": 20,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Nincada",
+          "minLevel": 26,
+          "maxLevel": 36,
+          "levels": "Nv. 26–36",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Volbeat",
+          "minLevel": 26,
+          "maxLevel": 36,
+          "levels": "Nv. 26–36",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Kricketot",
+          "minLevel": 27,
+          "maxLevel": 30,
+          "levels": "Nv. 27–30",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Kricketune",
+          "minLevel": 27,
+          "maxLevel": 30,
+          "levels": "Nv. 27–30",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Dustox",
+          "minLevel": 25,
+          "maxLevel": 32,
+          "levels": "Nv. 25–32",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Combee",
+          "minLevel": 27,
+          "maxLevel": 34,
+          "levels": "Nv. 27–34",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Scyther",
+          "minLevel": 27,
+          "maxLevel": 28,
+          "levels": "Nv. 27–28",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 100
+        },
+        {
+          "pokemon": "Pinsir",
+          "minLevel": 27,
+          "maxLevel": 28,
+          "levels": "Nv. 27–28",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 100
+        }
+      ],
+      "rivalPokemon": [
+        {
+          "pokemon": "Scyther",
+          "basePoints": 320,
+          "maxBonusPoints": 20
+        },
+        {
+          "pokemon": "Pinsir",
+          "basePoints": 300,
+          "maxBonusPoints": 30
+        },
+        {
+          "pokemon": "Combee",
+          "basePoints": 280,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Volbeat",
+          "basePoints": 280,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Kricketune",
+          "basePoints": 260,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Nincada",
+          "basePoints": 260,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Kricketot",
+          "basePoints": 240,
+          "maxBonusPoints": 90
+        },
+        {
+          "pokemon": "Dustox",
+          "basePoints": 240,
+          "maxBonusPoints": 90
+        },
+        {
+          "pokemon": "Silcoon",
+          "basePoints": 220,
+          "maxBonusPoints": 110
+        },
+        {
+          "pokemon": "Wurmple",
+          "basePoints": 220,
+          "maxBonusPoints": 110
+        }
+      ]
+    },
+    {
+      "id": "post-saturday",
+      "title": "Sábado (Post-Pokédex Nacional)",
+      "phase": "Post-Pokédex Nacional",
+      "days": "Sábado",
+      "entries": [
+        {
+          "pokemon": "Wurmple",
+          "minLevel": 24,
+          "maxLevel": 36,
+          "levels": "Nv. 24–36",
+          "rate": "20%",
+          "ratePercent": 20,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Cascoon",
+          "minLevel": 24,
+          "maxLevel": 36,
+          "levels": "Nv. 24–36",
+          "rate": "20%",
+          "ratePercent": 20,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Nincada",
+          "minLevel": 26,
+          "maxLevel": 36,
+          "levels": "Nv. 26–36",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Illumise",
+          "minLevel": 26,
+          "maxLevel": 36,
+          "levels": "Nv. 26–36",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Kricketot",
+          "minLevel": 27,
+          "maxLevel": 30,
+          "levels": "Nv. 27–30",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 60
+        },
+        {
+          "pokemon": "Kricketune",
+          "minLevel": 27,
+          "maxLevel": 30,
+          "levels": "Nv. 27–30",
+          "rate": "10%",
+          "ratePercent": 10,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Beautifly",
+          "minLevel": 25,
+          "maxLevel": 32,
+          "levels": "Nv. 25–32",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Combee",
+          "minLevel": 27,
+          "maxLevel": 34,
+          "levels": "Nv. 27–34",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 80
+        },
+        {
+          "pokemon": "Scyther",
+          "minLevel": 27,
+          "maxLevel": 28,
+          "levels": "Nv. 27–28",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 100
+        },
+        {
+          "pokemon": "Pinsir",
+          "minLevel": 27,
+          "maxLevel": 28,
+          "levels": "Nv. 27–28",
+          "rate": "5%",
+          "ratePercent": 5,
+          "scoreBonus": 100
+        }
+      ],
+      "rivalPokemon": [
+        {
+          "pokemon": "Pinsir",
+          "basePoints": 320,
+          "maxBonusPoints": 20
+        },
+        {
+          "pokemon": "Scyther",
+          "basePoints": 300,
+          "maxBonusPoints": 30
+        },
+        {
+          "pokemon": "Kricketune",
+          "basePoints": 280,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Illumise",
+          "basePoints": 280,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Combee",
+          "basePoints": 260,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Nincada",
+          "basePoints": 260,
+          "maxBonusPoints": 50
+        },
+        {
+          "pokemon": "Kricketot",
+          "basePoints": 240,
+          "maxBonusPoints": 90
+        },
+        {
+          "pokemon": "Beautifly",
+          "basePoints": 240,
+          "maxBonusPoints": 90
+        },
+        {
+          "pokemon": "Cascoon",
+          "basePoints": 220,
+          "maxBonusPoints": 110
+        },
+        {
+          "pokemon": "Wurmple",
+          "basePoints": 220,
+          "maxBonusPoints": 110
+        }
+      ]
+    }
+  ]
+}

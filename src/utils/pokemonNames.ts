@@ -520,7 +520,10 @@ export const pokemonNameToDex: Record<string, number> = {
 
 export function getPokemonDexNumber(species: string): number {
   if (!species) return 1;
-  const baseName = species.split(/[\(\/]/)[0].trim().toLowerCase();
+  const trimmed = species.trim();
+  if (trimmed.includes('♀') || /nidoran[\s-]*f\b/i.test(trimmed)) return 29;
+  if (trimmed.includes('♂') || /nidoran[\s-]*m\b/i.test(trimmed)) return 32;
+  const baseName = trimmed.split(/[\(\/]/)[0].trim().toLowerCase();
   const cleanBase = baseName.replace(/[^a-z0-9]/g, '');
   if (pokemonNameToDex[cleanBase]) return pokemonNameToDex[cleanBase];
   if (pokemonNameToDex[baseName]) return pokemonNameToDex[baseName];

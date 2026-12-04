@@ -43,6 +43,16 @@ export interface WalkSlots {
   night: WalkSlotTuple[];
 }
 
+export interface SwarmEncounter {
+  pokemon: string;
+  method: 'Caminata' | 'Surf' | 'Pesca';
+  rate: string;
+  minLevel?: number;
+  maxLevel?: number;
+  levels?: string;
+  romOffset: '0xBC' | '0xBE';
+}
+
 export interface LocationArea {
   id: string;
   name: string;
@@ -55,4 +65,5 @@ export interface LocationArea {
   walkSlots?: WalkSlots;
   repelTricks?: RepelTrick[];
   headbutt?: HeadbuttData;
+  swarm?: SwarmEncounter;
 }

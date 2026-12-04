@@ -44,9 +44,9 @@ export const HomePage: React.FC = () => {
     {
       to: '/locations',
       title: 'Ubicaciones & Hábitats',
-      description: '125 zonas con niveles exactos por especie, árboles de Cabezazo (Headbutt) y simulador interactivo de Trucos de Repelente.',
+      description: `${locationsData.length} zonas con niveles exactos por especie, Enjambres, 12 biomas de Zona Safari, Concurso de Bichos y simulador de Repelente.`,
       icon: MapPin,
-      stat: '125 Zonas + Repel',
+      stat: `${locationsData.length} Zonas + Safari`,
       color: 'from-emerald-500/20 to-teal-500/20',
       border: 'border-emerald-500/30',
       iconColor: 'text-emerald-400'

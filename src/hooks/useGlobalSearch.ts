@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react';
 import pokemonData from '../data/pokemon_changes.json';
 import trainersData from '../data/trainers_levelcaps.json';
 import locationsData from '../data/locations.json';
+import safariZoneData from '../data/safari_zone.json';
+import bugContestData from '../data/bug_contest.json';
 import itemsData from '../data/items.json';
 import eventsData from '../data/events.json';
 import actionReplayData from '../data/action_replay.json';
@@ -47,15 +49,48 @@ export function useGlobalSearch() {
       });
     });
 
-    // 3. Ubicaciones (125)
+    // 3. Ubicaciones (126)
     locationsData.forEach((loc: any) => {
+      const swarmNote = loc.swarm ? ` • Enjambre: ${loc.swarm.pokemon}` : '';
       list.push({
         id: `loc-${loc.id}`,
         title: loc.name,
-        subtitle: `Región: ${loc.region} • Niveles salvajes: ${loc.wildLevels}`,
+        subtitle: `Región: ${loc.region} • Niveles salvajes: ${loc.wildLevels}${swarmNote}`,
         category: 'Ubicación',
         url: `/locations?area=${encodeURIComponent(loc.id)}`,
-        badge: loc.region
+        badge: loc.swarm ? 'Enjambre' : loc.region
+      });
+    });
+
+    // 3b. Zona Safari (12 Biomas)
+    (safariZoneData.biomes as any[]).forEach((biome) => {
+      const specialSpecies = Array.from(
+        new Set(
+          (biome.blockEncounters || [])
+            .flatMap((b: any) => [b.morning?.pokemon, b.day?.pokemon, b.night?.pokemon])
+            .filter(Boolean)
+        )
+      ).slice(0, 6);
+      list.push({
+        id: `safari-${biome.id}`,
+        title: `Zona Safari: ${biome.name}`,
+        subtitle: `Bioma #${biome.index + 1} • Bloques: ${specialSpecies.join(', ')}`,
+        category: 'Ubicación',
+        url: `/locations?tab=safari&biome=${encodeURIComponent(biome.id)}`,
+        badge: 'Zona Safari'
+      });
+    });
+
+    // 3c. Concurso de Captura de Bichos (4 Tablas)
+    (bugContestData.tables as any[]).forEach((tbl) => {
+      const speciesList = (tbl.entries || []).map((e: any) => e.pokemon).join(', ');
+      list.push({
+        id: `contest-${tbl.id}`,
+        title: `Concurso de Bichos: ${tbl.title}`,
+        subtitle: `${tbl.days} • ${speciesList}`,
+        category: 'Ubicación',
+        url: `/locations?tab=contest&table=${encodeURIComponent(tbl.id)}`,
+        badge: 'Concurso'
       });
     });
 

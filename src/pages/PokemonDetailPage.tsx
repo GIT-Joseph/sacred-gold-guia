@@ -4,9 +4,13 @@ import pokemonData from '../data/pokemon_changes.json';
 import romDetailsData from '../data/pokemon_rom_details.json';
 import movesRomData from '../data/moves_rom.json';
 import locationsData from '../data/locations.json';
+import safariZoneJson from '../data/safari_zone.json';
+import bugContestJson from '../data/bug_contest.json';
 import baseStatsData from '../data/pokemon_base_stats_gen4.json';
 import { PokemonChange, PokeAPIData } from '../types/pokemon';
 import { LocationArea } from '../types/location';
+import { SafariZoneData } from '../types/safari';
+import { BugContestData } from '../types/bugContest';
 import { fetchPokemonData, getOfficialArtworkUrl, getSpriteUrl } from '../services/pokeapi';
 import { getRomMoveById, RomMoveInfo } from '../utils/pokemonMoves';
 import {
@@ -33,7 +37,10 @@ import {
   TreePine,
   Flame,
   Trophy,
-  ExternalLink
+  ExternalLink,
+  Users,
+  Trees,
+  Bug
 } from 'lucide-react';
 
 const CATEGORY_LABELS: Record<string, { label: string; color: string }> = {
@@ -74,28 +81,53 @@ export const PokemonDetailPage: React.FC = () => {
     return targetName ? getBossesUsingPokemon(targetName) : [];
   }, [sgData, statComparison]);
 
-  // Locations where this Pokemon appears (including Headbutt + exact levels!)
+  // Locations where this Pokemon appears (Routes + Swarms + Headbutt + Safari Zone + Bug Contest!)
   const locationsFound = useMemo(() => {
-    const targetName = (sgData?.name || statComparison?.name || '').toLowerCase();
+    const normalizeSp = (s: string) => s.replace(/’/g, "'").trim().toLowerCase();
+    const targetName = normalizeSp(sgData?.name || statComparison?.name || '');
     if (!targetName) return [];
-    const results: { areaId: string; areaName: string; region: string; method: string; rate: string; levels?: string }[] = [];
+
+    const results: {
+      url: string;
+      areaName: string;
+      region: string;
+      method: string;
+      rate: string;
+      levels?: string;
+      kind: 'route' | 'headbutt' | 'swarm' | 'safari' | 'contest';
+    }[] = [];
 
     (locationsData as unknown as LocationArea[]).forEach((loc) => {
+      const areaUrl = `/locations?area=${encodeURIComponent(loc.id)}`;
+
       loc.encounterMethods.forEach((method) => {
         method.pokemon.forEach((pk) => {
-          const pkBase = pk.pokemon.split(/[\(\/]/)[0].trim().toLowerCase();
+          const pkBase = normalizeSp(pk.pokemon.split(/[\(\/]/)[0]);
           if (pkBase === targetName) {
             results.push({
-              areaId: loc.id,
+              url: areaUrl,
               areaName: loc.name,
               region: loc.region,
               method: method.method,
               rate: pk.rate,
               levels: pk.levels,
+              kind: 'route',
             });
           }
         });
       });
+
+      if (loc.swarm && normalizeSp(loc.swarm.pokemon) === targetName) {
+        results.push({
+          url: areaUrl,
+          areaName: loc.name,
+          region: loc.region,
+          method: `Enjambre (${loc.swarm.method})`,
+          rate: loc.swarm.rate,
+          levels: loc.swarm.levels,
+          kind: 'swarm',
+        });
+      }
 
       if (loc.headbutt) {
         const hbGroups = [
@@ -105,20 +137,90 @@ export const PokemonDetailPage: React.FC = () => {
         ];
         hbGroups.forEach((g) => {
           g.list.forEach((pk) => {
-            if (pk.pokemon.toLowerCase() === targetName) {
+            if (normalizeSp(pk.pokemon) === targetName) {
               results.push({
-                areaId: loc.id,
+                url: areaUrl,
                 areaName: loc.name,
                 region: loc.region,
                 method: g.label,
                 rate: pk.rate,
                 levels: pk.levels,
+                kind: 'headbutt',
               });
             }
           });
         });
       }
     });
+
+    // Safari Zone (12 Biomes: base + blocks)
+    const safariData = safariZoneJson as unknown as SafariZoneData;
+    safariData.biomes.forEach((biome) => {
+      const safariUrl = `/locations?tab=safari&biome=${encodeURIComponent(biome.id)}`;
+      biome.baseEncounters.forEach((enc) => {
+        enc.pokemon.forEach((pk) => {
+          if (normalizeSp(pk.pokemon) === targetName) {
+            results.push({
+              url: safariUrl,
+              areaName: `Zona Safari: ${biome.name}`,
+              region: 'Zona Safari',
+              method: `${enc.method} (${enc.timeOfDay})`,
+              rate: pk.rate,
+              levels: pk.levels,
+              kind: 'safari',
+            });
+          }
+        });
+      });
+
+      biome.blockEncounters.forEach((be) => {
+        const matchedTimes: { label: string; lv: number }[] = [];
+        if (be.morning.pokemon && normalizeSp(be.morning.pokemon) === targetName) {
+          matchedTimes.push({ label: 'Mañ', lv: be.morning.level });
+        }
+        if (be.day.pokemon && normalizeSp(be.day.pokemon) === targetName) {
+          matchedTimes.push({ label: 'Día', lv: be.day.level });
+        }
+        if (be.night.pokemon && normalizeSp(be.night.pokemon) === targetName) {
+          matchedTimes.push({ label: 'Noche', lv: be.night.level });
+        }
+        if (matchedTimes.length > 0) {
+          const minLv = Math.min(...matchedTimes.map((t) => t.lv));
+          const maxLv = Math.max(...matchedTimes.map((t) => t.lv));
+          const lvStr = minLv === maxLv ? `Nv. ${minLv}` : `Nv. ${minLv}–${maxLv}`;
+          const reqStr = be.requirements.map((r) => `${r.count} ${r.category}`).join(' + ');
+          const timeNote = matchedTimes.length === 3 ? '' : ` (${matchedTimes.map((t) => t.label).join('/')})`;
+          results.push({
+            url: safariUrl,
+            areaName: `Zona Safari: ${biome.name}`,
+            region: 'Bloques Safari',
+            method: `${be.method}${timeNote} • Req: ${reqStr}`,
+            rate: 'Bloques',
+            levels: lvStr,
+            kind: 'safari',
+          });
+        }
+      });
+    });
+
+    // Bug-Catching Contest (4 tables)
+    const bugData = bugContestJson as unknown as BugContestData;
+    bugData.tables.forEach((tbl) => {
+      tbl.entries.forEach((ent) => {
+        if (normalizeSp(ent.pokemon) === targetName) {
+          results.push({
+            url: `/locations?tab=contest&table=${encodeURIComponent(tbl.id)}`,
+            areaName: `Concurso de Bichos: ${tbl.title}`,
+            region: tbl.days,
+            method: tbl.phase,
+            rate: ent.rate,
+            levels: ent.levels,
+            kind: 'contest',
+          });
+        }
+      });
+    });
+
     return results;
   }, [sgData, statComparison]);
 
@@ -796,12 +898,23 @@ export const PokemonDetailPage: React.FC = () => {
             {locationsFound.map((loc, idx) => (
               <NavLink
                 key={idx}
-                to={`/locations?area=${encodeURIComponent(loc.areaId)}`}
-                className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-500/40 transition-colors flex items-center justify-between gap-3"
+                to={loc.url}
+                className={`p-3.5 rounded-xl bg-slate-950/80 border transition-colors flex items-center justify-between gap-3 ${
+                  loc.kind === 'swarm'
+                    ? 'border-rose-500/30 hover:border-rose-400/60'
+                    : loc.kind === 'safari'
+                    ? 'border-teal-500/30 hover:border-teal-400/60'
+                    : loc.kind === 'contest'
+                    ? 'border-lime-500/30 hover:border-lime-400/60'
+                    : 'border-slate-800 hover:border-amber-500/40'
+                }`}
               >
                 <div>
                   <h4 className="font-bold text-sm text-slate-200 flex items-center gap-1.5">
-                    {loc.method.includes('Cabezazo') && <TreePine className="w-3.5 h-3.5 text-emerald-400 shrink-0" />}
+                    {loc.kind === 'headbutt' && <TreePine className="w-3.5 h-3.5 text-emerald-400 shrink-0" />}
+                    {loc.kind === 'swarm' && <Users className="w-3.5 h-3.5 text-rose-400 shrink-0" />}
+                    {loc.kind === 'safari' && <Trees className="w-3.5 h-3.5 text-teal-400 shrink-0" />}
+                    {loc.kind === 'contest' && <Bug className="w-3.5 h-3.5 text-lime-400 shrink-0" />}
                     <span>{loc.areaName}</span>
                   </h4>
                   <span className="text-xs text-slate-400 mt-0.5 block">
@@ -809,7 +922,17 @@ export const PokemonDetailPage: React.FC = () => {
                   </span>
                 </div>
                 <div className="text-right shrink-0">
-                  <span className="px-2 py-1 rounded-md text-xs font-bold font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                  <span
+                    className={`px-2 py-1 rounded-md text-xs font-bold font-mono border ${
+                      loc.kind === 'swarm'
+                        ? 'bg-rose-500/15 text-rose-300 border-rose-500/30'
+                        : loc.kind === 'safari'
+                        ? 'bg-teal-500/15 text-teal-300 border-teal-500/30'
+                        : loc.kind === 'contest'
+                        ? 'bg-lime-500/15 text-lime-300 border-lime-500/30'
+                        : 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                    }`}
+                  >
                     {loc.rate}
                   </span>
                   <span className="text-[10px] text-slate-500 block mt-1">{loc.region}</span>

@@ -10,6 +10,8 @@ export const ScrollToTop: React.FC = () => {
       Boolean(hash) ||
       params.has('item') ||
       params.has('area') ||
+      params.has('biome') ||
+      params.has('table') ||
       params.has('trainer') ||
       params.has('event') ||
       params.has('code');

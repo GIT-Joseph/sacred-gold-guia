@@ -322,7 +322,7 @@ export function getBossesUsingPokemon(pokemonName: string) {
 // 5. LOCATION ALIASES & RICH TEXT PARSER (<WikiText />)
 // ---------------------------------------------------------------------------
 
-const LOCATION_CANONICAL_ALIASES: { term: string; id: string; label: string }[] = [
+const LOCATION_CANONICAL_ALIASES: { term: string; id: string; label: string; url?: string }[] = [
   { term: 'Pueblo Primavera', id: 'loc-1-new-bark-town', label: 'Pueblo Primavera' },
   { term: 'Ciudad Cerezo', id: 'loc-4-cherrygrove-city', label: 'Ciudad Cerezo' },
   { term: 'Ciudad Malva', id: 'loc-8-violet-city', label: 'Ciudad Malva' },
@@ -341,6 +341,9 @@ const LOCATION_CANONICAL_ALIASES: { term: string; id: string; label: string }[] 
   { term: 'Ciudad Oliva', id: 'loc-31-olivine-city', label: 'Ciudad Olivo' },
   { term: 'Ciudad Orquídea', id: 'loc-34-cianwood-city', label: 'Ciudad Orquídea' },
   { term: 'Cueva Acantilado', id: 'loc-36-the-cliff-cave', label: 'Cueva Acantilado' },
+  { term: 'Paso Acantilado', id: 'loc-cliff-edge-gate', label: 'Paso Acantilado' },
+  { term: 'Concurso de Captura de Bichos', id: 'contest-main', label: 'Concurso de Captura de Bichos', url: '/locations?tab=contest' },
+  { term: 'Concurso de Bichos', id: 'contest-short', label: 'Concurso de Bichos', url: '/locations?tab=contest' },
   { term: 'Monte Mortero', id: 'loc-39-1f', label: 'Monte Mortero' },
   { term: 'Lago de la Furia', id: 'loc-44-lake-of-rage', label: 'Lago de la Furia' },
   { term: 'Islas Remolino', id: 'loc-45-1f', label: 'Islas Remolino' },
@@ -391,7 +394,7 @@ LOCATION_CANONICAL_ALIASES.forEach((al) => {
   if (!locationLookupList.some((x) => x.term.toLowerCase() === al.term.toLowerCase())) {
     locationLookupList.push({
       term: al.term,
-      url: `/locations?area=${encodeURIComponent(al.id)}`,
+      url: al.url || `/locations?area=${encodeURIComponent(al.id)}`,
       title: `Ver ubicación: ${al.label}`,
       kind: 'location',
     });
