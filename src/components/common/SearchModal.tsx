@@ -42,13 +42,16 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center pt-16 px-4 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-150">
-      <div 
+    <div
+      className="fixed inset-0 z-50 flex items-start justify-center pt-8 sm:pt-16 px-3 sm:px-4 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-150"
+      onClick={onClose}
+    >
+      <div
         className="w-full max-w-2xl bg-slate-900 border border-slate-700/80 rounded-2xl shadow-2xl overflow-hidden flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Search Input Bar */}
-        <div className="flex items-center px-4 py-3.5 border-b border-slate-800 gap-3">
+        <div className="flex items-center px-3 sm:px-4 py-3 border-b border-slate-800 gap-2.5 sm:gap-3">
           <Search className="w-5 h-5 text-amber-400 shrink-0" />
           <input
             ref={inputRef}
@@ -66,6 +69,13 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
               <X className="w-4 h-4" />
             </button>
           )}
+          <button
+            onClick={onClose}
+            className="sm:hidden p-1.5 rounded-lg bg-slate-800 text-slate-300 hover:text-white shrink-0"
+            aria-label="Cerrar búsqueda"
+          >
+            <X className="w-4 h-4" />
+          </button>
           <kbd className="hidden sm:inline-block px-2 py-0.5 text-[11px] font-mono text-slate-400 bg-slate-800 border border-slate-700 rounded-md">
             ESC
           </kbd>

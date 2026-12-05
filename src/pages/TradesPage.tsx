@@ -83,7 +83,7 @@ export const TradesPage: React.FC = () => {
           <Repeat className="w-4 h-4" />
           <span>Tabla ROM a/1/1/2 + Scripts a/0/1/2 + Banco 200</span>
         </div>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+        <h1 className="text-xl sm:text-4xl font-extrabold text-white tracking-tight">
           Intercambios In-Game & Préstamos ({data.totalEntries} Entradas ROM)
         </h1>
         <p className="text-slate-400 text-sm mt-2 max-w-3xl leading-relaxed">
@@ -162,7 +162,7 @@ export const TradesPage: React.FC = () => {
             <section
               key={trade.id}
               id={domId}
-              className={`p-5 rounded-3xl bg-slate-900/40 border transition-all flex flex-col gap-4 shadow-md ${
+              className={`p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-slate-900/40 border transition-all flex flex-col gap-4 shadow-md ${
                 highlightedId === domId
                   ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
                   : 'border-slate-800/80 hover:border-slate-700'
@@ -194,18 +194,18 @@ export const TradesPage: React.FC = () => {
               </div>
 
               {/* Exchange Visual */}
-              <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 p-3.5 rounded-2xl bg-slate-950/75 border border-slate-800/80">
+              <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3 p-2.5 sm:p-3.5 rounded-2xl bg-slate-950/75 border border-slate-800/80">
                 {/* Want / Offer */}
-                <div className="flex flex-col items-center text-center gap-1.5">
+                <div className="flex flex-col items-center text-center gap-1 sm:gap-1.5 min-w-0">
                   <span className="text-[10px] uppercase tracking-wider font-bold text-slate-500">
                     {trade.kind === 'gift_loan' ? 'Condición' : 'Entregas'}
                   </span>
                   {trade.wantSpeciesId ? (
                     <NavLink
                       to={`/pokedex/${trade.wantSpeciesId}`}
-                      className="flex flex-col items-center gap-1 group"
+                      className="flex flex-col items-center gap-1 group min-w-0 max-w-full"
                     >
-                      <div className="w-14 h-14 rounded-xl bg-slate-900 border border-slate-800 p-1 flex items-center justify-center group-hover:border-amber-500/40 transition-colors">
+                      <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-xl bg-slate-900 border border-slate-800 p-1 flex items-center justify-center group-hover:border-amber-500/40 transition-colors">
                         <img
                           src={getSpriteUrl(trade.wantSpeciesId)}
                           alt={trade.wantSpecies}
@@ -213,34 +213,34 @@ export const TradesPage: React.FC = () => {
                           className="w-full h-full object-contain group-hover:scale-110 transition-transform"
                         />
                       </div>
-                      <span className="text-sm font-bold text-slate-200 group-hover:text-amber-400 transition-colors">
+                      <span className="text-xs sm:text-sm font-bold text-slate-200 group-hover:text-amber-400 transition-colors truncate max-w-full">
                         {trade.wantSpecies}
                       </span>
                     </NavLink>
                   ) : (
-                    <div className="flex flex-col items-center gap-1.5 py-2">
-                      <div className="w-11 h-11 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-cyan-400">
+                    <div className="flex flex-col items-center gap-1.5 py-2 min-w-0 max-w-full">
+                      <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-cyan-400">
                         {trade.kind === 'gift_loan' ? <Gift className="w-5 h-5" /> : <ShieldCheck className="w-5 h-5" />}
                       </div>
-                      <span className="text-xs font-semibold text-slate-300">{trade.wantSpecies}</span>
+                      <span className="text-[11px] sm:text-xs font-semibold text-slate-300 text-center">{trade.wantSpecies}</span>
                     </div>
                   )}
                 </div>
 
                 {/* Arrow */}
-                <div className="flex flex-col items-center justify-center text-amber-400 px-1">
-                  <Repeat className="w-5 h-5" />
+                <div className="flex flex-col items-center justify-center text-amber-400 px-0.5 sm:px-1 shrink-0">
+                  <Repeat className="w-4 h-4 sm:w-5 sm:h-5" />
                 </div>
 
                 {/* Receive */}
                 <NavLink
                   to={`/pokedex/${trade.giveSpeciesId}`}
-                  className="flex flex-col items-center text-center gap-1 group"
+                  className="flex flex-col items-center text-center gap-1 group min-w-0"
                 >
                   <span className="text-[10px] uppercase tracking-wider font-bold text-emerald-400">
                     Recibes
                   </span>
-                  <div className="w-14 h-14 rounded-xl bg-slate-900 border border-emerald-500/30 p-1 flex items-center justify-center group-hover:border-emerald-400 transition-colors">
+                  <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-xl bg-slate-900 border border-emerald-500/30 p-1 flex items-center justify-center group-hover:border-emerald-400 transition-colors">
                     <img
                       src={getSpriteUrl(trade.giveSpeciesId)}
                       alt={trade.giveSpecies}
@@ -248,10 +248,10 @@ export const TradesPage: React.FC = () => {
                       className="w-full h-full object-contain group-hover:scale-110 transition-transform"
                     />
                   </div>
-                  <span className="text-sm font-extrabold text-white group-hover:text-amber-400 transition-colors">
+                  <span className="text-xs sm:text-sm font-extrabold text-white group-hover:text-amber-400 transition-colors truncate max-w-full">
                     {trade.giveSpecies}
                   </span>
-                  <span className="text-[11px] text-slate-400 font-medium">Mote: &ldquo;{trade.nickname}&rdquo;</span>
+                  <span className="text-[10px] sm:text-[11px] text-slate-400 font-medium truncate max-w-full">Mote: &ldquo;{trade.nickname}&rdquo;</span>
                 </NavLink>
               </div>
 

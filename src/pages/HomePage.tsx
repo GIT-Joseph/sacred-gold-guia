@@ -107,9 +107,9 @@ export const HomePage: React.FC = () => {
   ];
 
   return (
-    <div className="flex flex-col gap-10">
+    <div className="flex flex-col gap-7 sm:gap-10">
       {/* Hero Section */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-b from-slate-900 via-slate-900/80 to-slate-950 border border-slate-800 p-6 sm:p-10 lg:p-12">
+      <section className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-b from-slate-900 via-slate-900/80 to-slate-950 border border-slate-800 p-4 sm:p-10 lg:p-12">
         <div className="absolute top-0 right-0 -mt-12 -mr-12 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
         <div className="relative z-10 max-w-3xl">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-semibold uppercase tracking-wider mb-4">
@@ -117,8 +117,8 @@ export const HomePage: React.FC = () => {
             Hack ROM de Drayano • Base HeartGold
           </div>
           
-          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight">
-            Guía Interactiva Oficial de <br />
+          <h1 className="text-2xl sm:text-5xl font-extrabold tracking-tight text-white mb-3 sm:mb-4 leading-tight">
+            Guía Interactiva Oficial de <br className="hidden sm:inline" />
             <span className="gold-gradient-text">Pokémon Sacred Gold</span>
           </h1>
 

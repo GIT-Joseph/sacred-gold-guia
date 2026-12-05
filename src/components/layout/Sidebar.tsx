@@ -23,7 +23,7 @@ interface SidebarProps {
 export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
   const navItems = [
     { to: '/', label: 'Inicio', icon: Home },
-    { to: '/pokedex', label: 'Pokédex & Cambios', icon: BookOpen, badge: '433' },
+    { to: '/pokedex', label: 'Pokédex & Cambios', icon: BookOpen, badge: '493' },
     { to: '/gyms', label: 'Gimnasios & Level Caps', icon: Swords, highlight: true },
     { to: '/locations', label: 'Ubicaciones & Rutas', icon: MapPin },
     { to: '/evolutions', label: 'Evoluciones', icon: GitFork },

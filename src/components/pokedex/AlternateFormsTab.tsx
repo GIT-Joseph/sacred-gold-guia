@@ -87,7 +87,7 @@ export const AlternateFormsTab: React.FC = () => {
             <NavLink
               key={fm.id}
               to={`/pokedex/${fm.baseDex}?form=${encodeURIComponent(fm.id)}`}
-              className={`group p-5 rounded-3xl bg-slate-900/50 hover:bg-slate-900/90 border transition-all flex flex-col justify-between gap-4 hover:shadow-xl ${
+              className={`group p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-slate-900/50 hover:bg-slate-900/90 border transition-all flex flex-col justify-between gap-3.5 sm:gap-4 hover:shadow-xl ${
                 isModified
                   ? 'border-amber-500/35 hover:border-amber-400'
                   : 'border-slate-800/80 hover:border-purple-500/40'

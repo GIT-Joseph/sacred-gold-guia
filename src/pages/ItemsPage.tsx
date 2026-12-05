@@ -139,7 +139,7 @@ export const ItemsPage: React.FC = () => {
           <Package className="w-4 h-4" />
           <span>Documento Objetos Importantes Oficial</span>
         </div>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+        <h1 className="text-xl sm:text-4xl font-extrabold text-white tracking-tight">
           Objetos Importantes, MTs & Objetos Exclusivos
         </h1>
         <p className="text-slate-400 text-sm mt-2 max-w-3xl leading-relaxed">
@@ -148,8 +148,8 @@ export const ItemsPage: React.FC = () => {
       </div>
 
       {/* Tabs and Search Bar */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 pb-2 border-b border-slate-800">
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-2 sm:pb-0 scrollbar-none">
+      <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-3 pb-3 border-b border-slate-800">
+        <div className="flex flex-wrap items-center gap-1.5 min-w-0">
           {[
             { id: 'tms', label: `Máquinas Técnicas (${data.tms.length})` },
             { id: 'evolution', label: `Objetos Evolutivos (${data.evolutionItems.length})` },
@@ -165,7 +165,7 @@ export const ItemsPage: React.FC = () => {
                 setActiveTab(tab.id as ItemTabType);
                 setSearchParams({ tab: tab.id }, { replace: true });
               }}
-              className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+              className={`px-2.5 sm:px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
                 activeTab === tab.id
                   ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20 font-bold'
                   : 'bg-slate-900 text-slate-400 hover:text-slate-200'
@@ -176,14 +176,14 @@ export const ItemsPage: React.FC = () => {
           ))}
         </div>
 
-        <div className="relative">
+        <div className="relative shrink-0 w-full lg:w-64">
           <Search className="w-4 h-4 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2" />
           <input
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Buscar objeto o ubicación..."
-            className="pl-9 pr-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-500 text-xs sm:text-sm outline-none focus:border-amber-500/50"
+            className="w-full pl-9 pr-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-500 text-xs sm:text-sm outline-none focus:border-amber-500/50"
           />
         </div>
       </div>
@@ -535,7 +535,7 @@ export const ItemsPage: React.FC = () => {
 
           {/* Badge Mart */}
           {(shopSection === 'all' || shopSection === 'badge') && (
-            <section className="p-5 rounded-3xl bg-slate-900/40 border border-slate-800 flex flex-col gap-4">
+            <section className="p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-slate-900/40 border border-slate-800 flex flex-col gap-4">
               <div>
                 <div className="flex items-center gap-2 flex-wrap">
                   <h2 className="text-lg font-extrabold text-white">{shopsData.badgeMart.title}</h2>
@@ -574,14 +574,14 @@ export const ItemsPage: React.FC = () => {
                 <section
                   key={mart.id}
                   id={mart.id}
-                  className={`p-5 rounded-3xl bg-slate-900/40 border transition-all flex flex-col gap-3 ${
+                  className={`p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-slate-900/40 border transition-all flex flex-col gap-3 ${
                     highlightedId === mart.id
                       ? 'border-amber-400 ring-2 ring-amber-400/60 shadow-amber-500/25 bg-amber-500/10'
                       : 'border-slate-800/80 hover:border-slate-700'
                   }`}
                 >
                   <div className="flex items-start justify-between gap-2">
-                    <div>
+                    <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-2 flex-wrap">
                         <h3 className="font-bold text-base text-white">{mart.title}</h3>
                         <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-slate-800 text-slate-300">
@@ -630,10 +630,10 @@ export const ItemsPage: React.FC = () => {
                 {filteredPokeathlon.map((shop) => (
                   <section
                     key={shop.id}
-                    className="p-5 rounded-3xl bg-slate-900/40 border border-purple-500/20 flex flex-col gap-3"
+                    className="p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-slate-900/40 border border-purple-500/20 flex flex-col gap-3"
                   >
                     <div className="flex items-start justify-between gap-2">
-                      <div>
+                      <div className="min-w-0 flex-1">
                         <h3 className="font-bold text-sm text-white">{shop.title}</h3>
                         <p className="text-[11px] text-slate-400 mt-0.5">{shop.subtitle}</p>
                       </div>
@@ -664,7 +664,7 @@ export const ItemsPage: React.FC = () => {
       {/* Tab: Catálogo ROM de Objetos (a/0/1/7 + Bank 221/222) */}
       {activeTab === 'catalog' && (
         <div className="flex flex-col gap-4">
-          <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
+          <div className="flex flex-wrap items-center gap-1.5">
             {catalogCategories.map((cat) => (
               <button
                 key={cat}

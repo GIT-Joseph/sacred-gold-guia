@@ -7,10 +7,12 @@ import locationsData from '../data/locations.json';
 import safariZoneJson from '../data/safari_zone.json';
 import bugContestJson from '../data/bug_contest.json';
 import baseStatsData from '../data/pokemon_base_stats_gen4.json';
+import tradesRomJson from '../data/trades_rom.json';
 import { PokemonChange, PokeAPIData, PokemonRomDetail, MoveTutorInfo } from '../types/pokemon';
 import { LocationArea } from '../types/location';
 import { SafariZoneData } from '../types/safari';
 import { BugContestData } from '../types/bugContest';
+import { TradesData, InGameTrade } from '../types/trade';
 import { fetchPokemonData, getOfficialArtworkUrl, getSpriteUrl } from '../services/pokeapi';
 import { getRomMoveById, RomMoveInfo } from '../utils/pokemonMoves';
 import {
@@ -54,7 +56,8 @@ import {
   Egg,
   Dna,
   Coins,
-  Layers
+  Layers,
+  Repeat
 } from 'lucide-react';
 
 const CATEGORY_LABELS: Record<string, { label: string; color: string }> = {
@@ -317,6 +320,14 @@ export const PokemonDetailPage: React.FC = () => {
       .filter(Boolean) as RomMoveInfo[];
   }, [romDetail]);
 
+  // In-Game Trades & Loans participating (giveSpeciesId or wantSpeciesId)
+  const tradesFound = useMemo(() => {
+    const tData = tradesRomJson as TradesData;
+    return tData.trades.filter(
+      (t) => t.giveSpeciesId === dexNumber || t.wantSpeciesId === dexNumber
+    );
+  }, [dexNumber]);
+
   // Highlight set of moves added/changed in PDF
   const pdfAddedMovesSet = useMemo(() => {
     const set = new Set<string>();
@@ -439,18 +450,19 @@ export const PokemonDetailPage: React.FC = () => {
   };
 
   return (
-    <div className="flex flex-col gap-8 max-w-5xl mx-auto">
+    <div className="flex flex-col gap-5 sm:gap-8 max-w-5xl mx-auto">
       {/* Navigation Top Bar */}
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between gap-2">
         <button
           onClick={() => navigate(-1)}
-          className="inline-flex items-center gap-2 text-xs font-semibold text-slate-400 hover:text-amber-400 transition-colors"
+          className="inline-flex items-center gap-1.5 sm:gap-2 text-xs font-semibold text-slate-400 hover:text-amber-400 transition-colors min-w-0"
         >
-          <ArrowLeft className="w-4 h-4" />
-          <span>Volver a la Pokédex (Conservar filtros y página)</span>
+          <ArrowLeft className="w-4 h-4 shrink-0" />
+          <span className="sm:hidden">Volver</span>
+          <span className="hidden sm:inline truncate">Volver a la Pokédex (Conservar filtros y página)</span>
         </button>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
           {dexNumber > 1 && (
             <button
               onClick={() => navigate(`/pokedex/${dexNumber - 1}`)}
@@ -513,11 +525,11 @@ export const PokemonDetailPage: React.FC = () => {
       )}
 
       {/* Main Header Profile Card */}
-      <div className="p-6 sm:p-8 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col md:flex-row items-center md:items-start gap-8 shadow-xl relative overflow-hidden">
+      <div className="p-4 sm:p-8 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col md:flex-row items-center md:items-start gap-5 sm:gap-8 shadow-xl relative overflow-hidden">
         <div className="absolute top-0 right-0 -mt-16 -mr-16 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
         {/* Artwork / Sprite Display */}
-        <div className="w-48 sm:w-56 aspect-square shrink-0 flex items-center justify-center p-4 rounded-2xl bg-slate-950/80 border border-slate-800/80 shadow-inner group">
+        <div className="w-36 sm:w-52 aspect-square shrink-0 flex items-center justify-center p-3 sm:p-4 rounded-2xl bg-slate-950/80 border border-slate-800/80 shadow-inner group">
           <img
             src={
               activeForm
@@ -539,7 +551,7 @@ export const PokemonDetailPage: React.FC = () => {
         </div>
 
         {/* Core Info */}
-        <div className="flex-1 flex flex-col gap-4 text-center md:text-left">
+        <div className="w-full min-w-0 flex-1 flex flex-col gap-3.5 sm:gap-4 text-center md:text-left">
           <div>
             <div className="flex items-center justify-center md:justify-start gap-2 mb-1 flex-wrap">
               <span className="text-sm font-mono font-bold text-amber-400">
@@ -565,8 +577,8 @@ export const PokemonDetailPage: React.FC = () => {
               )}
             </div>
 
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              {name} {activeForm && <span className="text-xl sm:text-2xl text-purple-300 font-bold">— {activeForm.formNameEs}</span>}
+            <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+              {name} {activeForm && <span className="text-lg sm:text-2xl text-purple-300 font-bold">— {activeForm.formNameEs}</span>}
             </h1>
 
             {romDetail?.pokedexDescEs && (
@@ -731,11 +743,11 @@ export const PokemonDetailPage: React.FC = () => {
       </div>
 
       {/* Side-by-side Stats Comparison Section */}
-      <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-5 shadow-lg">
+      <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4 sm:gap-5 shadow-lg">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
-          <div className="flex items-center gap-2">
-            <Zap className="w-5 h-5 text-amber-400" />
-            <h2 className="text-lg font-bold text-white tracking-tight">
+          <div className="flex items-center gap-2 min-w-0">
+            <Zap className="w-5 h-5 text-amber-400 shrink-0" />
+            <h2 className="text-base sm:text-lg font-bold text-white tracking-tight">
               Estadísticas Base: Original HGSS vs. ROM Sacred Gold
             </h2>
           </div>
@@ -778,27 +790,52 @@ export const PokemonDetailPage: React.FC = () => {
                       : 'bg-slate-950/50 border border-slate-800/60 hover:border-slate-700'
                   }`}
                 >
-                  <div className="grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
-                    <div className="sm:col-span-3 flex items-center justify-between sm:justify-start gap-2">
+                  <div className="flex flex-col gap-1.5 sm:grid sm:grid-cols-12 sm:gap-2 sm:items-center">
+                    {/* Mobile compact single header line (< 640px) */}
+                    <div className="flex sm:hidden items-center justify-between gap-2">
+                      <span className={`text-xs ${isTotal ? 'text-amber-400 font-extrabold' : 'text-slate-200 font-semibold'}`}>
+                        {statLabels[sKey]}
+                      </span>
+                      <div className="flex items-center gap-2 text-xs font-mono shrink-0">
+                        <span className="text-slate-400">{origVal}</span>
+                        <span className="text-slate-600">→</span>
+                        <span className={diff !== 0 ? 'text-amber-300 font-bold' : 'text-slate-100 font-semibold'}>
+                          {sgVal}
+                        </span>
+                        {diff > 0 ? (
+                          <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                            +{diff}
+                          </span>
+                        ) : diff < 0 ? (
+                          <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[10px] font-bold bg-red-500/15 text-red-300 border border-red-500/30">
+                            {diff}
+                          </span>
+                        ) : (
+                          <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-medium bg-slate-800 text-slate-400 border border-slate-700/60">
+                            0
+                          </span>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Desktop (>= 640px) table columns */}
+                    <div className="hidden sm:flex sm:col-span-3 items-center gap-2">
                       <span className={`text-xs ${isTotal ? 'text-amber-400 font-extrabold' : 'text-slate-300 font-medium'}`}>
                         {statLabels[sKey]}
                       </span>
                     </div>
 
-                    <div className="sm:col-span-2 flex items-center justify-between sm:justify-center text-xs font-mono">
-                      <span className="sm:hidden text-slate-500">Original:</span>
+                    <div className="hidden sm:flex sm:col-span-2 items-center justify-center text-xs font-mono">
                       <span className="text-slate-400">{origVal}</span>
                     </div>
 
-                    <div className="sm:col-span-2 flex items-center justify-between sm:justify-center text-xs font-mono">
-                      <span className="sm:hidden text-slate-500">Sacred Gold:</span>
+                    <div className="hidden sm:flex sm:col-span-2 items-center justify-center text-xs font-mono">
                       <span className={diff !== 0 ? 'text-amber-300 font-bold' : 'text-slate-200'}>
                         {sgVal}
                       </span>
                     </div>
 
-                    <div className="sm:col-span-2 flex items-center justify-between sm:justify-center text-xs font-mono">
-                      <span className="sm:hidden text-slate-500">Diferencia:</span>
+                    <div className="hidden sm:flex sm:col-span-2 items-center justify-center text-xs font-mono">
                       {diff > 0 ? (
                         <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
                           <TrendingUp className="w-3 h-3" />+{diff}
@@ -814,7 +851,7 @@ export const PokemonDetailPage: React.FC = () => {
                       )}
                     </div>
 
-                    <div className="sm:col-span-3 flex flex-col gap-1 mt-1 sm:mt-0">
+                    <div className="sm:col-span-3 flex flex-col gap-1">
                       <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden flex">
                         <div style={{ width: `${pctOrig}%` }} className="bg-slate-600 h-full rounded-full opacity-80" title={`Original: ${origVal}`} />
                       </div>
@@ -840,7 +877,7 @@ export const PokemonDetailPage: React.FC = () => {
 
       {/* EVs, Breeding & Growth Rate Card (ROM a/0/0/2) */}
       {(romDetail || activeForm) && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
           <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
             <div className="flex items-center gap-2">
               <Dna className="w-4 h-4 text-amber-400" />
@@ -914,7 +951,7 @@ export const PokemonDetailPage: React.FC = () => {
 
       {/* Evolutions from ROM (+ Interactive Item / Move / Pokemon Wiki Links) */}
       {(preEvosFromRom.length > 0 || (romDetail?.evolutions && romDetail.evolutions.length > 0)) && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
           <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
             <div className="flex items-center gap-2">
               <GitFork className="w-4 h-4 text-amber-400" />
@@ -929,8 +966,8 @@ export const PokemonDetailPage: React.FC = () => {
 
           <div className="flex flex-col gap-3">
             {preEvosFromRom.map((pe, idx) => (
-              <div key={`pre-${idx}`} className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                <div className="flex items-center gap-3">
+              <div key={`pre-${idx}`} className="p-3 sm:p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 sm:gap-3">
+                <div className="flex items-center gap-2 sm:gap-3 flex-wrap min-w-0">
                   <NavLink to={`/pokedex/${pe.baseDex}`} className="flex items-center gap-2 hover:opacity-80">
                     <img src={getSpriteUrl(pe.baseDex)} alt={pe.baseName} className="w-10 h-10 object-contain" />
                     <span className="font-bold text-sm text-slate-200">{pe.baseName}</span>
@@ -946,8 +983,8 @@ export const PokemonDetailPage: React.FC = () => {
             ))}
 
             {(romDetail?.evolutions || []).map((ev: any, idx: number) => (
-              <div key={`evo-${idx}`} className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                <div className="flex items-center gap-3">
+              <div key={`evo-${idx}`} className="p-3 sm:p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 sm:gap-3">
+                <div className="flex items-center gap-2 sm:gap-3 flex-wrap min-w-0">
                   <div className="flex items-center gap-2">
                     <img src={getSpriteUrl(dexNumber)} alt={name} className="w-10 h-10 object-contain" />
                     <span className="font-bold text-sm text-slate-200">{name}</span>
@@ -967,16 +1004,16 @@ export const PokemonDetailPage: React.FC = () => {
 
       {/* Full ROM Level-Up Learnset */}
       {activeLearnset.length > 0 && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
             <div className="flex items-center gap-2">
-              <Swords className="w-4 h-4 text-amber-400" />
+              <Swords className="w-4 h-4 text-amber-400 shrink-0" />
               <h2 className="text-base font-bold text-white tracking-tight">
                 Movimientos por Nivel Completos ({activeLearnset.length})
               </h2>
             </div>
             {sgData && sgData.levelUpMoves.length > 0 && (
-              <span className="text-[11px] font-semibold text-emerald-300 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/30">
+              <span className="text-[11px] font-semibold text-emerald-300 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/30 self-start sm:self-auto">
                 Verde = Añadido / modificado • Clic para ver ficha del ataque
               </span>
             )}
@@ -994,18 +1031,18 @@ export const PokemonDetailPage: React.FC = () => {
                   key={`${lv}-${moveId}-${idx}`}
                   type="button"
                   onClick={() => openMoveModal(mv.id)}
-                  className={`flex items-center justify-between gap-2 p-2.5 rounded-xl border transition-all text-left cursor-pointer ${
+                  className={`flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 sm:p-3 rounded-xl border transition-all text-left cursor-pointer ${
                     isAddedInSG
                       ? 'bg-emerald-950/25 border-emerald-500/35 hover:border-emerald-400'
                       : 'bg-slate-950/75 border-slate-800/80 hover:border-amber-500/40 hover:bg-slate-900/90'
                   }`}
                   title={`${mv.descriptionEs} (Clic para ver detalles y quién lo aprende)`}
                 >
-                  <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="flex items-center gap-2.5 min-w-0 w-full sm:w-auto">
                     <span className="text-xs font-mono font-bold text-amber-400 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 shrink-0 w-14 text-center">
                       {lv === 0 || lv === 1 ? 'Nv. 1' : `Nv. ${lv}`}
                     </span>
-                    <div className="min-w-0">
+                    <div className="min-w-0 flex-1">
                       <div className="font-semibold text-sm text-slate-100 truncate">
                         {mv.nameEs}
                       </div>
@@ -1015,12 +1052,14 @@ export const PokemonDetailPage: React.FC = () => {
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    <Badge label={mv.type} variant="type" className="text-[9px] px-1.5 py-0" />
-                    <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border ${catInfo.color}`}>
-                      {catInfo.label}
-                    </span>
-                    <span className="text-[10px] font-mono text-slate-300 w-11 text-right">
+                  <div className="flex items-center justify-between sm:justify-end gap-1.5 shrink-0 pl-16 sm:pl-0">
+                    <div className="flex items-center gap-1.5">
+                      <Badge label={mv.type} variant="type" className="text-[9px] px-1.5 py-0" />
+                      <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border ${catInfo.color}`}>
+                        {catInfo.label}
+                      </span>
+                    </div>
+                    <span className="text-[10px] font-mono text-slate-300 w-12 text-right">
                       {mv.power > 0 ? `Pot ${mv.power}` : '—'}
                     </span>
                   </div>
@@ -1033,8 +1072,8 @@ export const PokemonDetailPage: React.FC = () => {
 
       {/* Full ROM TM / HM Compatibility */}
       {compatibleTms.length > 0 && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
             <div className="flex items-center gap-2">
               <Disc className="w-4 h-4 text-amber-400" />
               <h2 className="text-base font-bold text-white tracking-tight">
@@ -1098,7 +1137,7 @@ export const PokemonDetailPage: React.FC = () => {
 
       {/* Compatible Move Tutors (waza_oshie.bin) */}
       {compatibleTutors.length > 0 && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-cyan-500/25 flex flex-col gap-4">
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-cyan-500/25 flex flex-col gap-4">
           <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
             <div className="flex items-center gap-2">
               <GraduationCap className="w-4 h-4 text-cyan-400" />
@@ -1143,7 +1182,7 @@ export const PokemonDetailPage: React.FC = () => {
 
       {/* Egg Moves (data/kowaza.narc) */}
       {eggMovesList.length > 0 && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-emerald-500/25 flex flex-col gap-4">
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-emerald-500/25 flex flex-col gap-4">
           <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
             <div className="flex items-center gap-2">
               <Egg className="w-4 h-4 text-emerald-400" />
@@ -1189,8 +1228,8 @@ export const PokemonDetailPage: React.FC = () => {
       )}
 
       {/* Sacred Gold Encounter Locations (including Headbutt + Exact Levels!) */}
-      <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
-        <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+      <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+        <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
           <div className="flex items-center gap-2">
             <MapPin className="w-4 h-4 text-amber-400" />
             <h2 className="text-base font-bold text-white tracking-tight">
@@ -1222,15 +1261,15 @@ export const PokemonDetailPage: React.FC = () => {
                     : 'border-slate-800 hover:border-amber-500/40'
                 }`}
               >
-                <div>
+                <div className="min-w-0 flex-1">
                   <h4 className="font-bold text-sm text-slate-200 flex items-center gap-1.5">
                     {loc.kind === 'headbutt' && <TreePine className="w-3.5 h-3.5 text-emerald-400 shrink-0" />}
                     {loc.kind === 'swarm' && <Users className="w-3.5 h-3.5 text-rose-400 shrink-0" />}
                     {loc.kind === 'safari' && <Trees className="w-3.5 h-3.5 text-teal-400 shrink-0" />}
                     {loc.kind === 'contest' && <Bug className="w-3.5 h-3.5 text-lime-400 shrink-0" />}
-                    <span>{loc.areaName}</span>
+                    <span className="truncate">{loc.areaName}</span>
                   </h4>
-                  <span className="text-xs text-slate-400 mt-0.5 block">
+                  <span className="text-xs text-slate-400 mt-0.5 block truncate">
                     {loc.method} {loc.levels && <strong className="text-amber-400 font-mono">• {loc.levels}</strong>}
                   </span>
                 </div>
@@ -1256,10 +1295,66 @@ export const PokemonDetailPage: React.FC = () => {
         )}
       </div>
 
+      {/* In-Game Trades & Loans (a/1/1/2) */}
+      {tradesFound.length > 0 && (
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-cyan-500/30 flex flex-col gap-4">
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
+            <div className="flex items-center gap-2">
+              <Repeat className="w-4 h-4 text-cyan-400 shrink-0" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                Intercambios In-Game ({tradesFound.length})
+              </h2>
+            </div>
+            <NavLink to="/trades" className="text-xs text-cyan-400 hover:underline">
+              Ver todos los intercambios →
+            </NavLink>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {tradesFound.map((trade: InGameTrade) => {
+              const isReceived = trade.giveSpeciesId === dexNumber;
+              return (
+                <NavLink
+                  key={trade.id}
+                  to={`/trades?trade=${trade.id}`}
+                  className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-cyan-500/50 transition-all flex items-center justify-between gap-3 group"
+                >
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center gap-1.5 flex-wrap mb-1">
+                      <span
+                        className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${
+                          isReceived
+                            ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                            : 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+                        }`}
+                      >
+                        {isReceived ? 'Recibes este Pokémon' : 'Requerido en intercambio'}
+                      </span>
+                      {trade.givesUnionOrb && (
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-purple-500/15 text-purple-300 border border-purple-500/30">
+                          + Orbe Unión
+                        </span>
+                      )}
+                    </div>
+                    <h4 className="font-bold text-sm text-slate-100 group-hover:text-cyan-300 truncate">
+                      {trade.wantSpecies} → {trade.giveSpecies} (&ldquo;{trade.nickname}&rdquo;)
+                    </h4>
+                    <span className="text-xs text-slate-400 block truncate mt-0.5">
+                      {trade.location} • {trade.npc}
+                    </span>
+                  </div>
+                  <ExternalLink className="w-4 h-4 text-cyan-400/70 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+                </NavLink>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
       {/* Special Events / Gifts for this Pokemon */}
       {eventsFound.length > 0 && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-amber-500/30 flex flex-col gap-4">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-amber-500/30 flex flex-col gap-4">
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
             <div className="flex items-center gap-2">
               <Flame className="w-4 h-4 text-amber-400" />
               <h2 className="text-base font-bold text-white tracking-tight">
@@ -1278,7 +1373,7 @@ export const PokemonDetailPage: React.FC = () => {
                 to={`/events?event=${encodeURIComponent(ev.id)}`}
                 className="p-4 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-500/50 transition-all flex items-start justify-between gap-3 group"
               >
-                <div className="flex flex-col gap-1">
+                <div className="min-w-0 flex-1 flex flex-col gap-1">
                   <div className="flex items-center gap-2 flex-wrap">
                     <span className="font-bold text-sm text-amber-300 group-hover:text-amber-200">
                       {ev.name}
@@ -1298,8 +1393,8 @@ export const PokemonDetailPage: React.FC = () => {
 
       {/* Boss Trainers Using this Pokemon */}
       {bossesUsing.length > 0 && (
-        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
             <div className="flex items-center gap-2">
               <Trophy className="w-4 h-4 text-amber-400" />
               <h2 className="text-base font-bold text-white tracking-tight">
@@ -1318,7 +1413,7 @@ export const PokemonDetailPage: React.FC = () => {
                 to={`/gyms?trainer=${encodeURIComponent(b.trainerId)}`}
                 className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-500/40 transition-colors flex items-center justify-between gap-3 group"
               >
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
                   <h4 className="font-bold text-sm text-slate-200 group-hover:text-amber-300 truncate">
                     {b.trainerName}
                   </h4>

@@ -83,7 +83,7 @@ export const RepelSimulatorPanel: React.FC<RepelSimulatorPanelProps> = ({
   }
 
   return (
-    <div className="p-3.5 rounded-2xl bg-indigo-950/20 border border-indigo-500/30 flex flex-col gap-3">
+    <div className="p-3 sm:p-3.5 rounded-2xl bg-indigo-950/20 border border-indigo-500/30 flex flex-col gap-3">
       {/* Header row */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
@@ -155,7 +155,7 @@ export const RepelSimulatorPanel: React.FC<RepelSimulatorPanelProps> = ({
         <div className="pt-3 border-t border-indigo-500/20 flex flex-col gap-3">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             {/* Time selector */}
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-1.5 flex-wrap">
               <span className="text-[11px] text-slate-400 mr-1">Horario:</span>
               {[
                 { id: 'morning' as TimeKey, label: 'Mañana', icon: Sunrise },
@@ -203,7 +203,7 @@ export const RepelSimulatorPanel: React.FC<RepelSimulatorPanelProps> = ({
 
           {/* Simulation Result */}
           <div className="p-3 rounded-xl bg-slate-950/90 border border-slate-800/80 flex flex-col gap-2">
-            <div className="flex items-center justify-between text-[11px]">
+            <div className="flex flex-wrap items-center justify-between gap-1.5 text-[11px]">
               <span className="text-slate-300 font-medium">
                 Con líder al <strong className="text-amber-400">Nv. {effectiveLevel}</strong> y Repelente activo:
               </span>

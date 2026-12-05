@@ -28,7 +28,7 @@ export const ActionReplayPage: React.FC = () => {
           <Terminal className="w-4 h-4" />
           <span>Recomendaciones Oficiales de Drayano</span>
         </div>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+        <h1 className="text-xl sm:text-4xl font-extrabold text-white tracking-tight">
           Códigos Action Replay de Calidad de Vida
         </h1>
         <p className="text-slate-400 text-sm mt-2 leading-relaxed">
@@ -37,7 +37,7 @@ export const ActionReplayPage: React.FC = () => {
       </div>
 
       {/* Game ID & Compatibility Banner */}
-      <div className="p-5 rounded-2xl bg-gradient-to-r from-amber-500/10 via-slate-900 to-slate-900 border border-amber-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-amber-500/10 via-slate-900 to-slate-900 border border-amber-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <div className="p-2.5 rounded-xl bg-amber-500/20 text-amber-400 shrink-0">
             <Cpu className="w-5 h-5" />
@@ -62,15 +62,15 @@ export const ActionReplayPage: React.FC = () => {
           <section
             key={item.id}
             id={item.id}
-            className={`p-5 sm:p-6 rounded-2xl bg-slate-900/50 border transition-all flex flex-col gap-4 shadow-md ${
+            className={`p-4 sm:p-6 rounded-2xl bg-slate-900/50 border transition-all flex flex-col gap-3.5 sm:gap-4 shadow-md ${
               highlightedId === item.id
                 ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
                 : 'border-slate-800/80 hover:border-slate-700'
             }`}
           >
             {/* Header of code */}
-            <div className="flex items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
+              <div className="flex flex-wrap items-center gap-2 min-w-0">
                 <h2 className="text-base sm:text-lg font-bold text-white tracking-tight">
                   {item.title}
                 </h2>

@@ -198,25 +198,25 @@ export const PokedexPage: React.FC = () => {
       {activeTab === 'dex' && (
         <>
           {/* Filter and Search Bar */}
-          <div className="p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex flex-col gap-3">
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-              <div className="relative flex-1">
+          <div className="p-3.5 sm:p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex flex-col gap-3">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 sm:gap-3">
+              <div className="relative flex-1 min-w-0">
                 <Search className="w-4 h-4 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
                   value={search}
                   onChange={(e) => updateParams({ search: e.target.value, page: '1' })}
-                  placeholder="Buscar por nombre, número o habilidad (ej. Farfetch'd, Leafeon, Impulso, 083)..."
-                  className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 placeholder-slate-500 text-sm outline-none focus:border-amber-500/50"
+                  placeholder="Buscar por nombre, número o habilidad..."
+                  className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 placeholder-slate-500 text-xs sm:text-sm outline-none focus:border-amber-500/50"
                 />
               </div>
 
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 min-w-0">
                 <SlidersHorizontal className="w-4 h-4 text-slate-500 shrink-0" />
                 <select
                   value={filterType}
                   onChange={(e) => updateParams({ type: e.target.value, page: '1' })}
-                  className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-200 text-sm outline-none focus:border-amber-500/50"
+                  className="w-full sm:w-auto px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-200 text-xs sm:text-sm outline-none focus:border-amber-500/50"
                 >
                   <option value="ALL">Todos los tipos</option>
                   {['Normal', 'Fire', 'Water', 'Grass', 'Electric', 'Ice', 'Fighting', 'Poison', 'Ground', 'Flying', 'Psychic', 'Bug', 'Rock', 'Ghost', 'Dragon', 'Steel', 'Dark'].map((t) => (

@@ -48,7 +48,7 @@ export const BugContestTab: React.FC<BugContestTabProps> = ({ tableParam }) => {
             <div
               key={table.id}
               id={table.id}
-              className={`p-5 rounded-3xl bg-slate-900/50 border transition-all shadow-md flex flex-col gap-4 ${
+              className={`p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-slate-900/50 border transition-all shadow-md flex flex-col gap-4 ${
                 highlightedId === table.id
                   ? 'border-lime-400 ring-2 ring-lime-400/50 shadow-lime-500/20'
                   : 'border-slate-800/80 hover:border-slate-700'
@@ -88,15 +88,15 @@ export const BugContestTab: React.FC<BugContestTabProps> = ({ tableParam }) => {
                       to={`/pokedex/${dex}`}
                       className="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-slate-950/80 hover:bg-slate-900 border border-slate-800/80 hover:border-lime-500/40 transition-all group"
                     >
-                      <div className="flex items-center gap-2.5 min-w-0">
+                      <div className="flex items-center gap-2 min-w-0 flex-1">
                         <img
                           src={getSpriteUrl(dex)}
                           alt={ent.pokemon}
                           loading="lazy"
-                          className="w-8 h-8 object-contain group-hover:scale-110 transition-transform shrink-0"
+                          className="w-7 h-7 sm:w-8 sm:h-8 object-contain group-hover:scale-110 transition-transform shrink-0"
                           onError={(e) => { (e.target as HTMLElement).style.display = 'none'; }}
                         />
-                        <div className="min-w-0">
+                        <div className="min-w-0 flex-1">
                           <div className="font-bold text-sm text-slate-100 group-hover:text-lime-300 truncate">
                             {ent.pokemon}
                           </div>
@@ -106,7 +106,7 @@ export const BugContestTab: React.FC<BugContestTabProps> = ({ tableParam }) => {
                         </div>
                       </div>
 
-                      <div className="flex items-center gap-2 shrink-0">
+                      <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
                         <span
                           className="inline-flex items-center gap-1 text-[10px] font-mono text-slate-400 bg-slate-900 px-2 py-0.5 rounded border border-slate-800"
                           title="Puntos base de rareza en el Concurso"

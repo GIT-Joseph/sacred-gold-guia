@@ -39,7 +39,7 @@ export const EventsPage: React.FC = () => {
           <Flame className="w-4 h-4" />
           <span>Documento Legendarios y Eventos Oficial</span>
         </div>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+        <h1 className="text-xl sm:text-4xl font-extrabold text-white tracking-tight">
           Legendarios, Eventos Especiales & Desafío Arceus
         </h1>
         <p className="text-slate-400 text-sm mt-2 max-w-3xl leading-relaxed">
@@ -72,8 +72,8 @@ export const EventsPage: React.FC = () => {
 
       {/* Arceus Elemental Plates Interactive Grid (When Arceus or All is active) */}
       {(activeTab === 'arceus' || activeTab === 'all') && (
-        <section className="p-6 rounded-3xl bg-slate-900/60 border border-amber-500/30 flex flex-col gap-5 shadow-xl">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <section className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/60 border border-amber-500/30 flex flex-col gap-4 sm:gap-5 shadow-xl">
+          <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
             <div className="flex items-center gap-2">
               <Award className="w-5 h-5 text-amber-400" />
               <h2 className="text-lg font-bold text-white tracking-tight">
@@ -129,7 +129,7 @@ export const EventsPage: React.FC = () => {
           <section
             key={ev.id}
             id={ev.id}
-            className={`p-5 sm:p-6 rounded-3xl bg-slate-900/40 border transition-all shadow-md flex flex-col gap-5 ${
+            className={`p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/40 border transition-all shadow-md flex flex-col gap-4 sm:gap-5 ${
               highlightedId === ev.id
                 ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
                 : 'border-slate-800/80 hover:border-slate-700'

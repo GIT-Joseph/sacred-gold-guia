@@ -44,8 +44,8 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
 
   if (!bundle) {
     return (
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm" onClick={onClose}>
-        <div className="w-full max-w-md bg-slate-900 border border-slate-700 rounded-2xl p-6 text-center" onClick={(e) => e.stopPropagation()}>
+      <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-slate-950/80 backdrop-blur-sm" onClick={onClose}>
+        <div className="w-full max-w-md bg-slate-900 border border-slate-700 rounded-2xl p-4 sm:p-6 text-center" onClick={(e) => e.stopPropagation()}>
           <p className="text-sm text-slate-300">No se encontró información adicional para este movimiento en la ROM.</p>
           <button onClick={onClose} className="mt-4 px-4 py-1.5 rounded-xl bg-amber-500 text-slate-950 text-xs font-bold">
             Cerrar
@@ -60,22 +60,22 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-150"
+      className="fixed inset-0 z-50 flex items-center justify-center p-2.5 sm:p-4 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-150"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-3xl max-h-[88vh] bg-slate-900 border border-slate-700/90 rounded-3xl shadow-2xl overflow-hidden flex flex-col"
+        className="w-full max-w-3xl max-h-[90vh] sm:max-h-[88vh] bg-slate-900 border border-slate-700/90 rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="p-5 sm:p-6 border-b border-slate-800 bg-slate-950/70 flex items-start justify-between gap-4">
-          <div className="flex items-start gap-3">
-            <div className="p-2.5 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-400 shrink-0">
-              <Swords className="w-5 h-5" />
+        <div className="p-4 sm:p-6 border-b border-slate-800 bg-slate-950/70 flex items-start justify-between gap-2.5 sm:gap-4">
+          <div className="flex items-start gap-2.5 sm:gap-3 min-w-0">
+            <div className="p-2 sm:p-2.5 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-400 shrink-0">
+              <Swords className="w-4 h-4 sm:w-5 sm:h-5" />
             </div>
-            <div>
-              <div className="flex items-center gap-2 flex-wrap">
-                <h2 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+                <h2 className="text-lg sm:text-2xl font-extrabold text-white tracking-tight">
                   {move.nameEs}
                 </h2>
                 <span className="text-xs font-mono text-slate-400">({move.nameEn})</span>
@@ -102,18 +102,18 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
         </div>
 
         {/* Stats Strip + TM Deep Link */}
-        <div className="px-5 sm:px-6 py-3.5 bg-slate-900/90 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-4 text-xs">
-            <div className="px-3 py-1 rounded-lg bg-slate-950 border border-slate-800">
-              <span className="text-slate-500 mr-1.5">Potencia:</span>
+        <div className="px-4 sm:px-6 py-3 bg-slate-900/90 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-4 text-xs">
+            <div className="px-2.5 sm:px-3 py-1 rounded-lg bg-slate-950 border border-slate-800">
+              <span className="text-slate-500 mr-1 sm:mr-1.5">Potencia:</span>
               <strong className="font-mono text-amber-300">{move.power > 0 ? move.power : '—'}</strong>
             </div>
-            <div className="px-3 py-1 rounded-lg bg-slate-950 border border-slate-800">
-              <span className="text-slate-500 mr-1.5">Precisión:</span>
+            <div className="px-2.5 sm:px-3 py-1 rounded-lg bg-slate-950 border border-slate-800">
+              <span className="text-slate-500 mr-1 sm:mr-1.5">Precisión:</span>
               <strong className="font-mono text-slate-200">{move.accuracy > 0 ? `${move.accuracy}%` : '—'}</strong>
             </div>
-            <div className="px-3 py-1 rounded-lg bg-slate-950 border border-slate-800">
-              <span className="text-slate-500 mr-1.5">PP:</span>
+            <div className="px-2.5 sm:px-3 py-1 rounded-lg bg-slate-950 border border-slate-800">
+              <span className="text-slate-500 mr-1 sm:mr-1.5">PP:</span>
               <strong className="font-mono text-emerald-300">{move.pp}</strong>
             </div>
           </div>
@@ -136,7 +136,7 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
         </div>
 
         {/* Sub-tabs */}
-        <div className="px-5 sm:px-6 pt-3 flex items-center gap-2 overflow-x-auto border-b border-slate-800 bg-slate-950/30">
+        <div className="px-4 sm:px-6 pt-2.5 flex items-center gap-2 overflow-x-auto scrollbar-none border-b border-slate-800 bg-slate-950/30">
           <button
             onClick={() => setTab('level')}
             className={`px-3 py-2 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${
@@ -176,7 +176,7 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
         </div>
 
         {/* Scrollable Content */}
-        <div className="flex-1 overflow-y-auto p-5 sm:p-6">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6">
           {tab === 'level' && (
             levelUpLearners.length === 0 ? (
               <p className="text-xs text-slate-500 text-center py-6">

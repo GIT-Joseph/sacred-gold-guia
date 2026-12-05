@@ -98,11 +98,11 @@ export const TutorsCatalogTab: React.FC<TutorsCatalogTabProps> = ({ tutorParam }
             />
           </div>
 
-          <div className="flex items-center gap-2 flex-wrap">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-2 flex-wrap">
             <select
               value={selectedArea}
               onChange={(e) => setSelectedArea(e.target.value)}
-              className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-200 text-xs font-semibold outline-none focus:border-cyan-500/50"
+              className="w-full sm:w-auto max-w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-200 text-xs font-semibold outline-none focus:border-cyan-500/50"
             >
               <option value="ALL">Todas las Ubicaciones</option>
               {areaOptions.map(([id, label]) => (
@@ -115,7 +115,7 @@ export const TutorsCatalogTab: React.FC<TutorsCatalogTabProps> = ({ tutorParam }
             <select
               value={selectedCost}
               onChange={(e) => setSelectedCost(e.target.value)}
-              className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-200 text-xs font-semibold outline-none focus:border-cyan-500/50"
+              className="w-full sm:w-auto max-w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-200 text-xs font-semibold outline-none focus:border-cyan-500/50"
             >
               <option value="ALL">Todos los Costes</option>
               {costOptions.map((c) => (

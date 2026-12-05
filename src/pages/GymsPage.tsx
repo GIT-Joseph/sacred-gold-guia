@@ -262,7 +262,7 @@ export const GymsPage: React.FC = () => {
             <section
               key={trainer.id}
               id={trainer.id}
-              className={`p-5 sm:p-6 rounded-3xl bg-slate-900/40 border transition-all shadow-lg flex flex-col gap-5 ${
+              className={`p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/40 border transition-all shadow-lg flex flex-col gap-4 sm:gap-5 ${
                 highlightedId === trainer.id
                   ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
                   : 'border-slate-800/80 hover:border-slate-700'
@@ -339,125 +339,128 @@ export const GymsPage: React.FC = () => {
                     return (
                       <div
                         key={`${trainer.id}-${pk.species}-${idx}`}
-                        className="p-3.5 rounded-2xl bg-slate-950/70 border border-slate-800/80 hover:border-slate-700 transition-all flex items-start gap-3"
+                        className="p-3 sm:p-3.5 rounded-2xl bg-slate-950/70 border border-slate-800/80 hover:border-slate-700 transition-all flex flex-col gap-2.5"
                       >
-                        <NavLink
-                          to={pk.species === 'Rotom Calor' ? '/pokedex/479?form=rotom-heat' : `/pokedex/${dexNum}`}
-                          className="w-14 h-14 shrink-0 rounded-xl bg-slate-900/80 border border-slate-800 p-1 flex items-center justify-center hover:border-amber-500/40 hover:scale-105 transition-all group"
-                          title={`Ver ficha de ${pk.species}`}
-                        >
-                          <img
-                            src={spriteUrl}
-                            alt={pk.species}
-                            loading="lazy"
-                            className="w-full h-full object-contain filter drop-shadow group-hover:scale-110 transition-transform"
-                            onError={(e) => {
-                              (e.target as HTMLElement).style.display = 'none';
-                            }}
-                          />
-                        </NavLink>
+                        {/* Top Row: Sprite + Species/Level + Held/Ability/IV */}
+                        <div className="flex items-start gap-2.5 sm:gap-3 min-w-0">
+                          <NavLink
+                            to={pk.species === 'Rotom Calor' ? '/pokedex/479?form=rotom-heat' : `/pokedex/${dexNum}`}
+                            className="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-xl bg-slate-900/80 border border-slate-800 p-1 flex items-center justify-center hover:border-amber-500/40 hover:scale-105 transition-all group"
+                            title={`Ver ficha de ${pk.species}`}
+                          >
+                            <img
+                              src={spriteUrl}
+                              alt={pk.species}
+                              loading="lazy"
+                              className="w-full h-full object-contain filter drop-shadow group-hover:scale-110 transition-transform"
+                              onError={(e) => {
+                                (e.target as HTMLElement).style.display = 'none';
+                              }}
+                            />
+                          </NavLink>
 
-                        <div className="flex-1 min-w-0">
-                          {/* Species & Level */}
-                          <div className="flex items-center justify-between gap-1 mb-1">
-                            <NavLink
-                              to={`/pokedex/${dexNum}`}
-                              className="font-bold text-slate-200 text-sm hover:text-amber-400 transition-colors truncate"
-                            >
-                              {pk.species}
-                            </NavLink>
-                            <span className="px-2 py-0.5 rounded text-xs font-black bg-amber-500/10 text-amber-400 border border-amber-500/20 shrink-0">
-                              Nv. {pk.level}
-                            </span>
-                          </div>
-
-                          {/* Held Item + Ability + IV */}
-                          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-slate-400 mb-2">
-                            <span className="truncate">
-                              <span className="text-slate-500">Obj:</span>{' '}
-                              {(() => {
-                                const heldTarget = pk.heldItem && pk.heldItem !== 'Ninguno' ? resolveItemLink(pk.heldItem) : null;
-                                if (heldTarget) {
-                                  return (
-                                    <NavLink
-                                      to={heldTarget.url}
-                                      className="text-amber-300 font-medium underline decoration-amber-500/40 underline-offset-2 hover:text-amber-200"
-                                      title={`Ver ubicación de ${heldTarget.name}`}
-                                    >
-                                      {pk.heldItem}
-                                    </NavLink>
-                                  );
-                                }
-                                return (
-                                  <span className={pk.heldItem === 'Ninguno' ? 'text-slate-500' : 'text-amber-300 font-medium'}>
-                                    {pk.heldItem}
-                                  </span>
-                                );
-                              })()}
-                            </span>
-                            {pk.ability && (
+                          <div className="flex-1 min-w-0">
+                            {/* Species & Level */}
+                            <div className="flex items-center justify-between gap-1 mb-1">
                               <NavLink
-                                to={`/pokedex?search=${encodeURIComponent(pk.ability)}`}
-                                className="truncate inline-flex items-center gap-1 text-emerald-300/90 hover:text-emerald-200 font-medium hover:underline decoration-emerald-500/40 underline-offset-2"
-                                title={`Buscar Pokémon con la habilidad ${pk.ability}`}
+                                to={pk.species === 'Rotom Calor' ? '/pokedex/479?form=rotom-heat' : `/pokedex/${dexNum}`}
+                                className="font-bold text-slate-200 text-sm hover:text-amber-400 transition-colors truncate"
                               >
-                                <ShieldCheck className="w-3 h-3 text-emerald-400 shrink-0" />
-                                {pk.ability}
+                                {pk.species}
                               </NavLink>
-                            )}
-                            {pk.iv !== undefined && (
-                              <span className="font-mono text-[10px] text-slate-500">
-                                {pk.iv} IVs
+                              <span className="px-2 py-0.5 rounded text-xs font-black bg-amber-500/10 text-amber-400 border border-amber-500/20 shrink-0">
+                                Nv. {pk.level}
                               </span>
-                            )}
-                          </div>
+                            </div>
 
-                          {/* Attacks */}
-                          <div className="grid grid-cols-2 gap-1.5 mb-1">
-                            {pk.attacks.map((atk, aIdx) => {
-                              const info = getMoveTranslation(atk);
-                              const tooltip = info.power !== undefined
-                                ? `${info.es} (${info.en}) • ${info.type} • Pot: ${info.power || '—'} • Clic para ver ficha del ataque`
-                                : `${info.es} (${info.en}) • Clic para ver detalles`;
-
-                              return (
-                                <button
-                                  key={aIdx}
-                                  type="button"
-                                  onClick={() => openMoveModal(atk)}
-                                  className="px-2 py-1 rounded-lg bg-slate-900/90 border border-slate-800/90 hover:border-amber-500/40 hover:bg-slate-800/90 transition-colors flex flex-col justify-center min-w-0 text-left cursor-pointer"
-                                  title={tooltip}
+                            {/* Held Item + Ability + IV */}
+                            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-slate-400">
+                              <span className="truncate">
+                                <span className="text-slate-500">Obj:</span>{' '}
+                                {(() => {
+                                  const heldTarget = pk.heldItem && pk.heldItem !== 'Ninguno' ? resolveItemLink(pk.heldItem) : null;
+                                  if (heldTarget) {
+                                    return (
+                                      <NavLink
+                                        to={heldTarget.url}
+                                        className="text-amber-300 font-medium underline decoration-amber-500/40 underline-offset-2 hover:text-amber-200"
+                                        title={`Ver ubicación de ${heldTarget.name}`}
+                                      >
+                                        {pk.heldItem}
+                                      </NavLink>
+                                    );
+                                  }
+                                  return (
+                                    <span className={pk.heldItem === 'Ninguno' ? 'text-slate-500' : 'text-amber-300 font-medium'}>
+                                      {pk.heldItem}
+                                    </span>
+                                  );
+                                })()}
+                              </span>
+                              {pk.ability && (
+                                <NavLink
+                                  to={`/pokedex?search=${encodeURIComponent(pk.ability)}`}
+                                  className="truncate inline-flex items-center gap-1 text-emerald-300/90 hover:text-emerald-200 font-medium hover:underline decoration-emerald-500/40 underline-offset-2"
+                                  title={`Buscar Pokémon con la habilidad ${pk.ability}`}
                                 >
-                                  {moveLang === 'both' ? (
-                                    <>
-                                      <span className="text-[11px] font-bold text-slate-100 truncate leading-tight w-full">
-                                        {info.es}
-                                      </span>
-                                      <span className="text-[9px] text-slate-400 font-mono truncate leading-tight w-full">
-                                        {info.en}
-                                      </span>
-                                    </>
-                                  ) : moveLang === 'es' ? (
+                                  <ShieldCheck className="w-3 h-3 text-emerald-400 shrink-0" />
+                                  {pk.ability}
+                                </NavLink>
+                              )}
+                              {pk.iv !== undefined && (
+                                <span className="font-mono text-[10px] text-slate-500">
+                                  {pk.iv} IVs
+                                </span>
+                              )}
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* Attacks: Full width 2x2 grid */}
+                        <div className="grid grid-cols-2 gap-1.5">
+                          {pk.attacks.map((atk, aIdx) => {
+                            const info = getMoveTranslation(atk);
+                            const tooltip = info.power !== undefined
+                              ? `${info.es} (${info.en}) • ${info.type} • Pot: ${info.power || '—'} • Clic para ver ficha del ataque`
+                              : `${info.es} (${info.en}) • Clic para ver detalles`;
+
+                            return (
+                              <button
+                                key={aIdx}
+                                type="button"
+                                onClick={() => openMoveModal(atk)}
+                                className="px-2 py-1.5 rounded-lg bg-slate-900/90 border border-slate-800/90 hover:border-amber-500/40 hover:bg-slate-800/90 transition-colors flex flex-col justify-center min-w-0 text-left cursor-pointer"
+                                title={tooltip}
+                              >
+                                {moveLang === 'both' ? (
+                                  <>
                                     <span className="text-[11px] font-bold text-slate-100 truncate leading-tight w-full">
                                       {info.es}
                                     </span>
-                                  ) : (
-                                    <span className="text-[11px] font-mono text-slate-200 truncate leading-tight w-full">
+                                    <span className="text-[9px] text-slate-400 font-mono truncate leading-tight w-full">
                                       {info.en}
                                     </span>
-                                  )}
-                                </button>
-                              );
-                            })}
-                          </div>
-
-                          {pk.notes && (
-                            <div className="mt-1.5 p-1.5 rounded-lg bg-amber-500/10 border border-amber-500/20 text-[10px] text-amber-300 flex items-start gap-1">
-                              <AlertCircle className="w-3 h-3 shrink-0 mt-0.5 text-amber-400" />
-                              <span>{pk.notes}</span>
-                            </div>
-                          )}
+                                  </>
+                                ) : moveLang === 'es' ? (
+                                  <span className="text-[11px] font-bold text-slate-100 truncate leading-tight w-full">
+                                    {info.es}
+                                  </span>
+                                ) : (
+                                  <span className="text-[11px] font-mono text-slate-200 truncate leading-tight w-full">
+                                    {info.en}
+                                  </span>
+                                )}
+                              </button>
+                            );
+                          })}
                         </div>
+
+                        {pk.notes && (
+                          <div className="p-1.5 rounded-lg bg-amber-500/10 border border-amber-500/20 text-[10px] text-amber-300 flex items-start gap-1">
+                            <AlertCircle className="w-3 h-3 shrink-0 mt-0.5 text-amber-400" />
+                            <span>{pk.notes}</span>
+                          </div>
+                        )}
                       </div>
                     );
                   })}

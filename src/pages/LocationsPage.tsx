@@ -307,9 +307,9 @@ export const LocationsPage: React.FC = () => {
       {activeTab === 'routes' && (
         <>
           {/* Filter and Search Bar */}
-          <div className="p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex flex-col gap-3">
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-              <div className="relative flex-1">
+          <div className="p-3.5 sm:p-4 rounded-2xl bg-slate-900/60 border border-slate-800 flex flex-col gap-3">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 sm:gap-3">
+              <div className="relative flex-1 min-w-0">
                 <Search className="w-4 h-4 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
@@ -318,12 +318,12 @@ export const LocationsPage: React.FC = () => {
                     setSearchTerm(e.target.value);
                     setPage(1);
                   }}
-                  placeholder="Buscar por ruta (ej. 'Ruta 33', 'Paso Acantilado') o Pokémon (ej. 'Heracross', 'Feebas', 'Larvitar')..."
-                  className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 placeholder-slate-500 text-sm outline-none focus:border-amber-500/50"
+                  placeholder="Buscar por ruta o Pokémon (ej. 'Heracross', 'Feebas')..."
+                  className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 placeholder-slate-500 text-xs sm:text-sm outline-none focus:border-amber-500/50"
                 />
               </div>
 
-              <div className="flex items-center gap-1.5">
+              <div className="flex items-center gap-1.5 flex-wrap">
                 {['ALL', 'Johto', 'Kanto'].map((reg) => (
                   <button
                     key={reg}
@@ -435,7 +435,7 @@ export const LocationsPage: React.FC = () => {
                 <div
                   key={loc.id}
                   id={loc.id}
-                  className={`p-5 sm:p-6 rounded-3xl bg-slate-900/40 border transition-all shadow-md flex flex-col gap-5 ${
+                  className={`p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/40 border transition-all shadow-md flex flex-col gap-4 sm:gap-5 ${
                     highlightedId === loc.id
                       ? 'border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/20'
                       : 'border-slate-800/80 hover:border-slate-700'
@@ -558,11 +558,11 @@ export const LocationsPage: React.FC = () => {
                     </div>
 
                     {/* Encounters Grid + Swarm + Repel Simulator + Headbutt */}
-                    <div className="flex-1 w-full flex flex-col gap-3">
+                    <div className="flex-1 min-w-0 w-full flex flex-col gap-3">
                       {validMethods.map((em: EncounterMethod, emIdx: number) => (
                         <div
                           key={emIdx}
-                          className="p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/70 shadow-sm"
+                          className="p-3 sm:p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/70 shadow-sm"
                         >
                           <div className="flex items-center gap-2 mb-2.5 pb-1.5 border-b border-slate-800/50">
                             {getMethodIcon(em.method)}

@@ -10,19 +10,19 @@ export const AppLayout: React.FC = () => {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col">
+    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col overflow-x-clip">
       <Navbar 
         onOpenSearch={() => setIsSearchOpen(true)} 
         onToggleSidebar={() => setIsSidebarOpen(prev => !prev)} 
       />
 
-      <div className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 flex">
+      <div className="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 flex">
         <Sidebar 
           isOpen={isSidebarOpen} 
           onClose={() => setIsSidebarOpen(false)} 
         />
 
-        <main className="flex-1 min-w-0 py-6 md:px-6">
+        <main className="flex-1 min-w-0 py-4 sm:py-6 md:px-6">
           <Outlet />
         </main>
       </div>

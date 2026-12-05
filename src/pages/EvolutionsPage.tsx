@@ -147,12 +147,12 @@ export const EvolutionsPage: React.FC = () => {
       </div>
 
       {/* Categories Content */}
-      <div className="flex flex-col gap-8">
+      <div className="flex flex-col gap-6 sm:gap-8">
         {filteredCategories.map((cat: EvolutionCategory) => (
           <section
             key={cat.id}
             id={cat.id}
-            className="p-6 rounded-3xl bg-slate-900/40 border border-slate-800/80 flex flex-col gap-5 shadow-lg"
+            className="p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/40 border border-slate-800/80 flex flex-col gap-4 sm:gap-5 shadow-lg"
           >
             {/* Category Header */}
             <div className="pb-4 border-b border-slate-800/60">
@@ -177,17 +177,17 @@ export const EvolutionsPage: React.FC = () => {
                 return (
                   <div
                     key={mIdx}
-                    className="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/80 hover:border-slate-700 transition-all flex flex-col justify-between gap-3 group"
+                    className="p-3 sm:p-4 rounded-2xl bg-slate-950/70 border border-slate-800/80 hover:border-slate-700 transition-all flex flex-col justify-between gap-3 group"
                   >
                     {/* Visual Diagram: Base Pokemon -> Connector with Item -> Target Pokemon */}
-                    <div className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/60 border border-slate-800/50">
+                    <div className="flex items-center justify-between gap-1.5 sm:gap-2 p-2 sm:p-2.5 rounded-xl bg-slate-900/60 border border-slate-800/50">
                       {/* Base Pokemon Card */}
                       <NavLink
                         to={`/pokedex/${baseDex}`}
-                        className="flex flex-col items-center gap-1 group/pk hover:opacity-90 transition-opacity"
+                        className="flex-1 min-w-0 flex flex-col items-center gap-1 group/pk hover:opacity-90 transition-opacity"
                         title={`Ver ficha de ${m.basePokemon}`}
                       >
-                        <div className="w-14 h-14 rounded-xl bg-slate-950/80 border border-slate-800 p-1 flex items-center justify-center group-hover/pk:scale-105 transition-transform">
+                        <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-slate-950/80 border border-slate-800 p-1 flex items-center justify-center group-hover/pk:scale-105 transition-transform">
                           <img
                             src={getSpriteUrl(baseDex)}
                             alt={m.basePokemon}
@@ -196,7 +196,7 @@ export const EvolutionsPage: React.FC = () => {
                             onError={(e) => { (e.target as HTMLElement).style.display = 'none'; }}
                           />
                         </div>
-                        <span className="text-xs font-bold text-slate-200 group-hover/pk:text-amber-400 transition-colors">
+                        <span className="text-[11px] sm:text-xs font-bold text-slate-200 group-hover/pk:text-amber-400 transition-colors text-center truncate max-w-full">
                           {m.basePokemon}
                         </span>
                       </NavLink>
@@ -289,10 +289,10 @@ export const EvolutionsPage: React.FC = () => {
                       {/* Target Pokemon Card */}
                       <NavLink
                         to={`/pokedex/${targetDex}`}
-                        className="flex flex-col items-center gap-1 group/pk hover:opacity-90 transition-opacity"
+                        className="flex-1 min-w-0 flex flex-col items-center gap-1 group/pk hover:opacity-90 transition-opacity"
                         title={`Ver ficha de ${m.targetPokemon}`}
                       >
-                        <div className="w-14 h-14 rounded-xl bg-slate-950/80 border border-slate-800 p-1 flex items-center justify-center group-hover/pk:scale-105 transition-transform">
+                        <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-slate-950/80 border border-slate-800 p-1 flex items-center justify-center group-hover/pk:scale-105 transition-transform">
                           <img
                             src={getSpriteUrl(targetDex)}
                             alt={m.targetPokemon}
@@ -301,7 +301,7 @@ export const EvolutionsPage: React.FC = () => {
                             onError={(e) => { (e.target as HTMLElement).style.display = 'none'; }}
                           />
                         </div>
-                        <span className="text-xs font-bold text-amber-300 group-hover/pk:text-amber-200 transition-colors">
+                        <span className="text-[11px] sm:text-xs font-bold text-amber-300 group-hover/pk:text-amber-200 transition-colors text-center truncate max-w-full">
                           {m.targetPokemon}
                         </span>
                       </NavLink>

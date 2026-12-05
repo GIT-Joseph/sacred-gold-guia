@@ -216,7 +216,7 @@ export const SafariZoneTab: React.FC<SafariZoneTabProps> = ({ biomeParam }) => {
             <div
               key={biome.id}
               id={biome.id}
-              className={`p-5 sm:p-6 rounded-3xl bg-slate-900/40 border transition-all shadow-md flex flex-col gap-5 ${
+              className={`p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-slate-900/40 border transition-all shadow-md flex flex-col gap-4 sm:gap-5 ${
                 highlightedId === biome.id
                   ? 'border-teal-400 ring-2 ring-teal-400/50 shadow-teal-500/20'
                   : 'border-slate-800/80 hover:border-slate-700'
@@ -263,7 +263,7 @@ export const SafariZoneTab: React.FC<SafariZoneTabProps> = ({ biomeParam }) => {
                     return (
                       <div
                         key={eIdx}
-                        className="p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/70 flex flex-col gap-2.5"
+                        className="p-3 sm:p-3.5 rounded-2xl bg-slate-950/60 border border-slate-800/70 flex flex-col gap-2.5"
                       >
                         <div className="flex items-center gap-2 pb-1.5 border-b border-slate-800/50">
                           {getMethodIcon(enc.method)}
