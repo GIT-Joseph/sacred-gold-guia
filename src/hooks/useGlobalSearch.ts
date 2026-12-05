@@ -7,12 +7,15 @@ import bugContestData from '../data/bug_contest.json';
 import itemsData from '../data/items.json';
 import eventsData from '../data/events.json';
 import actionReplayData from '../data/action_replay.json';
+import pokemonFormsData from '../data/pokemon_forms_rom.json';
+import tutorsRomData from '../data/tutors_rom.json';
+import movesRomData from '../data/moves_rom.json';
 
 export interface SearchResult {
   id: string;
   title: string;
   subtitle: string;
-  category: 'Pokémon' | 'Líder / Gimnasio' | 'Ubicación' | 'Objeto' | 'Evento / Legendario' | 'Action Replay';
+  category: 'Pokémon' | 'Líder / Gimnasio' | 'Ubicación' | 'Objeto' | 'Evento / Legendario' | 'Action Replay' | 'Tutor / Movimiento';
   url: string;
   badge?: string;
 }
@@ -34,6 +37,34 @@ export function useGlobalSearch() {
         category: 'Pokémon',
         url: `/pokedex/${pk.dexNumber}`,
         badge: pk.typeChange ? 'Cambio Tipo' : undefined
+      });
+    });
+
+    // 1b. Formas Alternativas (12)
+    (pokemonFormsData as any[]).forEach((fm) => {
+      const modNote = fm.hasStatChanges || fm.hasAbilityChanges ? ' • Modificada en SG' : '';
+      list.push({
+        id: `form-${fm.id}`,
+        title: `#${String(fm.baseDex).padStart(3, '0')} ${fm.baseName} — ${fm.formNameEs}`,
+        subtitle: `Forma Alternativa (${fm.types.join(' / ')})${modNote}`,
+        category: 'Pokémon',
+        url: `/pokedex/${fm.baseDex}?form=${encodeURIComponent(fm.id)}`,
+        badge: 'Forma'
+      });
+    });
+
+    // 1c. 52 Tutores de Movimientos
+    const movesMap = (movesRomData as any).moves as Record<string, any>;
+    ((tutorsRomData as any).tutors as any[]).forEach((tut) => {
+      const mv = movesMap[String(tut.moveId)];
+      if (!mv) return;
+      list.push({
+        id: `tutor-${tut.index}`,
+        title: `Tutor: ${mv.nameEs} (${mv.nameEn})`,
+        subtitle: `${tut.locationLabel} • ${tut.bpCost > 0 ? `${tut.bpCost} PB` : 'Gratis (0 PB)'} • ${mv.type}`,
+        category: 'Tutor / Movimiento',
+        url: `/pokedex?tab=tutors&tutor=${tut.index}`,
+        badge: tut.bpCost > 0 ? `${tut.bpCost} PB` : '0 PB'
       });
     });
 

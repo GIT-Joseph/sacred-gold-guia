@@ -1,0 +1,740 @@
+{
+  "1": {
+    "id": 1,
+    "nameEs": "Hedor",
+    "nameEn": "Stench",
+    "descriptionEs": "El olor ayuda a mantener lejos Pokémon salvajes."
+  },
+  "2": {
+    "id": 2,
+    "nameEs": "Llovizna",
+    "nameEn": "Drizzle",
+    "descriptionEs": "Hace que llueva cuando entra en combate."
+  },
+  "3": {
+    "id": 3,
+    "nameEs": "Impulso",
+    "nameEn": "Speed Boost",
+    "descriptionEs": "Aumenta la Velocidad gradualmente."
+  },
+  "4": {
+    "id": 4,
+    "nameEs": "Armad. Bat.",
+    "nameEn": "Battle Armor",
+    "descriptionEs": "Bloquea golpes críticos."
+  },
+  "5": {
+    "id": 5,
+    "nameEs": "Robustez",
+    "nameEn": "Sturdy",
+    "descriptionEs": "Protege de movimientos que dejan KO de 1 golpe."
+  },
+  "6": {
+    "id": 6,
+    "nameEs": "Humedad",
+    "nameEn": "Damp",
+    "descriptionEs": "Evita que se autodestruyan."
+  },
+  "7": {
+    "id": 7,
+    "nameEs": "Flexibilidad",
+    "nameEn": "Limber",
+    "descriptionEs": "Evita la parálisis."
+  },
+  "8": {
+    "id": 8,
+    "nameEs": "Velo Arena",
+    "nameEn": "Sand Veil",
+    "descriptionEs": "Aumenta la evasión en las tormentas de arena."
+  },
+  "9": {
+    "id": 9,
+    "nameEs": "Elec. Estát.",
+    "nameEn": "Static",
+    "descriptionEs": "Puede paralizar al mínimo contacto."
+  },
+  "10": {
+    "id": 10,
+    "nameEs": "Absor. Elec.",
+    "nameEn": "Volt Absorb",
+    "descriptionEs": "Recupera PS al recibir ataques eléctricos."
+  },
+  "11": {
+    "id": 11,
+    "nameEs": "Absor. Agua",
+    "nameEn": "Water Absorb",
+    "descriptionEs": "Recupera PS al recibir  ataques de tipo Agua."
+  },
+  "12": {
+    "id": 12,
+    "nameEs": "Despiste",
+    "nameEn": "Oblivious",
+    "descriptionEs": "Evita que el Pokémon se enamore."
+  },
+  "13": {
+    "id": 13,
+    "nameEs": "Aclimatación",
+    "nameEn": "Cloud Nine",
+    "descriptionEs": "Anula los efectos del tiempo atmosférico."
+  },
+  "14": {
+    "id": 14,
+    "nameEs": "Ojocompuesto",
+    "nameEn": "Compound Eyes",
+    "descriptionEs": "Aumenta la precisión."
+  },
+  "15": {
+    "id": 15,
+    "nameEs": "Insomnio",
+    "nameEn": "Insomnia",
+    "descriptionEs": "Evita el quedarse dormido."
+  },
+  "16": {
+    "id": 16,
+    "nameEs": "Cambio Color",
+    "nameEn": "Color Change",
+    "descriptionEs": "Cambia el tipo al del movimiento rival."
+  },
+  "17": {
+    "id": 17,
+    "nameEs": "Inmunidad",
+    "nameEn": "Immunity",
+    "descriptionEs": "Evita el envenenamiento."
+  },
+  "18": {
+    "id": 18,
+    "nameEs": "Absor. Fuego",
+    "nameEn": "Flash Fire",
+    "descriptionEs": "Potencia movs. tipo Fuego tras ataques tipo Fuego."
+  },
+  "19": {
+    "id": 19,
+    "nameEs": "Polvo Escudo",
+    "nameEn": "Shield Dust",
+    "descriptionEs": "Anula efecto secundario del ataque sufrido."
+  },
+  "20": {
+    "id": 20,
+    "nameEs": "Ritmo Propio",
+    "nameEn": "Own Tempo",
+    "descriptionEs": "Evita la confusión."
+  },
+  "21": {
+    "id": 21,
+    "nameEs": "Ventosas",
+    "nameEn": "Suction Cups",
+    "descriptionEs": "Anula movimientos rivales que fuerzan el relevo."
+  },
+  "22": {
+    "id": 22,
+    "nameEs": "Intimidación",
+    "nameEn": "Intimidate",
+    "descriptionEs": "Baja el Ataque del rival."
+  },
+  "23": {
+    "id": 23,
+    "nameEs": "Sombratrampa",
+    "nameEn": "Shadow Tag",
+    "descriptionEs": "Evita que el enemigo huya."
+  },
+  "24": {
+    "id": 24,
+    "nameEs": "Piel Tosca",
+    "nameEn": "Rough Skin",
+    "descriptionEs": "Hiere al tacto."
+  },
+  "25": {
+    "id": 25,
+    "nameEs": "Superguarda",
+    "nameEn": "Wonder Guard",
+    "descriptionEs": "Solo le dañan movimientos muy eficaces."
+  },
+  "26": {
+    "id": 26,
+    "nameEs": "Levitación",
+    "nameEn": "Levitate",
+    "descriptionEs": "Es inmune frente a los ataques de tipo Tierra."
+  },
+  "27": {
+    "id": 27,
+    "nameEs": "Efec. Espora",
+    "nameEn": "Effect Spore",
+    "descriptionEs": "Puede dormir, envenenar o paralizar al contacto."
+  },
+  "28": {
+    "id": 28,
+    "nameEs": "Sincronía",
+    "nameEn": "Synchronize",
+    "descriptionEs": "Pasa envenenamiento, parálisis y quemaduras."
+  },
+  "29": {
+    "id": 29,
+    "nameEs": "Cuerpo Puro",
+    "nameEn": "Clear Body",
+    "descriptionEs": "Puede evitar que bajen las características."
+  },
+  "30": {
+    "id": 30,
+    "nameEs": "Cura Natural",
+    "nameEn": "Natural Cure",
+    "descriptionEs": "Cura problemas de estado al cambiar de Pokémon."
+  },
+  "31": {
+    "id": 31,
+    "nameEs": "Pararrayos",
+    "nameEn": "Lightning Rod",
+    "descriptionEs": "Frena los ataques de tipo Eléctrico."
+  },
+  "32": {
+    "id": 32,
+    "nameEs": "Dicha",
+    "nameEn": "Serene Grace",
+    "descriptionEs": "Aumenta la probabilidad de efectos secundarios."
+  },
+  "33": {
+    "id": 33,
+    "nameEs": "Nado Rápido",
+    "nameEn": "Swift Swim",
+    "descriptionEs": "Sube la Velocidad cuando hay lluvia."
+  },
+  "34": {
+    "id": 34,
+    "nameEs": "Clorofila",
+    "nameEn": "Chlorophyll",
+    "descriptionEs": "Sube la Velocidad cuando hay sol."
+  },
+  "35": {
+    "id": 35,
+    "nameEs": "Iluminación",
+    "nameEn": "Illuminate",
+    "descriptionEs": "Aumenta la probabilidad de encontrar Pokémon."
+  },
+  "36": {
+    "id": 36,
+    "nameEs": "Rastro",
+    "nameEn": "Trace",
+    "descriptionEs": "El Pokémon copia la habilidad del rival."
+  },
+  "37": {
+    "id": 37,
+    "nameEs": "Potencia",
+    "nameEn": "Huge Power",
+    "descriptionEs": "Aumenta el Ataque."
+  },
+  "38": {
+    "id": 38,
+    "nameEs": "Punto Tóxico",
+    "nameEn": "Poison Point",
+    "descriptionEs": "Puede envenenar al mínimo contacto."
+  },
+  "39": {
+    "id": 39,
+    "nameEs": "Foco Interno",
+    "nameEn": "Inner Focus",
+    "descriptionEs": "Evita el retroceso."
+  },
+  "40": {
+    "id": 40,
+    "nameEs": "Escudo Magma",
+    "nameEn": "Magma Armor",
+    "descriptionEs": "Evita la congelación."
+  },
+  "41": {
+    "id": 41,
+    "nameEs": "Velo Agua",
+    "nameEn": "Water Veil",
+    "descriptionEs": "Evita las quemaduras."
+  },
+  "42": {
+    "id": 42,
+    "nameEs": "Imán",
+    "nameEn": "Magnet Pull",
+    "descriptionEs": "Evita que Pokémon de tipo Acero escapen."
+  },
+  "43": {
+    "id": 43,
+    "nameEs": "Insonorizar",
+    "nameEn": "Soundproof",
+    "descriptionEs": "Evita ataques de sonido."
+  },
+  "44": {
+    "id": 44,
+    "nameEs": "Cura Lluvia",
+    "nameEn": "Rain Dish",
+    "descriptionEs": "El Pokémon gana PS gradualmente si llueve."
+  },
+  "45": {
+    "id": 45,
+    "nameEs": "Chorro Arena",
+    "nameEn": "Sand Stream",
+    "descriptionEs": "Crea una tormenta de arena en el combate."
+  },
+  "46": {
+    "id": 46,
+    "nameEs": "Presión",
+    "nameEn": "Pressure",
+    "descriptionEs": "Hace que los PP del rival se acaben antes."
+  },
+  "47": {
+    "id": 47,
+    "nameEs": "Sebo",
+    "nameEn": "Thick Fat",
+    "descriptionEs": "Protege de los ataques de tipo Fuego y Hielo."
+  },
+  "48": {
+    "id": 48,
+    "nameEs": "Madrugar",
+    "nameEn": "Early Bird",
+    "descriptionEs": "El Pokémon se despierta rápidamente."
+  },
+  "49": {
+    "id": 49,
+    "nameEs": "Cuerpo Llama",
+    "nameEn": "Flame Body",
+    "descriptionEs": "Puede quemar al mínimo contacto."
+  },
+  "50": {
+    "id": 50,
+    "nameEs": "Fuga",
+    "nameEn": "Run Away",
+    "descriptionEs": "Permite escapar de todos los Pokémon salvajes."
+  },
+  "51": {
+    "id": 51,
+    "nameEs": "Vista Lince",
+    "nameEn": "Keen Eye",
+    "descriptionEs": "Evita que disminuya la precisión."
+  },
+  "52": {
+    "id": 52,
+    "nameEs": "Corte Fuerte",
+    "nameEn": "Hyper Cutter",
+    "descriptionEs": "Evita que disminuya el Ataque."
+  },
+  "53": {
+    "id": 53,
+    "nameEs": "Recogida",
+    "nameEn": "Pickup",
+    "descriptionEs": "El Pokémon puede encontrar objetos."
+  },
+  "54": {
+    "id": 54,
+    "nameEs": "Ausente",
+    "nameEn": "Truant",
+    "descriptionEs": "El Pokémon no atacará en turnos consecutivos."
+  },
+  "55": {
+    "id": 55,
+    "nameEs": "Entusiasmo",
+    "nameEn": "Hustle",
+    "descriptionEs": "Aumenta el Ataque, pero reduce la precisión."
+  },
+  "56": {
+    "id": 56,
+    "nameEs": "Gran Encanto",
+    "nameEn": "Cute Charm",
+    "descriptionEs": "Tocar al Pokémon puede causar enamoramiento."
+  },
+  "57": {
+    "id": 57,
+    "nameEs": "Más",
+    "nameEn": "Plus",
+    "descriptionEs": "Potencia At. Esp. si otro tiene la habilidad Menos."
+  },
+  "58": {
+    "id": 58,
+    "nameEs": "Menos",
+    "nameEn": "Minus",
+    "descriptionEs": "Potencia At. Esp. si otro tiene la habilidad Más."
+  },
+  "59": {
+    "id": 59,
+    "nameEs": "Predicción",
+    "nameEn": "Forecast",
+    "descriptionEs": "Cambia con el tiempo atmosférico."
+  },
+  "60": {
+    "id": 60,
+    "nameEs": "Viscosidad",
+    "nameEn": "Sticky Hold",
+    "descriptionEs": "Impide el robo de objetos."
+  },
+  "61": {
+    "id": 61,
+    "nameEs": "Mudar",
+    "nameEn": "Shed Skin",
+    "descriptionEs": "Cura los problemas de estado mudando la piel."
+  },
+  "62": {
+    "id": 62,
+    "nameEs": "Agallas",
+    "nameEn": "Guts",
+    "descriptionEs": "Sube el Ataque si sufre un problema de estado."
+  },
+  "63": {
+    "id": 63,
+    "nameEs": "Escama Esp.",
+    "nameEn": "Marvel Scale",
+    "descriptionEs": "Sube la Defensa si sufre un problema de estado."
+  },
+  "64": {
+    "id": 64,
+    "nameEs": "Lodo Líquido",
+    "nameEn": "Liquid Ooze",
+    "descriptionEs": "Hiere a los enemigos que absorben PS."
+  },
+  "65": {
+    "id": 65,
+    "nameEs": "Espesura",
+    "nameEn": "Overgrow",
+    "descriptionEs": "Potencia los ataques de tipo Planta en un apuro."
+  },
+  "66": {
+    "id": 66,
+    "nameEs": "Mar Llamas",
+    "nameEn": "Blaze",
+    "descriptionEs": "Potencia los ataques de tipo Fuego en un apuro."
+  },
+  "67": {
+    "id": 67,
+    "nameEs": "Torrente",
+    "nameEn": "Torrent",
+    "descriptionEs": "Potencia los ataques de tipo Agua en un apuro."
+  },
+  "68": {
+    "id": 68,
+    "nameEs": "Enjambre",
+    "nameEn": "Swarm",
+    "descriptionEs": "Potencia los ataques de tipo Bicho en un apuro."
+  },
+  "69": {
+    "id": 69,
+    "nameEs": "Cabeza Roca",
+    "nameEn": "Rock Head",
+    "descriptionEs": "Impide que el Pokémon se dañe con sus movs."
+  },
+  "70": {
+    "id": 70,
+    "nameEs": "Sequía",
+    "nameEn": "Drought",
+    "descriptionEs": "El sol sale si el Pokémon entra en combate."
+  },
+  "71": {
+    "id": 71,
+    "nameEs": "Trampa Arena",
+    "nameEn": "Arena Trap",
+    "descriptionEs": "Evita que el rival huya."
+  },
+  "72": {
+    "id": 72,
+    "nameEs": "Espír. Vital",
+    "nameEn": "Vital Spirit",
+    "descriptionEs": "Evita quedarse dormido."
+  },
+  "73": {
+    "id": 73,
+    "nameEs": "Humo Blanco",
+    "nameEn": "White Smoke",
+    "descriptionEs": "Evita que se reduzcan las características."
+  },
+  "74": {
+    "id": 74,
+    "nameEs": "Energía Pura",
+    "nameEn": "Pure Power",
+    "descriptionEs": "Potencia los ataques físicos."
+  },
+  "75": {
+    "id": 75,
+    "nameEs": "Caparazón",
+    "nameEn": "Shell Armor",
+    "descriptionEs": "Bloquea golpes críticos."
+  },
+  "76": {
+    "id": 76,
+    "nameEs": "Bucle Aire",
+    "nameEn": "Air Lock",
+    "descriptionEs": "Anula los efectos del tiempo atmosférico."
+  },
+  "77": {
+    "id": 77,
+    "nameEs": "Tumbos",
+    "nameEn": "Tangled Feet",
+    "descriptionEs": "Sube la evasión si el Pokémon está confuso."
+  },
+  "78": {
+    "id": 78,
+    "nameEs": "Electromotor",
+    "nameEn": "Motor Drive",
+    "descriptionEs": "Sube la Velocidad si le da un ataque eléctrico."
+  },
+  "79": {
+    "id": 79,
+    "nameEs": "Rivalidad",
+    "nameEn": "Rivalry",
+    "descriptionEs": "Sube el Ataque si el rival es del mismo sexo."
+  },
+  "80": {
+    "id": 80,
+    "nameEs": "Impasible",
+    "nameEn": "Steadfast",
+    "descriptionEs": "Cada vez que retrocede sube su Velocidad."
+  },
+  "81": {
+    "id": 81,
+    "nameEs": "Manto Níveo",
+    "nameEn": "Snow Cloak",
+    "descriptionEs": "Sube la evasión durante una tormenta de granizo."
+  },
+  "82": {
+    "id": 82,
+    "nameEs": "Gula",
+    "nameEn": "Gluttony",
+    "descriptionEs": "Fomenta el uso rápido de la Baya que porta."
+  },
+  "83": {
+    "id": 83,
+    "nameEs": "Irascible",
+    "nameEn": "Anger Point",
+    "descriptionEs": "Potencia el Ataque tras recibir un golpe crítico."
+  },
+  "84": {
+    "id": 84,
+    "nameEs": "Liviano",
+    "nameEn": "Unburden",
+    "descriptionEs": "Sube la Veloc. si usa o pierde un objeto llevado."
+  },
+  "85": {
+    "id": 85,
+    "nameEs": "Ignífugo",
+    "nameEn": "Heatproof",
+    "descriptionEs": "Debilita los movimientos de tipo Fuego."
+  },
+  "86": {
+    "id": 86,
+    "nameEs": "Simple",
+    "nameEn": "Simple",
+    "descriptionEs": "Aumenta el efecto de los cambios en el Pokémon."
+  },
+  "87": {
+    "id": 87,
+    "nameEs": "Piel Seca",
+    "nameEn": "Dry Skin",
+    "descriptionEs": "Pierde PS si hace calor. Los recupera con agua."
+  },
+  "88": {
+    "id": 88,
+    "nameEs": "Descarga",
+    "nameEn": "Download",
+    "descriptionEs": "Adapta su fuerza para cada rival."
+  },
+  "89": {
+    "id": 89,
+    "nameEs": "Puño Férreo",
+    "nameEn": "Iron Fist",
+    "descriptionEs": "Aumenta la fuerza de los puñetazos."
+  },
+  "90": {
+    "id": 90,
+    "nameEs": "Antídoto",
+    "nameEn": "Poison Heal",
+    "descriptionEs": "Recupera PS si el Pokémon ha sido envenenado."
+  },
+  "91": {
+    "id": 91,
+    "nameEs": "Adaptable",
+    "nameEn": "Adaptability",
+    "descriptionEs": "Potencia los movimientos del mismo tipo."
+  },
+  "92": {
+    "id": 92,
+    "nameEs": "Encadenado",
+    "nameEn": "Skill Link",
+    "descriptionEs": "Aumenta la frecuencia de los movimientos múltiples."
+  },
+  "93": {
+    "id": 93,
+    "nameEs": "Hidratación",
+    "nameEn": "Hydration",
+    "descriptionEs": "Cura los problemas de estado si está lloviendo."
+  },
+  "94": {
+    "id": 94,
+    "nameEs": "Poder Solar",
+    "nameEn": "Solar Power",
+    "descriptionEs": "Si hace sol, baja los PS pero potencia el At. Esp."
+  },
+  "95": {
+    "id": 95,
+    "nameEs": "Pies Rápidos",
+    "nameEn": "Quick Feet",
+    "descriptionEs": "Potencia la Velocidad si hay problemas de estado."
+  },
+  "96": {
+    "id": 96,
+    "nameEs": "Normalidad",
+    "nameEn": "Normalize",
+    "descriptionEs": "Todos los movimientos se vuelven de tipo Normal."
+  },
+  "97": {
+    "id": 97,
+    "nameEs": "Francotirad.",
+    "nameEn": "Sniper",
+    "descriptionEs": "Potencia los movimientos si se vuelven críticos."
+  },
+  "98": {
+    "id": 98,
+    "nameEs": "Muro Mágico",
+    "nameEn": "Magic Guard",
+    "descriptionEs": "Solo dañan al Pokémon los ataques directos."
+  },
+  "99": {
+    "id": 99,
+    "nameEs": "Indefenso",
+    "nameEn": "No Guard",
+    "descriptionEs": "El ataque del Pokémon y el del rival acertarán."
+  },
+  "100": {
+    "id": 100,
+    "nameEs": "Rezagado",
+    "nameEn": "Stall",
+    "descriptionEs": "El Pokémon se mueve tras el rival más lento."
+  },
+  "101": {
+    "id": 101,
+    "nameEs": "Experto",
+    "nameEn": "Technician",
+    "descriptionEs": "Potencia los movimientos más débiles del Pokémon."
+  },
+  "102": {
+    "id": 102,
+    "nameEs": "Defensa Hoja",
+    "nameEn": "Leaf Guard",
+    "descriptionEs": "Evita los problemas de estado si hace sol."
+  },
+  "103": {
+    "id": 103,
+    "nameEs": "Zoquete",
+    "nameEn": "Klutz",
+    "descriptionEs": "El Pokémon no puede usar ningún objeto."
+  },
+  "104": {
+    "id": 104,
+    "nameEs": "Rompemoldes",
+    "nameEn": "Mold Breaker",
+    "descriptionEs": "Usa movimientos sin que importen las habilidades."
+  },
+  "105": {
+    "id": 105,
+    "nameEs": "Afortunado",
+    "nameEn": "Super Luck",
+    "descriptionEs": "Aumenta la probabilidad de dar golpes críticos."
+  },
+  "106": {
+    "id": 106,
+    "nameEs": "Resquicio",
+    "nameEn": "Aftermath",
+    "descriptionEs": "Daña al rival que le ha dado el golpe de gracia."
+  },
+  "107": {
+    "id": 107,
+    "nameEs": "Anticipación",
+    "nameEn": "Anticipation",
+    "descriptionEs": "Prevé los movimientos peligrosos del rival."
+  },
+  "108": {
+    "id": 108,
+    "nameEs": "Alerta",
+    "nameEn": "Forewarn",
+    "descriptionEs": "Determina el movimiento más potente del rival."
+  },
+  "109": {
+    "id": 109,
+    "nameEs": "Ignorante",
+    "nameEn": "Unaware",
+    "descriptionEs": "Ignora mejoras en las estadísticas del enemigo."
+  },
+  "110": {
+    "id": 110,
+    "nameEs": "Cromolente",
+    "nameEn": "Tinted Lens",
+    "descriptionEs": "Potencia los movimientos 'poco eficaces”."
+  },
+  "111": {
+    "id": 111,
+    "nameEs": "Filtro",
+    "nameEn": "Filter",
+    "descriptionEs": "Mitiga los movimientos supereficaces."
+  },
+  "112": {
+    "id": 112,
+    "nameEs": "Inicio Lento",
+    "nameEn": "Slow Start",
+    "descriptionEs": "Baja a la mitad Ataque y Velocidad por un tiempo."
+  },
+  "113": {
+    "id": 113,
+    "nameEs": "Intrépido",
+    "nameEn": "Scrappy",
+    "descriptionEs": "Permite golpear a los rivales de tipo Fantasma."
+  },
+  "114": {
+    "id": 114,
+    "nameEs": "Colector",
+    "nameEn": "Storm Drain",
+    "descriptionEs": "Atrae ataques de tipo Agua lanzados a un PKMN."
+  },
+  "115": {
+    "id": 115,
+    "nameEs": "Gélido",
+    "nameEn": "Ice Body",
+    "descriptionEs": "El Pokémon recupera PS en tormentas de granizo."
+  },
+  "116": {
+    "id": 116,
+    "nameEs": "Roca Sólida",
+    "nameEn": "Solid Rock",
+    "descriptionEs": "Mitiga los movimientos supereficaces."
+  },
+  "117": {
+    "id": 117,
+    "nameEs": "Nevada",
+    "nameEn": "Snow Warning",
+    "descriptionEs": "El Pokémon invoca una tormenta de granizo."
+  },
+  "118": {
+    "id": 118,
+    "nameEs": "Recogemiel",
+    "nameEn": "Honey Gather",
+    "descriptionEs": "El Pokémon recoge Miel de donde puede."
+  },
+  "119": {
+    "id": 119,
+    "nameEs": "Cacheo",
+    "nameEn": "Frisk",
+    "descriptionEs": "El Pokémon puede ver el objeto que lleva el rival."
+  },
+  "120": {
+    "id": 120,
+    "nameEs": "Audaz",
+    "nameEn": "Reckless",
+    "descriptionEs": "Potencia los movimientos que dañan al usuario."
+  },
+  "121": {
+    "id": 121,
+    "nameEs": "Multitipo",
+    "nameEn": "Multitype",
+    "descriptionEs": "Cambia el tipo al de la Tabla que lleva."
+  },
+  "122": {
+    "id": 122,
+    "nameEs": "Don Floral",
+    "nameEn": "Flower Gift",
+    "descriptionEs": "Potencia los Pokémon del equipo si está soleado."
+  },
+  "123": {
+    "id": 123,
+    "nameEs": "Mal Sueño",
+    "nameEn": "Bad Dreams",
+    "descriptionEs": "Reduce los PS de un rival mientras duerme."
+  }
+}

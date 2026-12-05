@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { X, Swords, Disc, MapPin, ShieldAlert, Sparkles } from 'lucide-react';
+import { X, Swords, Disc, MapPin, ShieldAlert, Sparkles, GraduationCap } from 'lucide-react';
 import { getMoveBundle } from '../../utils/wikiLinks';
 import { getSpriteUrl } from '../../services/pokeapi';
 import { Badge } from './Badge';
@@ -17,7 +17,7 @@ const CATEGORY_MAP: Record<string, { label: string; style: string }> = {
 };
 
 export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, onClose }) => {
-  const [tab, setTab] = useState<'level' | 'tm' | 'bosses'>('level');
+  const [tab, setTab] = useState<'level' | 'tm' | 'tutor' | 'bosses'>('level');
 
   const bundle = useMemo(() => getMoveBundle(moveIdOrName), [moveIdOrName]);
 
@@ -30,8 +30,13 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
   }, [onClose]);
 
   useEffect(() => {
-    if (bundle && bundle.levelUpLearners.length === 0 && bundle.tmLearners.length > 0) {
+    if (!bundle) return;
+    if (bundle.levelUpLearners.length > 0) {
+      setTab('level');
+    } else if (bundle.tmLearners.length > 0) {
       setTab('tm');
+    } else if (bundle.tutorInfo) {
+      setTab('tutor');
     } else {
       setTab('level');
     }
@@ -50,7 +55,7 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
     );
   }
 
-  const { move, tmCode, tmItemTarget, levelUpLearners, tmLearners, bossUsers } = bundle;
+  const { move, tmCode, tmItemTarget, tutorInfo, levelUpLearners, tmLearners, tutorLearners, bossUsers } = bundle;
   const cat = CATEGORY_MAP[move.category] || CATEGORY_MAP.Status;
 
   return (
@@ -131,10 +136,10 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
         </div>
 
         {/* Sub-tabs */}
-        <div className="px-5 sm:px-6 pt-3 flex items-center gap-2 border-b border-slate-800 bg-slate-950/30">
+        <div className="px-5 sm:px-6 pt-3 flex items-center gap-2 overflow-x-auto border-b border-slate-800 bg-slate-950/30">
           <button
             onClick={() => setTab('level')}
-            className={`px-3 py-2 text-xs font-bold border-b-2 transition-colors ${
+            className={`px-3 py-2 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${
               tab === 'level' ? 'border-amber-400 text-amber-300' : 'border-transparent text-slate-400 hover:text-slate-200'
             }`}
           >
@@ -143,16 +148,26 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
           {tmCode && (
             <button
               onClick={() => setTab('tm')}
-              className={`px-3 py-2 text-xs font-bold border-b-2 transition-colors ${
+              className={`px-3 py-2 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${
                 tab === 'tm' ? 'border-amber-400 text-amber-300' : 'border-transparent text-slate-400 hover:text-slate-200'
               }`}
             >
               Por {tmCode} ({tmLearners.length})
             </button>
           )}
+          {tutorInfo && (
+            <button
+              onClick={() => setTab('tutor')}
+              className={`px-3 py-2 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${
+                tab === 'tutor' ? 'border-cyan-400 text-cyan-300' : 'border-transparent text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              Por Tutor ({tutorLearners.length})
+            </button>
+          )}
           <button
             onClick={() => setTab('bosses')}
-            className={`px-3 py-2 text-xs font-bold border-b-2 transition-colors ${
+            className={`px-3 py-2 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${
               tab === 'bosses' ? 'border-amber-400 text-amber-300' : 'border-transparent text-slate-400 hover:text-slate-200'
             }`}
           >
@@ -206,6 +221,42 @@ export const MoveDetailModal: React.FC<MoveDetailModalProps> = ({ moveIdOrName, 
                   </span>
                 </NavLink>
               ))}
+            </div>
+          )}
+
+          {tab === 'tutor' && tutorInfo && (
+            <div className="flex flex-col gap-3">
+              <div className="p-3 rounded-xl bg-cyan-950/25 border border-cyan-500/30 flex items-center justify-between gap-2 flex-wrap text-xs">
+                <span className="inline-flex items-center gap-2 text-cyan-200 font-semibold">
+                  <GraduationCap className="w-4 h-4 text-cyan-400" />
+                  <span>{tutorInfo.locationLabel}</span>
+                </span>
+                <span className="font-mono font-bold text-amber-300 bg-amber-500/15 border border-amber-500/30 px-2.5 py-0.5 rounded-lg">
+                  {tutorInfo.bpCost > 0 ? `${tutorInfo.bpCost} PB` : 'Gratis (0 PB)'}
+                </span>
+              </div>
+
+              {tutorLearners.length === 0 ? (
+                <p className="text-xs text-slate-500 text-center py-6">
+                  Ningún Pokémon es compatible con este Tutor.
+                </p>
+              ) : (
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2">
+                  {tutorLearners.map((pk, idx) => (
+                    <NavLink
+                      key={`${pk.dexNumber}-${pk.formId || 'base'}-${idx}`}
+                      to={pk.formId ? `/pokedex/${pk.dexNumber}?form=${encodeURIComponent(pk.formId)}` : `/pokedex/${pk.dexNumber}`}
+                      onClick={onClose}
+                      className="flex items-center gap-2 p-2 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-cyan-500/40 transition-all group"
+                    >
+                      <img src={getSpriteUrl(pk.dexNumber)} alt={pk.name} loading="lazy" className="w-7 h-7 object-contain shrink-0" />
+                      <span className="text-xs font-semibold text-slate-200 group-hover:text-cyan-300 truncate">
+                        {pk.name}
+                      </span>
+                    </NavLink>
+                  ))}
+                </div>
+              )}
             </div>
           )}
 

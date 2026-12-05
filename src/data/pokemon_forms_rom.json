@@ -1,0 +1,2104 @@
+[
+  {
+    "id": "deoxys-attack",
+    "personalId": 496,
+    "baseDex": 386,
+    "spriteId": 10001,
+    "baseName": "Deoxys",
+    "formNameEs": "Forma Ataque",
+    "formShortEs": "Ataque",
+    "types": [
+      "Psychic"
+    ],
+    "abilities": [
+      {
+        "id": 46,
+        "es": "Presión",
+        "en": "Pressure"
+      }
+    ],
+    "originalStats": {
+      "hp": 50,
+      "attack": 180,
+      "defense": 20,
+      "spAtk": 180,
+      "spDef": 20,
+      "speed": 150,
+      "total": 600
+    },
+    "sacredGoldStats": {
+      "hp": 50,
+      "attack": 180,
+      "defense": 20,
+      "spAtk": 180,
+      "spDef": 20,
+      "speed": 150,
+      "total": 600
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 0,
+      "attack": 2,
+      "defense": 0,
+      "speed": 0,
+      "spAtk": 1,
+      "spDef": 0
+    },
+    "baseExp": 215,
+    "catchRate": 3,
+    "genderRatio": 255,
+    "eggCycles": 120,
+    "baseHappiness": 0,
+    "growthRate": 5,
+    "eggGroups": [
+      15,
+      15
+    ],
+    "learnset": [
+      [
+        1,
+        43
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        9,
+        101
+      ],
+      [
+        17,
+        100
+      ],
+      [
+        25,
+        269
+      ],
+      [
+        33,
+        228
+      ],
+      [
+        41,
+        94
+      ],
+      [
+        49,
+        276
+      ],
+      [
+        57,
+        375
+      ],
+      [
+        65,
+        428
+      ],
+      [
+        73,
+        322
+      ],
+      [
+        81,
+        192
+      ],
+      [
+        89,
+        354
+      ],
+      [
+        97,
+        63
+      ]
+    ],
+    "tms": [
+      1,
+      3,
+      4,
+      6,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      24,
+      25,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      48,
+      49,
+      52,
+      53,
+      56,
+      57,
+      58,
+      60,
+      67,
+      68,
+      70,
+      72,
+      73,
+      76,
+      77,
+      80,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      90,
+      91,
+      92,
+      93,
+      96,
+      98
+    ],
+    "tutors": [
+      1,
+      7,
+      13,
+      21,
+      22,
+      32,
+      42,
+      44,
+      45,
+      47,
+      51
+    ]
+  },
+  {
+    "id": "deoxys-defense",
+    "personalId": 497,
+    "baseDex": 386,
+    "spriteId": 10002,
+    "baseName": "Deoxys",
+    "formNameEs": "Forma Defensa",
+    "formShortEs": "Defensa",
+    "types": [
+      "Psychic"
+    ],
+    "abilities": [
+      {
+        "id": 46,
+        "es": "Presión",
+        "en": "Pressure"
+      }
+    ],
+    "originalStats": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 160,
+      "spAtk": 70,
+      "spDef": 160,
+      "speed": 90,
+      "total": 600
+    },
+    "sacredGoldStats": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 160,
+      "spAtk": 70,
+      "spDef": 160,
+      "speed": 90,
+      "total": 600
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 2,
+      "speed": 0,
+      "spAtk": 0,
+      "spDef": 1
+    },
+    "baseExp": 215,
+    "catchRate": 3,
+    "genderRatio": 255,
+    "eggCycles": 120,
+    "baseHappiness": 0,
+    "growthRate": 5,
+    "eggGroups": [
+      15,
+      15
+    ],
+    "learnset": [
+      [
+        1,
+        43
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        9,
+        101
+      ],
+      [
+        17,
+        100
+      ],
+      [
+        25,
+        282
+      ],
+      [
+        33,
+        191
+      ],
+      [
+        41,
+        94
+      ],
+      [
+        49,
+        289
+      ],
+      [
+        57,
+        375
+      ],
+      [
+        65,
+        428
+      ],
+      [
+        73,
+        334
+      ],
+      [
+        73,
+        133
+      ],
+      [
+        81,
+        105
+      ],
+      [
+        89,
+        354
+      ],
+      [
+        97,
+        68
+      ],
+      [
+        97,
+        243
+      ]
+    ],
+    "tms": [
+      1,
+      3,
+      4,
+      6,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      24,
+      25,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      48,
+      49,
+      52,
+      53,
+      56,
+      57,
+      58,
+      60,
+      67,
+      68,
+      70,
+      72,
+      73,
+      76,
+      77,
+      80,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      90,
+      91,
+      92,
+      93,
+      96,
+      98
+    ],
+    "tutors": [
+      1,
+      13,
+      21,
+      22,
+      28,
+      32,
+      34,
+      42,
+      44,
+      45,
+      47,
+      51
+    ]
+  },
+  {
+    "id": "deoxys-speed",
+    "personalId": 498,
+    "baseDex": 386,
+    "spriteId": 10003,
+    "baseName": "Deoxys",
+    "formNameEs": "Forma Velocidad",
+    "formShortEs": "Velocidad",
+    "types": [
+      "Psychic"
+    ],
+    "abilities": [
+      {
+        "id": 46,
+        "es": "Presión",
+        "en": "Pressure"
+      }
+    ],
+    "originalStats": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 90,
+      "spAtk": 95,
+      "spDef": 90,
+      "speed": 180,
+      "total": 600
+    },
+    "sacredGoldStats": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 90,
+      "spAtk": 95,
+      "spDef": 90,
+      "speed": 180,
+      "total": 600
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "speed": 3,
+      "spAtk": 0,
+      "spDef": 0
+    },
+    "baseExp": 215,
+    "catchRate": 3,
+    "genderRatio": 255,
+    "eggCycles": 120,
+    "baseHappiness": 0,
+    "growthRate": 5,
+    "eggGroups": [
+      15,
+      15
+    ],
+    "learnset": [
+      [
+        1,
+        43
+      ],
+      [
+        1,
+        35
+      ],
+      [
+        9,
+        101
+      ],
+      [
+        17,
+        104
+      ],
+      [
+        25,
+        282
+      ],
+      [
+        33,
+        228
+      ],
+      [
+        41,
+        94
+      ],
+      [
+        49,
+        129
+      ],
+      [
+        57,
+        375
+      ],
+      [
+        65,
+        428
+      ],
+      [
+        73,
+        97
+      ],
+      [
+        81,
+        105
+      ],
+      [
+        89,
+        354
+      ],
+      [
+        97,
+        245
+      ]
+    ],
+    "tms": [
+      1,
+      3,
+      4,
+      6,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      24,
+      25,
+      27,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      48,
+      49,
+      52,
+      53,
+      56,
+      57,
+      58,
+      60,
+      67,
+      68,
+      70,
+      72,
+      73,
+      76,
+      77,
+      80,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      90,
+      91,
+      92,
+      93,
+      96,
+      98
+    ],
+    "tutors": [
+      1,
+      13,
+      21,
+      22,
+      32,
+      34,
+      36,
+      42,
+      44,
+      45,
+      47,
+      51
+    ]
+  },
+  {
+    "id": "wormadam-sandy",
+    "personalId": 499,
+    "baseDex": 413,
+    "spriteId": 10004,
+    "baseName": "Wormadam",
+    "formNameEs": "Tronco Arena",
+    "formShortEs": "Arena",
+    "types": [
+      "Bug",
+      "Ground"
+    ],
+    "abilities": [
+      {
+        "id": 107,
+        "es": "Anticipación",
+        "en": "Anticipation"
+      },
+      {
+        "id": 8,
+        "es": "Velo Arena",
+        "en": "Sand Veil"
+      }
+    ],
+    "originalStats": {
+      "hp": 60,
+      "attack": 79,
+      "defense": 105,
+      "spAtk": 59,
+      "spDef": 85,
+      "speed": 36,
+      "total": 424
+    },
+    "sacredGoldStats": {
+      "hp": 60,
+      "attack": 99,
+      "defense": 125,
+      "spAtk": 59,
+      "spDef": 85,
+      "speed": 36,
+      "total": 464
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 20,
+      "defense": 20,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 40
+    },
+    "hasStatChanges": true,
+    "hasAbilityChanges": true,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 2,
+      "speed": 0,
+      "spAtk": 0,
+      "spDef": 0
+    },
+    "baseExp": 159,
+    "catchRate": 45,
+    "genderRatio": 254,
+    "eggCycles": 15,
+    "baseHappiness": 70,
+    "growthRate": 0,
+    "eggGroups": [
+      3,
+      3
+    ],
+    "learnset": [
+      [
+        1,
+        33
+      ],
+      [
+        10,
+        182
+      ],
+      [
+        15,
+        450
+      ],
+      [
+        20,
+        237
+      ],
+      [
+        23,
+        93
+      ],
+      [
+        26,
+        350
+      ],
+      [
+        29,
+        106
+      ],
+      [
+        32,
+        60
+      ],
+      [
+        35,
+        445
+      ],
+      [
+        38,
+        175
+      ],
+      [
+        41,
+        213
+      ],
+      [
+        44,
+        94
+      ],
+      [
+        47,
+        90
+      ]
+    ],
+    "tms": [
+      6,
+      10,
+      11,
+      15,
+      17,
+      18,
+      20,
+      21,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      37,
+      39,
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      58,
+      68,
+      70,
+      77,
+      78,
+      82,
+      83,
+      85,
+      87,
+      90
+    ],
+    "tutors": [
+      1,
+      4,
+      13,
+      17,
+      21,
+      24,
+      35,
+      37,
+      40,
+      50
+    ]
+  },
+  {
+    "id": "wormadam-trash",
+    "personalId": 500,
+    "baseDex": 413,
+    "spriteId": 10005,
+    "baseName": "Wormadam",
+    "formNameEs": "Tronco Basura",
+    "formShortEs": "Basura",
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "abilities": [
+      {
+        "id": 107,
+        "es": "Anticipación",
+        "en": "Anticipation"
+      },
+      {
+        "id": 5,
+        "es": "Robustez",
+        "en": "Sturdy"
+      }
+    ],
+    "originalStats": {
+      "hp": 60,
+      "attack": 69,
+      "defense": 95,
+      "spAtk": 69,
+      "spDef": 95,
+      "speed": 36,
+      "total": 424
+    },
+    "sacredGoldStats": {
+      "hp": 60,
+      "attack": 69,
+      "defense": 115,
+      "spAtk": 69,
+      "spDef": 115,
+      "speed": 36,
+      "total": 464
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 20,
+      "spAtk": 0,
+      "spDef": 20,
+      "speed": 0,
+      "total": 40
+    },
+    "hasStatChanges": true,
+    "hasAbilityChanges": true,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 1,
+      "speed": 0,
+      "spAtk": 0,
+      "spDef": 1
+    },
+    "baseExp": 159,
+    "catchRate": 45,
+    "genderRatio": 254,
+    "eggCycles": 15,
+    "baseHappiness": 70,
+    "growthRate": 0,
+    "eggGroups": [
+      3,
+      3
+    ],
+    "learnset": [
+      [
+        1,
+        33
+      ],
+      [
+        10,
+        182
+      ],
+      [
+        15,
+        450
+      ],
+      [
+        20,
+        237
+      ],
+      [
+        23,
+        93
+      ],
+      [
+        26,
+        429
+      ],
+      [
+        29,
+        319
+      ],
+      [
+        32,
+        60
+      ],
+      [
+        35,
+        445
+      ],
+      [
+        38,
+        175
+      ],
+      [
+        41,
+        213
+      ],
+      [
+        44,
+        94
+      ],
+      [
+        47,
+        442
+      ]
+    ],
+    "tms": [
+      6,
+      10,
+      11,
+      15,
+      17,
+      18,
+      20,
+      21,
+      27,
+      29,
+      30,
+      32,
+      42,
+      43,
+      44,
+      45,
+      46,
+      48,
+      58,
+      68,
+      70,
+      74,
+      76,
+      77,
+      78,
+      82,
+      83,
+      85,
+      87,
+      90,
+      91
+    ],
+    "tutors": [
+      9,
+      13,
+      17,
+      21,
+      25,
+      28,
+      29,
+      35,
+      37,
+      40,
+      50
+    ]
+  },
+  {
+    "id": "giratina-origin",
+    "personalId": 501,
+    "baseDex": 487,
+    "spriteId": 10007,
+    "baseName": "Giratina",
+    "formNameEs": "Forma Origen",
+    "formShortEs": "Origen",
+    "types": [
+      "Ghost",
+      "Dragon"
+    ],
+    "abilities": [
+      {
+        "id": 26,
+        "es": "Levitación",
+        "en": "Levitate"
+      }
+    ],
+    "originalStats": {
+      "hp": 150,
+      "attack": 120,
+      "defense": 100,
+      "spAtk": 120,
+      "spDef": 100,
+      "speed": 90,
+      "total": 680
+    },
+    "sacredGoldStats": {
+      "hp": 150,
+      "attack": 120,
+      "defense": 100,
+      "spAtk": 120,
+      "spDef": 100,
+      "speed": 90,
+      "total": 680
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 3,
+      "attack": 0,
+      "defense": 0,
+      "speed": 0,
+      "spAtk": 0,
+      "spDef": 0
+    },
+    "baseExp": 220,
+    "catchRate": 3,
+    "genderRatio": 255,
+    "eggCycles": 120,
+    "baseHappiness": 0,
+    "growthRate": 5,
+    "eggGroups": [
+      15,
+      15
+    ],
+    "learnset": [
+      [
+        1,
+        225
+      ],
+      [
+        1,
+        184
+      ],
+      [
+        6,
+        466
+      ],
+      [
+        10,
+        246
+      ],
+      [
+        15,
+        163
+      ],
+      [
+        19,
+        425
+      ],
+      [
+        24,
+        194
+      ],
+      [
+        28,
+        337
+      ],
+      [
+        33,
+        414
+      ],
+      [
+        37,
+        396
+      ],
+      [
+        42,
+        421
+      ],
+      [
+        46,
+        467
+      ]
+    ],
+    "tms": [
+      2,
+      4,
+      5,
+      6,
+      10,
+      11,
+      15,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      32,
+      34,
+      40,
+      42,
+      43,
+      44,
+      47,
+      53,
+      57,
+      58,
+      59,
+      61,
+      62,
+      65,
+      66,
+      68,
+      71,
+      73,
+      77,
+      79,
+      82,
+      83,
+      85,
+      87,
+      90,
+      93,
+      94,
+      96,
+      98,
+      100
+    ],
+    "tutors": [
+      1,
+      2,
+      3,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      18,
+      19,
+      24,
+      26,
+      36,
+      41,
+      42,
+      44,
+      51
+    ]
+  },
+  {
+    "id": "shaymin-sky",
+    "personalId": 502,
+    "baseDex": 492,
+    "spriteId": 10006,
+    "baseName": "Shaymin",
+    "formNameEs": "Forma Cielo",
+    "formShortEs": "Cielo",
+    "types": [
+      "Grass",
+      "Flying"
+    ],
+    "abilities": [
+      {
+        "id": 32,
+        "es": "Dicha",
+        "en": "Serene Grace"
+      }
+    ],
+    "originalStats": {
+      "hp": 100,
+      "attack": 103,
+      "defense": 75,
+      "spAtk": 120,
+      "spDef": 75,
+      "speed": 127,
+      "total": 600
+    },
+    "sacredGoldStats": {
+      "hp": 100,
+      "attack": 103,
+      "defense": 75,
+      "spAtk": 120,
+      "spDef": 75,
+      "speed": 127,
+      "total": 600
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "speed": 3,
+      "spAtk": 0,
+      "spDef": 0
+    },
+    "baseExp": 64,
+    "catchRate": 45,
+    "genderRatio": 255,
+    "eggCycles": 120,
+    "baseHappiness": 100,
+    "growthRate": 3,
+    "eggGroups": [
+      15,
+      15
+    ],
+    "learnset": [
+      [
+        1,
+        74
+      ],
+      [
+        10,
+        345
+      ],
+      [
+        19,
+        73
+      ],
+      [
+        28,
+        98
+      ],
+      [
+        37,
+        230
+      ],
+      [
+        46,
+        363
+      ],
+      [
+        55,
+        388
+      ],
+      [
+        64,
+        403
+      ],
+      [
+        73,
+        412
+      ],
+      [
+        82,
+        186
+      ],
+      [
+        91,
+        437
+      ],
+      [
+        100,
+        465
+      ]
+    ],
+    "tms": [
+      6,
+      9,
+      10,
+      11,
+      15,
+      17,
+      19,
+      20,
+      21,
+      22,
+      27,
+      29,
+      32,
+      42,
+      43,
+      44,
+      53,
+      58,
+      68,
+      70,
+      75,
+      77,
+      82,
+      83,
+      86,
+      87,
+      90
+    ],
+    "tutors": [
+      1,
+      11,
+      13,
+      15,
+      20,
+      22,
+      27,
+      30,
+      36,
+      41,
+      43,
+      51
+    ]
+  },
+  {
+    "id": "rotom-heat",
+    "personalId": 503,
+    "baseDex": 479,
+    "spriteId": 10008,
+    "baseName": "Rotom",
+    "formNameEs": "Rotom Calor",
+    "formShortEs": "Calor",
+    "types": [
+      "Electric",
+      "Fire"
+    ],
+    "abilities": [
+      {
+        "id": 26,
+        "es": "Levitación",
+        "en": "Levitate"
+      }
+    ],
+    "originalStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "sacredGoldStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "speed": 1,
+      "spAtk": 1,
+      "spDef": 0
+    },
+    "baseExp": 132,
+    "catchRate": 45,
+    "genderRatio": 255,
+    "eggCycles": 20,
+    "baseHappiness": 70,
+    "growthRate": 0,
+    "eggGroups": [
+      11,
+      11
+    ],
+    "learnset": [
+      [
+        1,
+        271
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        1,
+        86
+      ],
+      [
+        1,
+        84
+      ],
+      [
+        1,
+        109
+      ],
+      [
+        8,
+        253
+      ],
+      [
+        15,
+        104
+      ],
+      [
+        22,
+        351
+      ],
+      [
+        29,
+        466
+      ],
+      [
+        36,
+        164
+      ],
+      [
+        43,
+        268
+      ],
+      [
+        50,
+        435
+      ]
+    ],
+    "tms": [
+      6,
+      10,
+      11,
+      16,
+      17,
+      18,
+      21,
+      24,
+      25,
+      27,
+      30,
+      32,
+      33,
+      34,
+      42,
+      43,
+      44,
+      46,
+      49,
+      57,
+      58,
+      61,
+      70,
+      73,
+      77,
+      79,
+      82,
+      83,
+      85,
+      87,
+      90
+    ],
+    "tutors": [
+      1,
+      11,
+      13,
+      14,
+      21,
+      32,
+      35,
+      36,
+      37,
+      39
+    ]
+  },
+  {
+    "id": "rotom-wash",
+    "personalId": 504,
+    "baseDex": 479,
+    "spriteId": 10009,
+    "baseName": "Rotom",
+    "formNameEs": "Rotom Lavado",
+    "formShortEs": "Lavado",
+    "types": [
+      "Electric",
+      "Water"
+    ],
+    "abilities": [
+      {
+        "id": 26,
+        "es": "Levitación",
+        "en": "Levitate"
+      }
+    ],
+    "originalStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "sacredGoldStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "speed": 1,
+      "spAtk": 1,
+      "spDef": 0
+    },
+    "baseExp": 132,
+    "catchRate": 45,
+    "genderRatio": 255,
+    "eggCycles": 20,
+    "baseHappiness": 70,
+    "growthRate": 0,
+    "eggGroups": [
+      11,
+      11
+    ],
+    "learnset": [
+      [
+        1,
+        271
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        1,
+        86
+      ],
+      [
+        1,
+        84
+      ],
+      [
+        1,
+        109
+      ],
+      [
+        8,
+        253
+      ],
+      [
+        15,
+        104
+      ],
+      [
+        22,
+        351
+      ],
+      [
+        29,
+        466
+      ],
+      [
+        36,
+        164
+      ],
+      [
+        43,
+        268
+      ],
+      [
+        50,
+        435
+      ]
+    ],
+    "tms": [
+      6,
+      10,
+      11,
+      16,
+      17,
+      18,
+      21,
+      24,
+      25,
+      27,
+      30,
+      32,
+      33,
+      34,
+      42,
+      43,
+      44,
+      46,
+      49,
+      57,
+      58,
+      61,
+      70,
+      73,
+      77,
+      79,
+      82,
+      83,
+      85,
+      87,
+      90
+    ],
+    "tutors": [
+      1,
+      11,
+      13,
+      14,
+      21,
+      32,
+      35,
+      36,
+      37,
+      39
+    ]
+  },
+  {
+    "id": "rotom-frost",
+    "personalId": 505,
+    "baseDex": 479,
+    "spriteId": 10010,
+    "baseName": "Rotom",
+    "formNameEs": "Rotom Frío",
+    "formShortEs": "Frío",
+    "types": [
+      "Electric",
+      "Ice"
+    ],
+    "abilities": [
+      {
+        "id": 26,
+        "es": "Levitación",
+        "en": "Levitate"
+      }
+    ],
+    "originalStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "sacredGoldStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "speed": 1,
+      "spAtk": 1,
+      "spDef": 0
+    },
+    "baseExp": 132,
+    "catchRate": 45,
+    "genderRatio": 255,
+    "eggCycles": 20,
+    "baseHappiness": 70,
+    "growthRate": 0,
+    "eggGroups": [
+      11,
+      11
+    ],
+    "learnset": [
+      [
+        1,
+        271
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        1,
+        86
+      ],
+      [
+        1,
+        84
+      ],
+      [
+        1,
+        109
+      ],
+      [
+        8,
+        253
+      ],
+      [
+        15,
+        104
+      ],
+      [
+        22,
+        351
+      ],
+      [
+        29,
+        466
+      ],
+      [
+        36,
+        164
+      ],
+      [
+        43,
+        268
+      ],
+      [
+        50,
+        435
+      ]
+    ],
+    "tms": [
+      6,
+      10,
+      11,
+      16,
+      17,
+      18,
+      21,
+      24,
+      25,
+      27,
+      30,
+      32,
+      33,
+      34,
+      42,
+      43,
+      44,
+      46,
+      49,
+      57,
+      58,
+      61,
+      70,
+      73,
+      77,
+      79,
+      82,
+      83,
+      85,
+      87,
+      90
+    ],
+    "tutors": [
+      1,
+      11,
+      13,
+      14,
+      21,
+      32,
+      35,
+      36,
+      37,
+      39
+    ]
+  },
+  {
+    "id": "rotom-fan",
+    "personalId": 506,
+    "baseDex": 479,
+    "spriteId": 10011,
+    "baseName": "Rotom",
+    "formNameEs": "Rotom Ventilador",
+    "formShortEs": "Ventilador",
+    "types": [
+      "Electric",
+      "Flying"
+    ],
+    "abilities": [
+      {
+        "id": 78,
+        "es": "Electromotor",
+        "en": "Motor Drive"
+      }
+    ],
+    "originalStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "sacredGoldStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 92,
+      "spAtk": 105,
+      "spDef": 92,
+      "speed": 116,
+      "total": 520
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": -15,
+      "spAtk": 0,
+      "spDef": -15,
+      "speed": 30,
+      "total": 0
+    },
+    "hasStatChanges": true,
+    "hasAbilityChanges": true,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "speed": 1,
+      "spAtk": 1,
+      "spDef": 0
+    },
+    "baseExp": 132,
+    "catchRate": 45,
+    "genderRatio": 255,
+    "eggCycles": 20,
+    "baseHappiness": 70,
+    "growthRate": 0,
+    "eggGroups": [
+      11,
+      11
+    ],
+    "learnset": [
+      [
+        1,
+        271
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        1,
+        86
+      ],
+      [
+        1,
+        84
+      ],
+      [
+        1,
+        109
+      ],
+      [
+        8,
+        253
+      ],
+      [
+        15,
+        104
+      ],
+      [
+        22,
+        351
+      ],
+      [
+        29,
+        466
+      ],
+      [
+        36,
+        164
+      ],
+      [
+        43,
+        268
+      ],
+      [
+        50,
+        435
+      ]
+    ],
+    "tms": [
+      6,
+      10,
+      11,
+      16,
+      17,
+      18,
+      21,
+      24,
+      25,
+      27,
+      30,
+      32,
+      33,
+      34,
+      42,
+      43,
+      44,
+      46,
+      49,
+      57,
+      58,
+      61,
+      70,
+      73,
+      77,
+      79,
+      82,
+      83,
+      85,
+      87,
+      90
+    ],
+    "tutors": [
+      1,
+      11,
+      13,
+      14,
+      21,
+      32,
+      35,
+      36,
+      37,
+      39
+    ]
+  },
+  {
+    "id": "rotom-mow",
+    "personalId": 507,
+    "baseDex": 479,
+    "spriteId": 10012,
+    "baseName": "Rotom",
+    "formNameEs": "Rotom Corte",
+    "formShortEs": "Corte",
+    "types": [
+      "Electric",
+      "Grass"
+    ],
+    "abilities": [
+      {
+        "id": 26,
+        "es": "Levitación",
+        "en": "Levitate"
+      }
+    ],
+    "originalStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "sacredGoldStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 107,
+      "spAtk": 105,
+      "spDef": 107,
+      "speed": 86,
+      "total": 520
+    },
+    "difference": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "spAtk": 0,
+      "spDef": 0,
+      "speed": 0,
+      "total": 0
+    },
+    "hasStatChanges": false,
+    "hasAbilityChanges": false,
+    "evYield": {
+      "hp": 0,
+      "attack": 0,
+      "defense": 0,
+      "speed": 1,
+      "spAtk": 1,
+      "spDef": 0
+    },
+    "baseExp": 132,
+    "catchRate": 45,
+    "genderRatio": 255,
+    "eggCycles": 20,
+    "baseHappiness": 70,
+    "growthRate": 0,
+    "eggGroups": [
+      11,
+      11
+    ],
+    "learnset": [
+      [
+        1,
+        271
+      ],
+      [
+        1,
+        310
+      ],
+      [
+        1,
+        86
+      ],
+      [
+        1,
+        84
+      ],
+      [
+        1,
+        109
+      ],
+      [
+        8,
+        253
+      ],
+      [
+        15,
+        104
+      ],
+      [
+        22,
+        351
+      ],
+      [
+        29,
+        466
+      ],
+      [
+        36,
+        164
+      ],
+      [
+        43,
+        268
+      ],
+      [
+        50,
+        435
+      ]
+    ],
+    "tms": [
+      6,
+      10,
+      11,
+      16,
+      17,
+      18,
+      21,
+      24,
+      25,
+      27,
+      30,
+      32,
+      33,
+      34,
+      42,
+      43,
+      44,
+      46,
+      49,
+      57,
+      58,
+      61,
+      70,
+      73,
+      77,
+      79,
+      82,
+      83,
+      85,
+      87,
+      90
+    ],
+    "tutors": [
+      1,
+      11,
+      13,
+      14,
+      21,
+      32,
+      35,
+      36,
+      37,
+      39
+    ]
+  }
+]

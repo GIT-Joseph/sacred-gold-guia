@@ -34,9 +34,9 @@ export const HomePage: React.FC = () => {
     {
       to: '/pokedex',
       title: 'Pokédex & Cambios',
-      description: 'Los 493 Pokémon completos con estadísticas reales de la ROM, learnsets nivel a nivel, compatibilidad MT/MO y objetos salvajes.',
+      description: '493 Pokémon + 12 Formas Alternativas con stats de la ROM, 52 Tutores, Movimientos Huevo, EVs/crianza y textos oficiales ES.',
       icon: BookOpen,
-      stat: '493 Pokémon',
+      stat: '493 + 12 Formas',
       color: 'from-blue-500/20 to-cyan-500/20',
       border: 'border-blue-500/30',
       iconColor: 'text-blue-400'

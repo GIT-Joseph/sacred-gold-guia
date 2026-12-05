@@ -1,0 +1,368 @@
+{
+  "tutors": [
+    {
+      "index": 0,
+      "moveId": 291,
+      "bpCost": 40,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 1,
+      "moveId": 189,
+      "bpCost": 32,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 2,
+      "moveId": 210,
+      "bpCost": 32,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 3,
+      "moveId": 196,
+      "bpCost": 48,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 4,
+      "moveId": 205,
+      "bpCost": 32,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 5,
+      "moveId": 9,
+      "bpCost": 64,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 6,
+      "moveId": 7,
+      "bpCost": 64,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 7,
+      "moveId": 276,
+      "bpCost": 48,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 8,
+      "moveId": 8,
+      "bpCost": 64,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 9,
+      "moveId": 442,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 10,
+      "moveId": 401,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 11,
+      "moveId": 466,
+      "bpCost": 48,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 12,
+      "moveId": 380,
+      "bpCost": 32,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 13,
+      "moveId": 173,
+      "bpCost": 32,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 14,
+      "moveId": 180,
+      "bpCost": 40,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 15,
+      "moveId": 314,
+      "bpCost": 48,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 16,
+      "moveId": 270,
+      "bpCost": 40,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 17,
+      "moveId": 283,
+      "bpCost": 64,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 18,
+      "moveId": 200,
+      "bpCost": 48,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 19,
+      "moveId": 246,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 20,
+      "moveId": 235,
+      "bpCost": 40,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 21,
+      "moveId": 324,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 22,
+      "moveId": 428,
+      "bpCost": 64,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 23,
+      "moveId": 410,
+      "bpCost": 48,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 24,
+      "moveId": 414,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 25,
+      "moveId": 441,
+      "bpCost": 32,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 26,
+      "moveId": 239,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 27,
+      "moveId": 402,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 28,
+      "moveId": 334,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 29,
+      "moveId": 393,
+      "bpCost": 40,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 30,
+      "moveId": 387,
+      "bpCost": 48,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 31,
+      "moveId": 340,
+      "bpCost": 32,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 32,
+      "moveId": 271,
+      "bpCost": 48,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 33,
+      "moveId": 257,
+      "bpCost": 48,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 34,
+      "moveId": 282,
+      "bpCost": 40,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 35,
+      "moveId": 389,
+      "bpCost": 40,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 36,
+      "moveId": 129,
+      "bpCost": 40,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 37,
+      "moveId": 253,
+      "bpCost": 48,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 38,
+      "moveId": 162,
+      "bpCost": 40,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 39,
+      "moveId": 220,
+      "bpCost": 64,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 40,
+      "moveId": 81,
+      "bpCost": 32,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 41,
+      "moveId": 366,
+      "bpCost": 48,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 42,
+      "moveId": 356,
+      "bpCost": 32,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 43,
+      "moveId": 388,
+      "bpCost": 32,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 44,
+      "moveId": 277,
+      "bpCost": 32,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 45,
+      "moveId": 272,
+      "bpCost": 48,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 46,
+      "moveId": 215,
+      "bpCost": 48,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 47,
+      "moveId": 67,
+      "bpCost": 32,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 48,
+      "moveId": 143,
+      "bpCost": 64,
+      "areaId": 1,
+      "locationLabel": "Frente Batalla (Tutor 2)"
+    },
+    {
+      "index": 49,
+      "moveId": 335,
+      "bpCost": 32,
+      "areaId": 2,
+      "locationLabel": "Frente Batalla (Tutor 3)"
+    },
+    {
+      "index": 50,
+      "moveId": 450,
+      "bpCost": 32,
+      "areaId": 0,
+      "locationLabel": "Frente Batalla (Tutor 1)"
+    },
+    {
+      "index": 51,
+      "moveId": 29,
+      "bpCost": 0,
+      "areaId": 3,
+      "locationLabel": "Encinar (Golpe Cabeza)"
+    }
+  ]
+}

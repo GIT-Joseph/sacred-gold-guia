@@ -12,6 +12,7 @@ export const ScrollToTop: React.FC = () => {
       params.has('area') ||
       params.has('biome') ||
       params.has('table') ||
+      params.has('tutor') ||
       params.has('trainer') ||
       params.has('event') ||
       params.has('code');

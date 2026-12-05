@@ -6,7 +6,10 @@ import pokemonData from '../data/pokemon_changes.json';
 import romDetailsData from '../data/pokemon_rom_details.json';
 import trainersData from '../data/trainers_levelcaps.json';
 import baseStatsData from '../data/pokemon_base_stats_gen4.json';
+import tutorsRomData from '../data/tutors_rom.json';
+import pokemonFormsData from '../data/pokemon_forms_rom.json';
 import { RomMoveInfo } from './pokemonMoves';
+import { MoveTutorInfo, PokemonFormRom } from '../types/pokemon';
 
 export type ItemTabType = 'tms' | 'evolution' | 'stones' | 'key' | 'fossils';
 
@@ -199,13 +202,17 @@ export interface MoveDetailBundle {
   move: RomMoveInfo;
   tmCode: string | null;
   tmItemTarget: WikiItemTarget | null;
+  tutorInfo: MoveTutorInfo | null;
   levelUpLearners: { dexNumber: number; name: string; level: number }[];
   tmLearners: { dexNumber: number; name: string }[];
+  tutorLearners: { dexNumber: number; name: string; formId?: string; formLabel?: string }[];
   bossUsers: { trainerId: string; trainerName: string; role: string; pokemonName: string; pokemonDex: number }[];
 }
 
 const movesMap = (movesRomData as any).moves as Record<string, RomMoveInfo>;
 const tmsList = (movesRomData as any).tms as { code: string; moveId: number }[];
+const tutorsList = (tutorsRomData as { tutors: MoveTutorInfo[] }).tutors;
+const formsList = pokemonFormsData as PokemonFormRom[];
 
 export function findRomMoveByName(name: string): RomMoveInfo | null {
   if (!name) return null;
@@ -234,8 +241,12 @@ export function getMoveBundle(moveIdOrName: number | string): MoveDetailBundle |
   const tmCode = tmIdx >= 0 ? tmsList[tmIdx].code : null;
   const tmItemTarget = tmCode ? resolveTmLink(tmCode) : null;
 
+  // Tutor lookup (0-based index inside waza_oshie.bin)
+  const tutorInfo = tutorsList.find((t) => t.moveId === mv!.id) || null;
+
   const levelUpLearners: { dexNumber: number; name: string; level: number }[] = [];
   const tmLearners: { dexNumber: number; name: string }[] = [];
+  const tutorLearners: { dexNumber: number; name: string; formId?: string; formLabel?: string }[] = [];
 
   const allRom = romDetailsData as Record<string, any>;
   for (let dex = 1; dex <= 493; dex++) {
@@ -250,6 +261,22 @@ export function getMoveBundle(moveIdOrName: number | string): MoveDetailBundle |
     if (tmIdx >= 0 && Array.isArray(entry.tms) && entry.tms.includes(tmIdx + 1)) {
       tmLearners.push({ dexNumber: dex, name: pkName });
     }
+    if (tutorInfo && Array.isArray(entry.tutors) && entry.tutors.includes(tutorInfo.index)) {
+      tutorLearners.push({ dexNumber: dex, name: pkName });
+    }
+  }
+
+  if (tutorInfo) {
+    formsList.forEach((fm) => {
+      if (fm.tutors.includes(tutorInfo.index)) {
+        tutorLearners.push({
+          dexNumber: fm.baseDex,
+          name: `${fm.baseName} (${fm.formShortEs})`,
+          formId: fm.id,
+          formLabel: fm.formNameEs,
+        });
+      }
+    });
   }
 
   const bossUsers: { trainerId: string; trainerName: string; role: string; pokemonName: string; pokemonDex: number }[] = [];
@@ -280,8 +307,10 @@ export function getMoveBundle(moveIdOrName: number | string): MoveDetailBundle |
     move: mv,
     tmCode,
     tmItemTarget,
+    tutorInfo,
     levelUpLearners,
     tmLearners,
+    tutorLearners,
     bossUsers,
   };
 }

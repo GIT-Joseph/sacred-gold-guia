@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useMemo } from 'react';
-import { useParams, NavLink, useNavigate } from 'react-router-dom';
+import { useParams, NavLink, useNavigate, useSearchParams } from 'react-router-dom';
 import pokemonData from '../data/pokemon_changes.json';
 import romDetailsData from '../data/pokemon_rom_details.json';
 import movesRomData from '../data/moves_rom.json';
@@ -7,12 +7,21 @@ import locationsData from '../data/locations.json';
 import safariZoneJson from '../data/safari_zone.json';
 import bugContestJson from '../data/bug_contest.json';
 import baseStatsData from '../data/pokemon_base_stats_gen4.json';
-import { PokemonChange, PokeAPIData } from '../types/pokemon';
+import { PokemonChange, PokeAPIData, PokemonRomDetail, MoveTutorInfo } from '../types/pokemon';
 import { LocationArea } from '../types/location';
 import { SafariZoneData } from '../types/safari';
 import { BugContestData } from '../types/bugContest';
 import { fetchPokemonData, getOfficialArtworkUrl, getSpriteUrl } from '../services/pokeapi';
 import { getRomMoveById, RomMoveInfo } from '../utils/pokemonMoves';
+import {
+  formatEvYield,
+  getAbilityInfo,
+  getEggGroupsLabels,
+  getFormsForPokemon,
+  getGenderRatioLabel,
+  getGrowthRateInfo,
+  getTutorByIndex,
+} from '../utils/pokemonMeta';
 import {
   resolveEvolutionMethod,
   resolveItemLink,
@@ -40,7 +49,12 @@ import {
   ExternalLink,
   Users,
   Trees,
-  Bug
+  Bug,
+  GraduationCap,
+  Egg,
+  Dna,
+  Coins,
+  Layers
 } from 'lucide-react';
 
 const CATEGORY_LABELS: Record<string, { label: string; color: string }> = {
@@ -51,8 +65,10 @@ const CATEGORY_LABELS: Record<string, { label: string; color: string }> = {
 
 export const PokemonDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
+  const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
   const dexNumber = parseInt(id || '1', 10);
+  const formParam = searchParams.get('form');
 
   const [pokeApi, setPokeApi] = useState<PokeAPIData | null>(null);
   const [loadingApi, setLoadingApi] = useState(true);
@@ -64,12 +80,32 @@ export const PokemonDetailPage: React.FC = () => {
   }, [dexNumber]);
 
   const romDetail = useMemo(() => {
-    return (romDetailsData as Record<string, any>)[String(dexNumber)] || null;
+    return ((romDetailsData as Record<string, any>)[String(dexNumber)] as PokemonRomDetail) || null;
+  }, [dexNumber]);
+
+  const alternateForms = useMemo(() => getFormsForPokemon(dexNumber), [dexNumber]);
+
+  const activeForm = useMemo(() => {
+    if (!formParam || alternateForms.length === 0) return null;
+    return alternateForms.find((f) => f.id === formParam) || null;
+  }, [formParam, alternateForms]);
+
+  const baseStatComparison = useMemo(() => {
+    return (baseStatsData as any)[String(dexNumber)] || null;
   }, [dexNumber]);
 
   const statComparison = useMemo(() => {
-    return (baseStatsData as any)[String(dexNumber)] || null;
-  }, [dexNumber]);
+    if (activeForm) {
+      return {
+        name: `${activeForm.baseName} (${activeForm.formNameEs})`,
+        originalStats: activeForm.originalStats,
+        sacredGoldStats: activeForm.sacredGoldStats,
+        difference: activeForm.difference,
+        hasStatChanges: activeForm.hasStatChanges,
+      };
+    }
+    return baseStatComparison;
+  }, [activeForm, baseStatComparison]);
 
   const eventsFound = useMemo(() => {
     const targetName = sgData?.name || statComparison?.name || '';
@@ -243,12 +279,13 @@ export const PokemonDetailPage: React.FC = () => {
     return res;
   }, [dexNumber]);
 
-  // Compatible TMs list resolved with moves_rom.json
+  // Compatible TMs list resolved with moves_rom.json (switches with activeForm)
   const compatibleTms = useMemo(() => {
-    if (!romDetail?.tms) return [];
+    const tmIndices: number[] | undefined = activeForm ? activeForm.tms : romDetail?.tms;
+    if (!tmIndices) return [];
     const tmsDef = (movesRomData as any).tms as { code: string; moveId: number }[];
     const movesMap = (movesRomData as any).moves as Record<string, RomMoveInfo>;
-    return (romDetail.tms as number[])
+    return tmIndices
       .map((idx1Based) => {
         const tmObj = tmsDef[idx1Based - 1];
         if (!tmObj) return null;
@@ -256,6 +293,28 @@ export const PokemonDetailPage: React.FC = () => {
         return { code: tmObj.code, move: mv };
       })
       .filter(Boolean) as { code: string; move: RomMoveInfo }[];
+  }, [romDetail, activeForm]);
+
+  // Compatible Tutors resolved with tutors_rom.json + moves_rom.json
+  const compatibleTutors = useMemo(() => {
+    const tutorIndices: number[] = activeForm ? activeForm.tutors : (romDetail?.tutors || []);
+    return tutorIndices
+      .map((tIdx) => {
+        const tutor = getTutorByIndex(tIdx);
+        if (!tutor) return null;
+        const mv = getRomMoveById(tutor.moveId);
+        if (!mv) return null;
+        return { tutor, move: mv };
+      })
+      .filter(Boolean) as { tutor: MoveTutorInfo; move: RomMoveInfo }[];
+  }, [romDetail, activeForm]);
+
+  // Egg Moves resolved with moves_rom.json
+  const eggMovesList = useMemo(() => {
+    const ids: number[] = romDetail?.eggMoves || [];
+    return ids
+      .map((mid) => getRomMoveById(mid))
+      .filter(Boolean) as RomMoveInfo[];
   }, [romDetail]);
 
   // Highlight set of moves added/changed in PDF
@@ -291,8 +350,21 @@ export const PokemonDetailPage: React.FC = () => {
   }
 
   const name = sgData?.name || statComparison?.name || pokeApi?.name || `Pokémon #${dexNumber}`;
-  const typeChange = sgData?.typeChange as any;
-  const romTypes: string[] = romDetail?.types || [];
+  const typeChange = activeForm ? null : (sgData?.typeChange as any);
+  const romTypes: string[] = activeForm ? activeForm.types : (romDetail?.types || []);
+  const activeAbilities = activeForm ? activeForm.abilities : (romDetail?.abilities || []);
+  const activeLearnset = activeForm ? activeForm.learnset : (romDetail?.learnset || []);
+  const activeEvYield = activeForm ? activeForm.evYield : romDetail?.evYield;
+  const activeCatchRate = activeForm ? activeForm.catchRate : romDetail?.catchRate;
+  const activeBaseExp = activeForm ? activeForm.baseExp : romDetail?.baseExp;
+  const activeGenderRatio = activeForm ? activeForm.genderRatio : romDetail?.genderRatio;
+  const activeEggCycles = activeForm ? activeForm.eggCycles : romDetail?.eggCycles;
+  const activeBaseHappiness = activeForm ? activeForm.baseHappiness : romDetail?.baseHappiness;
+  const activeGrowthRate = activeForm ? activeForm.growthRate : romDetail?.growthRate;
+  const activeEggGroups = activeForm ? activeForm.eggGroups : romDetail?.eggGroups;
+  const evYieldItems = formatEvYield(activeEvYield);
+  const growthInfo = getGrowthRateInfo(activeGrowthRate);
+  const eggGroupNames = getEggGroupsLabels(activeEggGroups);
 
   const statLabels: Record<string, string> = {
     hp: 'PS',
@@ -403,6 +475,43 @@ export const PokemonDetailPage: React.FC = () => {
         </div>
       </div>
 
+      {/* Form Selector Banner if Pokemon has Alternate Forms */}
+      {alternateForms.length > 0 && (
+        <div className="p-4 rounded-2xl bg-purple-950/20 border border-purple-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="flex items-center gap-2 text-xs font-bold text-purple-300 uppercase tracking-wider">
+            <Layers className="w-4 h-4 text-purple-400 shrink-0" />
+            <span>Selector de Forma ({alternateForms.length + 1} formas):</span>
+          </div>
+          <div className="flex items-center gap-1.5 flex-wrap">
+            <button
+              type="button"
+              onClick={() => setSearchParams({}, { replace: true })}
+              className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${
+                !activeForm
+                  ? 'bg-amber-500 text-slate-950 font-bold shadow-sm'
+                  : 'bg-slate-950 text-slate-300 hover:text-white border border-slate-800'
+              }`}
+            >
+              Forma Base
+            </button>
+            {alternateForms.map((fm) => (
+              <button
+                key={fm.id}
+                type="button"
+                onClick={() => setSearchParams({ form: fm.id }, { replace: true })}
+                className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${
+                  activeForm?.id === fm.id
+                    ? 'bg-purple-500 text-white font-bold shadow-sm'
+                    : 'bg-slate-950 text-slate-300 hover:text-white border border-slate-800'
+                }`}
+              >
+                {fm.formShortEs}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
       {/* Main Header Profile Card */}
       <div className="p-6 sm:p-8 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col md:flex-row items-center md:items-start gap-8 shadow-xl relative overflow-hidden">
         <div className="absolute top-0 right-0 -mt-16 -mr-16 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
@@ -410,11 +519,21 @@ export const PokemonDetailPage: React.FC = () => {
         {/* Artwork / Sprite Display */}
         <div className="w-48 sm:w-56 aspect-square shrink-0 flex items-center justify-center p-4 rounded-2xl bg-slate-950/80 border border-slate-800/80 shadow-inner group">
           <img
-            src={pokeApi?.sprites.official_artwork || getOfficialArtworkUrl(dexNumber)}
-            alt={name}
+            src={
+              activeForm
+                ? getOfficialArtworkUrl(activeForm.spriteId)
+                : (pokeApi?.sprites.official_artwork || getOfficialArtworkUrl(dexNumber))
+            }
+            alt={activeForm ? `${name} (${activeForm.formNameEs})` : name}
             className="w-full h-full object-contain drop-shadow-2xl group-hover:scale-105 transition-transform"
             onError={(e) => {
-              (e.target as HTMLImageElement).src = getSpriteUrl(dexNumber);
+              const img = e.target as HTMLImageElement;
+              if (activeForm && !img.dataset.step) {
+                img.dataset.step = '1';
+                img.src = getSpriteUrl(activeForm.spriteId);
+              } else {
+                img.src = getSpriteUrl(dexNumber);
+              }
             }}
           />
         </div>
@@ -426,7 +545,16 @@ export const PokemonDetailPage: React.FC = () => {
               <span className="text-sm font-mono font-bold text-amber-400">
                 #{String(dexNumber).padStart(3, '0')}
               </span>
-              {sgData?.hasChanges ? (
+              {romDetail?.categoryEs && (
+                <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-slate-950 text-slate-300 border border-slate-800">
+                  {romDetail.categoryEs}
+                </span>
+              )}
+              {activeForm ? (
+                <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">
+                  {activeForm.formNameEs} (ROM #{activeForm.personalId})
+                </span>
+              ) : sgData?.hasChanges ? (
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30">
                   Modificado en Sacred Gold {sgData.page > 0 ? `(Pág. ${sgData.page})` : ''}
                 </span>
@@ -438,8 +566,14 @@ export const PokemonDetailPage: React.FC = () => {
             </div>
 
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              {name}
+              {name} {activeForm && <span className="text-xl sm:text-2xl text-purple-300 font-bold">— {activeForm.formNameEs}</span>}
             </h1>
+
+            {romDetail?.pokedexDescEs && (
+              <p className="text-xs sm:text-sm text-slate-300/90 mt-2 leading-relaxed bg-slate-950/50 border border-slate-800/70 rounded-xl p-3">
+                {romDetail.pokedexDescEs}
+              </p>
+            )}
           </div>
 
           {/* Types (Exact ROM Types + Original comparison if changed) */}
@@ -485,30 +619,43 @@ export const PokemonDetailPage: React.FC = () => {
             </div>
           </div>
 
-          {/* Abilities from ROM */}
-          {romDetail?.abilities && romDetail.abilities.length > 0 && (
-            <div className="flex flex-col gap-1.5">
+          {/* Abilities from ROM + Official ES Description (Bank 722) */}
+          {activeAbilities.length > 0 && (
+            <div className="flex flex-col gap-2">
               <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
                 Habilidades en Sacred Gold:
               </span>
-              <div className="flex items-center justify-center md:justify-start gap-2 flex-wrap">
-                {romDetail.abilities.map((ab: any, idx: number) => {
-                  const isAdded = sgData?.abilities?.some(
-                    (s) => s.toLowerCase().includes(ab.en.toLowerCase()) || ab.en.toLowerCase().includes(s.toLowerCase().split('(')[0].trim())
-                  );
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-left">
+                {activeAbilities.map((ab: any, idx: number) => {
+                  const isAdded = activeForm
+                    ? activeForm.hasAbilityChanges
+                    : sgData?.abilities?.some(
+                        (s) => s.toLowerCase().includes(ab.en.toLowerCase()) || ab.en.toLowerCase().includes(s.toLowerCase().split('(')[0].trim())
+                      );
+                  const abDesc = getAbilityInfo(ab.id)?.descriptionEs;
                   return (
                     <NavLink
                       key={idx}
                       to={`/pokedex?search=${encodeURIComponent(ab.es)}`}
                       title={`Ver todos los Pokémon con la habilidad ${ab.es}`}
-                      className={`px-3 py-1 rounded-xl text-xs font-semibold border transition-all hover:scale-[1.03] ${
+                      className={`p-2.5 rounded-xl border transition-all hover:border-amber-500/50 flex flex-col gap-1 ${
                         isAdded
-                          ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30 hover:border-emerald-400'
-                          : 'bg-slate-950/70 text-slate-200 border-slate-800 hover:border-amber-500/40'
+                          ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                          : 'bg-slate-950/70 text-slate-200 border-slate-800'
                       }`}
                     >
-                      {isAdded && '+ '}
-                      {ab.es} <span className="text-[10px] text-slate-400 font-mono">({ab.en})</span>
+                      <div className="text-xs font-semibold flex items-center justify-between gap-2">
+                        <span>
+                          {isAdded && '+ '}
+                          {ab.es}
+                        </span>
+                        <span className="text-[10px] text-slate-400 font-mono">{ab.en}</span>
+                      </div>
+                      {abDesc && (
+                        <span className="text-[11px] text-slate-400 font-normal leading-snug">
+                          {abDesc}
+                        </span>
+                      )}
                     </NavLink>
                   );
                 })}
@@ -518,15 +665,15 @@ export const PokemonDetailPage: React.FC = () => {
 
           {/* Wild Held Items & Attributes */}
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs text-slate-400 pt-2 border-t border-slate-800">
-            {romDetail && (
+            {activeCatchRate !== undefined && (
               <>
                 <div>
                   <span className="text-slate-500">Ratio Captura:</span>{' '}
-                  <span className="text-slate-200 font-mono font-semibold">{romDetail.catchRate}</span>
+                  <span className="text-slate-200 font-mono font-semibold">{activeCatchRate}</span>
                 </div>
                 <div>
                   <span className="text-slate-500">Exp. Base:</span>{' '}
-                  <span className="text-amber-300 font-mono font-semibold">{romDetail.baseExp}</span>
+                  <span className="text-amber-300 font-mono font-semibold">{activeBaseExp}</span>
                 </div>
               </>
             )}
@@ -691,6 +838,80 @@ export const PokemonDetailPage: React.FC = () => {
         )}
       </div>
 
+      {/* EVs, Breeding & Growth Rate Card (ROM a/0/0/2) */}
+      {(romDetail || activeForm) && (
+        <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
+            <div className="flex items-center gap-2">
+              <Dna className="w-4 h-4 text-amber-400" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                EVs, Crianza y Crecimiento (ROM)
+              </h2>
+            </div>
+            {activeEggCycles === 1 && (
+              <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                1 Ciclo de Eclosión en Sacred Gold
+              </span>
+            )}
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+            <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800/80 flex flex-col gap-1.5">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">EVs Otorgados</span>
+              <div className="flex flex-wrap gap-1.5">
+                {evYieldItems.length > 0 ? (
+                  evYieldItems.map((ev) => (
+                    <span
+                      key={ev.stat}
+                      className="px-2 py-0.5 rounded-md font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30"
+                    >
+                      +{ev.value} {ev.stat}
+                    </span>
+                  ))
+                ) : (
+                  <span className="text-slate-400">Ninguno</span>
+                )}
+              </div>
+            </div>
+
+            <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800/80 flex flex-col gap-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">Grupos Huevo</span>
+              <span className="font-semibold text-slate-200">
+                {eggGroupNames.join(' / ') || '—'}
+              </span>
+            </div>
+
+            <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800/80 flex flex-col gap-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">Ciclos de Eclosión</span>
+              <span className="font-semibold text-slate-200 font-mono">
+                {activeEggCycles !== undefined ? `${activeEggCycles} ciclo${activeEggCycles === 1 ? '' : 's'} (~${activeEggCycles * 256} pasos)` : '—'}
+              </span>
+            </div>
+
+            <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800/80 flex flex-col gap-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">Ratio de Género</span>
+              <span className="font-semibold text-slate-200">
+                {getGenderRatioLabel(activeGenderRatio)}
+              </span>
+            </div>
+
+            <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800/80 flex flex-col gap-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">Amistad Base</span>
+              <span className="font-semibold text-slate-200 font-mono">
+                {activeBaseHappiness !== undefined ? activeBaseHappiness : '—'}
+              </span>
+            </div>
+
+            <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800/80 flex flex-col gap-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">Curva de Experiencia</span>
+              <span className="font-semibold text-slate-200">
+                {growthInfo.name} <span className="text-slate-400 font-mono text-[11px]">({growthInfo.expAt100})</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Evolutions from ROM (+ Interactive Item / Move / Pokemon Wiki Links) */}
       {(preEvosFromRom.length > 0 || (romDetail?.evolutions && romDetail.evolutions.length > 0)) && (
         <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
@@ -745,13 +966,13 @@ export const PokemonDetailPage: React.FC = () => {
       )}
 
       {/* Full ROM Level-Up Learnset */}
-      {romDetail?.learnset && romDetail.learnset.length > 0 && (
+      {activeLearnset.length > 0 && (
         <div className="p-6 rounded-3xl bg-slate-900/60 border border-slate-800 flex flex-col gap-4">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
             <div className="flex items-center gap-2">
               <Swords className="w-4 h-4 text-amber-400" />
               <h2 className="text-base font-bold text-white tracking-tight">
-                Movimientos por Nivel Completos ({romDetail.learnset.length})
+                Movimientos por Nivel Completos ({activeLearnset.length})
               </h2>
             </div>
             {sgData && sgData.levelUpMoves.length > 0 && (
@@ -762,7 +983,7 @@ export const PokemonDetailPage: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
-            {romDetail.learnset.map(([lv, moveId]: [number, number], idx: number) => {
+            {activeLearnset.map(([lv, moveId]: [number, number], idx: number) => {
               const mv = getRomMoveById(moveId);
               if (!mv) return null;
               const isAddedInSG = pdfAddedMovesSet.has(mv.nameEn.toLowerCase().replace(/[^a-z0-9]/g, ''));
@@ -872,6 +1093,98 @@ export const PokemonDetailPage: React.FC = () => {
               Ver las {compatibleTms.length - 12} MTs/MOs restantes...
             </button>
           )}
+        </div>
+      )}
+
+      {/* Compatible Move Tutors (waza_oshie.bin) */}
+      {compatibleTutors.length > 0 && (
+        <div className="p-6 rounded-3xl bg-slate-900/60 border border-cyan-500/25 flex flex-col gap-4">
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
+            <div className="flex items-center gap-2">
+              <GraduationCap className="w-4 h-4 text-cyan-400" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                Tutores de Movimientos Compatibles ({compatibleTutors.length})
+              </h2>
+            </div>
+            <NavLink to="/pokedex?tab=tutors" className="text-xs text-cyan-400 hover:underline">
+              Ver catálogo de 52 Tutores →
+            </NavLink>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
+            {compatibleTutors.map(({ tutor, move }) => (
+              <button
+                key={tutor.index}
+                type="button"
+                onClick={() => openMoveModal(move.id)}
+                className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80 hover:border-cyan-500/40 transition-colors text-left cursor-pointer group"
+                title={`${move.descriptionEs} (${tutor.locationLabel})`}
+              >
+                <div className="min-w-0">
+                  <div className="text-xs font-bold text-slate-100 group-hover:text-cyan-300 truncate">
+                    {move.nameEs}
+                  </div>
+                  <div className="text-[10px] text-slate-400 truncate">
+                    {tutor.locationLabel}
+                  </div>
+                </div>
+                <div className="flex items-center gap-1.5 shrink-0">
+                  <Badge label={move.type} variant="type" className="text-[8px] px-1.5 py-0" />
+                  <span className="inline-flex items-center gap-0.5 font-mono text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/25">
+                    <Coins className="w-2.5 h-2.5" />
+                    {tutor.bpCost > 0 ? `${tutor.bpCost} PB` : '0 PB'}
+                  </span>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* Egg Moves (data/kowaza.narc) */}
+      {eggMovesList.length > 0 && (
+        <div className="p-6 rounded-3xl bg-slate-900/60 border border-emerald-500/25 flex flex-col gap-4">
+          <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-800 flex-wrap">
+            <div className="flex items-center gap-2">
+              <Egg className="w-4 h-4 text-emerald-400" />
+              <h2 className="text-base font-bold text-white tracking-tight">
+                Movimientos Huevo / Egg Moves ({eggMovesList.length})
+              </h2>
+            </div>
+            <span className="text-[11px] font-mono text-slate-400">
+              ROM data/kowaza.narc • Clic para ver detalles
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
+            {eggMovesList.map((mv) => {
+              const catInfo = CATEGORY_LABELS[mv.category] || CATEGORY_LABELS.Status;
+              return (
+                <button
+                  key={mv.id}
+                  type="button"
+                  onClick={() => openMoveModal(mv.id)}
+                  className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80 hover:border-emerald-500/40 transition-colors text-left cursor-pointer group"
+                  title={mv.descriptionEs}
+                >
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-slate-100 group-hover:text-emerald-300 truncate">
+                      {mv.nameEs}
+                    </div>
+                    <div className="text-[10px] font-mono text-slate-400 truncate">
+                      {mv.nameEn}
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-1 shrink-0">
+                    <Badge label={mv.type} variant="type" className="text-[8px] px-1.5 py-0" />
+                    <span className={`text-[8px] font-bold px-1.5 py-0.5 rounded border ${catInfo.color}`}>
+                      {catInfo.label}
+                    </span>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
         </div>
       )}
 
