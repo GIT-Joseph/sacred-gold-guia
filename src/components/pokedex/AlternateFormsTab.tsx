@@ -157,7 +157,7 @@ export const AlternateFormsTab: React.FC = () => {
                 </div>
 
                 {/* Stats Summary + SG diffs */}
-                <div className="grid grid-cols-6 gap-1.5 p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80 text-center">
+                <div className="grid grid-cols-3 sm:grid-cols-6 gap-1.5 p-2.5 rounded-xl bg-slate-950/75 border border-slate-800/80 text-center">
                   {statShortLabels.map(({ key, label }) => {
                     const val = fm.sacredGoldStats[key];
                     const diff = fm.difference[key];
