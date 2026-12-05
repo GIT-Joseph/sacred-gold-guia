@@ -14,6 +14,7 @@ export const ScrollToTop: React.FC = () => {
       params.has('table') ||
       params.has('tutor') ||
       params.has('trainer') ||
+      params.has('trade') ||
       params.has('event') ||
       params.has('code');
 

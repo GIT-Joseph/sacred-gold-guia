@@ -7,6 +7,7 @@ import {
   Swords, 
   GitFork, 
   Package, 
+  Repeat,
   ShieldAlert, 
   Terminal, 
   Sparkles,
@@ -27,6 +28,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
     { to: '/locations', label: 'Ubicaciones & Rutas', icon: MapPin },
     { to: '/evolutions', label: 'Evoluciones', icon: GitFork },
     { to: '/items', label: 'Objetos & MTs', icon: Package },
+    { to: '/trades', label: 'Intercambios In-Game', icon: Repeat },
     { to: '/events', label: 'Legendarios & Eventos', icon: Flame },
     { to: '/action-replay', label: 'Action Replay', icon: Terminal },
   ];

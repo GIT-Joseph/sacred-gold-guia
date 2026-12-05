@@ -6,6 +6,7 @@ import {
   Swords, 
   GitFork, 
   Package, 
+  Repeat,
   Flame, 
   Terminal, 
   Sparkles, 
@@ -18,15 +19,17 @@ import trainersData from '../data/trainers_levelcaps.json';
 import pokemonData from '../data/pokemon_changes.json';
 import locationsData from '../data/locations.json';
 import itemsData from '../data/items.json';
+import itemsRomData from '../data/items_rom.json';
+import tradesRomData from '../data/trades_rom.json';
 
 export const HomePage: React.FC = () => {
   const quickLinks = [
     {
       to: '/gyms',
       title: 'Gimnasios & Level Caps',
-      description: 'Líderes de Johto y Kanto, Alto Mando, Team Rocket, Máximo, Cintia y las 16 Revanchas del Dojo con habilidades e IVs de la ROM.',
+      description: 'Líderes de Johto y Kanto, Alto Mando, todos los Rivales, Team Rocket, 7 Chicas Kimono, Stat Trainers y Revanchas con habilidades e IVs de la ROM.',
       icon: Swords,
-      stat: '68 Combates',
+      stat: `${trainersData.length} Combates`,
       color: 'from-amber-500/20 to-orange-500/20',
       border: 'border-amber-500/30',
       iconColor: 'text-amber-400'
@@ -63,13 +66,23 @@ export const HomePage: React.FC = () => {
     },
     {
       to: '/items',
-      title: 'Objetos & MTs',
-      description: 'Ubicación de las 47 MTs relocalizadas, objetos de evolución disponibles antes de la Liga y fósiles gratuitos.',
+      title: 'Objetos, Tiendas & Catálogo',
+      description: `Ubicación de MTs, objetos de evolución, inventario real de tiendas Poké y catálogo completo de ${itemsRomData.totalItems} objetos de la ROM.`,
       icon: Package,
-      stat: '49 MTs / 29 Objetos',
+      stat: `${itemsData.tms.length} MTs / ${itemsRomData.totalItems} ROM`,
       color: 'from-pink-500/20 to-rose-500/20',
       border: 'border-pink-500/30',
       iconColor: 'text-pink-400'
+    },
+    {
+      to: '/trades',
+      title: 'Intercambios In-Game',
+      description: 'Los 13 registros de a/1/1/2: intercambios NPC, especiales de líderes, préstamos y recompensas de Orbe Unión verificadas en scripts.',
+      icon: Repeat,
+      stat: `${tradesRomData.totalEntries} Entradas ROM`,
+      color: 'from-cyan-500/20 to-sky-500/20',
+      border: 'border-cyan-500/30',
+      iconColor: 'text-cyan-400'
     },
     {
       to: '/events',
@@ -181,7 +194,7 @@ export const HomePage: React.FC = () => {
       <section>
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-xl font-bold text-white tracking-tight">Secciones Principales de la Guía</h2>
-          <span className="text-xs text-slate-500 font-mono">7 Categorías</span>
+          <span className="text-xs text-slate-500 font-mono">{quickLinks.length} Categorías</span>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

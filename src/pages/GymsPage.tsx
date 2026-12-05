@@ -62,6 +62,7 @@ const trainerImageKeyMap: Record<string, string> = {
   'eusine-rematch': 'eusine',
   'proton-radio-tower': 'proton',
   'proton-slowpoke-well': 'proton',
+  'proton-rematch': 'proton',
   'underground-rival-if-player-choose-cyndaquil': 'silver',
   'underground-rival-if-player-choose-chikorita': 'silver',
   'underground-rival-if-player-choose-totodile': 'silver',
@@ -71,46 +72,68 @@ const trainerImageKeyMap: Record<string, string> = {
   'silver-rematch-meganium': 'silver',
   'silver-rematch-typhlosion': 'silver',
   'silver-rematch-feraligatr': 'silver',
+  'cherrygrove-rival-chikorita': 'silver',
+  'cherrygrove-rival-cyndaquil': 'silver',
+  'cherrygrove-rival-totodile': 'silver',
+  'azalea-rival-chikorita': 'silver',
+  'azalea-rival-cyndaquil': 'silver',
+  'azalea-rival-totodile': 'silver',
+  'burned-tower-rival-bayleef': 'silver',
+  'burned-tower-rival-quilava': 'silver',
+  'burned-tower-rival-croconaw': 'silver',
+  'mt-moon-rival-meganium': 'silver',
+  'mt-moon-rival-typhlosion': 'silver',
+  'mt-moon-rival-feraligatr': 'silver',
+  'dragons-den-rival-meganium': 'silver',
+  'dragons-den-rival-typhlosion': 'silver',
+  'dragons-den-rival-feraligatr': 'silver',
+  'dragons-den-lance': 'lance',
+  'lance-rocket-hideout': 'lance',
+  'dragons-den-clair': 'clair',
 };
+
+type GymTabId =
+  | 'all'
+  | 'johto'
+  | 'league'
+  | 'kanto'
+  | 'rivals'
+  | 'rocket'
+  | 'kimono'
+  | 'stat_trainers'
+  | 'story'
+  | 'rematches';
 
 export const GymsPage: React.FC = () => {
   const [searchParams] = useSearchParams();
   const trainerParam = searchParams.get('trainer');
-  const [activeTab, setActiveTab] = useState<'all' | 'johto' | 'league' | 'kanto' | 'story' | 'rematches'>('all');
+  const [activeTab, setActiveTab] = useState<GymTabId>('all');
   const [searchTerm, setSearchTerm] = useState('');
   const [moveLang, setMoveLang] = useState<'both' | 'es' | 'en'>('both');
   const { openMoveModal } = useWikiModal();
 
   useEffect(() => {
     if (trainerParam) {
-      setActiveTab('all');
+      const target = (trainersData as any[]).find((t) => t.id === trainerParam);
+      if (target && target.category) {
+        setActiveTab(target.category as GymTabId);
+      } else {
+        setActiveTab('all');
+      }
       setSearchTerm('');
     }
   }, [trainerParam]);
 
   const highlightedId = useHighlightTarget(trainerParam, [activeTab]);
 
-  const filteredTrainers = (trainersData as any[]).filter((trainer) => {
-    const isRematchOrChamp = trainer.role.includes('Revancha') || trainer.role.includes('Especial');
+  const countByCategory = (cat: string) =>
+    (trainersData as any[]).filter((t) => t.category === cat).length;
 
-    if (activeTab === 'johto') {
-      if (isRematchOrChamp || trainer.region !== 'Johto' || trainer.role.includes('Alto Mando') || trainer.role.includes('Campeón') || trainer.role.includes('Rival') || trainer.role.includes('Historia') || trainer.role.includes('Rocket')) {
-        return false;
-      }
-    } else if (activeTab === 'league') {
-      if (isRematchOrChamp || (!trainer.role.includes('Alto Mando') && !trainer.role.includes('Campeón'))) {
-        return false;
-      }
-    } else if (activeTab === 'kanto') {
-      if (isRematchOrChamp || trainer.region !== 'Kanto') {
-        return false;
-      }
-    } else if (activeTab === 'story') {
-      if (isRematchOrChamp || (!trainer.role.includes('Rival') && !trainer.role.includes('Historia') && !trainer.role.includes('Rocket'))) {
-        return false;
-      }
-    } else if (activeTab === 'rematches') {
-      if (!isRematchOrChamp) {
+  const filteredTrainers = (trainersData as any[]).filter((trainer) => {
+    if (activeTab !== 'all') {
+      if (trainer.category) {
+        if (trainer.category !== activeTab) return false;
+      } else {
         return false;
       }
     }
@@ -119,6 +142,7 @@ export const GymsPage: React.FC = () => {
       const q = searchTerm.toLowerCase();
       const matchName = trainer.name.toLowerCase().includes(q);
       const matchRole = trainer.role.toLowerCase().includes(q);
+      const matchLocation = trainer.location && trainer.location.toLowerCase().includes(q);
       const matchPokemon = trainer.team.some((p: any) => {
         const matchSpecies = p.species.toLowerCase().includes(q);
         const matchAbility = p.ability && p.ability.toLowerCase().includes(q);
@@ -130,7 +154,7 @@ export const GymsPage: React.FC = () => {
       });
       const matchType = trainer.specialtyType.toLowerCase().includes(q);
       const matchBadge = trainer.badge && trainer.badge.toLowerCase().includes(q);
-      return matchName || matchRole || matchPokemon || matchType || matchBadge;
+      return matchName || matchRole || matchLocation || matchPokemon || matchType || matchBadge;
     }
 
     return true;
@@ -145,10 +169,10 @@ export const GymsPage: React.FC = () => {
           <span>Level Caps Oficiales + Equipos Extraídos de la ROM</span>
         </div>
         <h1 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
-          Líderes, Alto Mando, Rocket & Revanchas ({trainersData.length} Combates)
+          Líderes, Rivales, Rocket, Kimono & Stat Trainers ({trainersData.length} Combates)
         </h1>
         <p className="text-slate-400 text-sm mt-2 max-w-3xl leading-relaxed">
-          Consulta los <strong>Level Caps</strong> de cada combate principal junto con los <strong>Ejecutivos del Team Rocket, Giovanni, Máximo Peñas, Cintia y las 16 Revanchas del Dojo Azafrán</strong> extraídos directamente de la ROM, incluyendo su <strong>habilidad exacta</strong>, IVs y ataques bilingües.
+          Consulta los <strong>Level Caps</strong> y equipos reales extraídos de la ROM: <strong>Líderes de Johto y Kanto</strong>, <strong>Alto Mando</strong>, todos los encuentros del <strong>Rival Plata</strong> (incluyendo Cerezo, Azalea, Torre Quemada, Monte Moon y Doble Tag en Guarida Dragón), <strong>Team Rocket</strong>, las <strong>7 Chicas Kimono</strong>, <strong>Stat Trainers</strong> y <strong>Revanchas del Dojo</strong>.
         </p>
       </div>
 
@@ -157,11 +181,15 @@ export const GymsPage: React.FC = () => {
         <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
           {[
             { id: 'all', label: `Todos (${trainersData.length})` },
-            { id: 'johto', label: 'Gimnasios Johto (8)' },
-            { id: 'league', label: 'Liga Pokémon (5)' },
-            { id: 'kanto', label: 'Gimnasios Kanto & Rojo (9)' },
-            { id: 'story', label: 'Rivales, Rocket & Historia' },
-            { id: 'rematches', label: 'Revanchas Dojo & Campeones' },
+            { id: 'johto', label: `Gimnasios Johto (${countByCategory('johto')})` },
+            { id: 'league', label: `Liga Pokémon (${countByCategory('league')})` },
+            { id: 'kanto', label: `Kanto & Rojo (${countByCategory('kanto')})` },
+            { id: 'rivals', label: `Rivales & Tag (${countByCategory('rivals')})` },
+            { id: 'rocket', label: `Team Rocket (${countByCategory('rocket')})` },
+            { id: 'kimono', label: `Chicas Kimono (${countByCategory('kimono')})` },
+            { id: 'stat_trainers', label: `Stat Trainers (${countByCategory('stat_trainers')})` },
+            { id: 'story', label: `Historia & Especiales (${countByCategory('story')})` },
+            { id: 'rematches', label: `Revanchas Dojo & Liga (${countByCategory('rematches')})` },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -272,9 +300,15 @@ export const GymsPage: React.FC = () => {
                       <span className="text-xs text-slate-300 font-medium px-2 py-0.5 rounded-md bg-slate-800 border border-slate-700/60">
                         {trainer.specialtyType}
                       </span>
+                      {trainer.battleFormat === 'Doble (Tag)' && (
+                        <span className="text-xs text-cyan-300 font-semibold px-2 py-0.5 rounded-md bg-cyan-500/10 border border-cyan-500/30">
+                          Combate Doble Tag
+                        </span>
+                      )}
                     </div>
                     <p className="text-xs text-slate-400 mt-1">
                       {trainer.role} • Región: {trainer.region}
+                      {trainer.location ? ` • ${trainer.location}` : ''}
                     </p>
                   </div>
                 </div>
@@ -308,7 +342,7 @@ export const GymsPage: React.FC = () => {
                         className="p-3.5 rounded-2xl bg-slate-950/70 border border-slate-800/80 hover:border-slate-700 transition-all flex items-start gap-3"
                       >
                         <NavLink
-                          to={`/pokedex/${dexNum}`}
+                          to={pk.species === 'Rotom Calor' ? '/pokedex/479?form=rotom-heat' : `/pokedex/${dexNum}`}
                           className="w-14 h-14 shrink-0 rounded-xl bg-slate-900/80 border border-slate-800 p-1 flex items-center justify-center hover:border-amber-500/40 hover:scale-105 transition-all group"
                           title={`Ver ficha de ${pk.species}`}
                         >

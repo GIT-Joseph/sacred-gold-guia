@@ -515,7 +515,18 @@ export const pokemonNameToDex: Record<string, number> = {
   "misagmius": 429,
   "deoxys": 386,
   "giratina": 487,
-  "shaymin": 492
+  "shaymin": 492,
+  "rotomcalor": 479,
+  "rotomheat": 479,
+  "rotomlavado": 479,
+  "rotomwash": 479,
+  "rotomfro": 479,
+  "rotomfrio": 479,
+  "rotomfrost": 479,
+  "rotomventilador": 479,
+  "rotomfan": 479,
+  "rotomcorte": 479,
+  "rotommow": 479
 };
 
 export function getPokemonDexNumber(species: string): number {

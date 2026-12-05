@@ -1,4 +1,5 @@
 import itemsData from '../data/items.json';
+import itemsRomData from '../data/items_rom.json';
 import locationsData from '../data/locations.json';
 import eventsData from '../data/events.json';
 import movesRomData from '../data/moves_rom.json';
@@ -11,7 +12,7 @@ import pokemonFormsData from '../data/pokemon_forms_rom.json';
 import { RomMoveInfo } from './pokemonMoves';
 import { MoveTutorInfo, PokemonFormRom } from '../types/pokemon';
 
-export type ItemTabType = 'tms' | 'evolution' | 'stones' | 'key' | 'fossils';
+export type ItemTabType = 'tms' | 'evolution' | 'stones' | 'key' | 'fossils' | 'shops' | 'catalog';
 
 export interface WikiItemTarget {
   id: string;
@@ -132,6 +133,25 @@ const EVO_ALIASES: Record<string, string[]> = {
     ? ['Hueso Grueso', 'Bolaluminosa', 'Palo']
     : [];
   registerItem(it, 'fossils', aliases);
+});
+
+// Fallback registration for all 490 real ROM items in Catálogo ROM
+((itemsRomData as any).items as any[]).forEach((it) => {
+  const romSlug = `rom-${it.id}`;
+  const url = `/items?tab=catalog&item=${encodeURIComponent(romSlug)}`;
+  const target: WikiItemTarget = {
+    id: romSlug,
+    name: it.nameEs,
+    tab: 'catalog',
+    url,
+    location: it.buyPrice > 0 ? `Precio tienda: ${it.buyPrice}₽` : it.descriptionEs,
+    category: it.category,
+  };
+  itemRegistryById.set(romSlug, target);
+  const k = normKey(it.nameEs);
+  if (!itemRegistryByNormalizedName.has(k)) {
+    itemRegistryByNormalizedName.set(k, target);
+  }
 });
 
 export function resolveItemLink(nameOrCode: string | undefined | null): WikiItemTarget | null {

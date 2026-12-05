@@ -8,6 +8,17 @@ export interface TrainerPokemon {
   notes?: string;
 }
 
+export type TrainerCategory =
+  | 'johto'
+  | 'league'
+  | 'kanto'
+  | 'rivals'
+  | 'rocket'
+  | 'kimono'
+  | 'stat_trainers'
+  | 'story'
+  | 'rematches';
+
 export interface TrainerBattle {
   id: string;
   rawTitle: string;
@@ -16,6 +27,9 @@ export interface TrainerBattle {
   specialtyType: string;
   region: 'Johto' | 'Kanto';
   role: string;
+  category?: TrainerCategory;
+  battleFormat?: string;
+  location?: string;
   levelCap: number;
   romTrainerId?: number;
   team: TrainerPokemon[];

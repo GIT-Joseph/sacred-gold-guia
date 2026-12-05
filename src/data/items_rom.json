@@ -1,0 +1,4425 @@
+{
+  "totalItems": 490,
+  "items": [
+    {
+      "id": 1,
+      "nameEs": "Master Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "La Poké Ball definitiva. Atrapa cualquier Pokémon salvaje y no falla nunca."
+    },
+    {
+      "id": 2,
+      "nameEs": "Ultraball",
+      "category": "Poké Balls",
+      "buyPrice": 1200,
+      "sellPrice": 600,
+      "descriptionEs": "Poké Ball de rendimiento superior. Tiene más índice de éxito que la Superball."
+    },
+    {
+      "id": 3,
+      "nameEs": "Superball",
+      "category": "Poké Balls",
+      "buyPrice": 600,
+      "sellPrice": 300,
+      "descriptionEs": "Poké Ball de alto rendimiento. Tiene un índice de éxito superior al de la Poké Ball."
+    },
+    {
+      "id": 4,
+      "nameEs": "Poké Ball",
+      "category": "Poké Balls",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Dispositivo con diseño capsular que atrapa Pokémon salvajes. Se lanza como una bola contra el blanco."
+    },
+    {
+      "id": 5,
+      "nameEs": "Safari Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball con un diseño de camuflaje que se utiliza únicamente en el Gran Pantano."
+    },
+    {
+      "id": 6,
+      "nameEs": "Malla Ball",
+      "category": "Poké Balls",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Es algo distinta a las demás. Funciona especialmente bien con los Pokémon de tipo Agua y Bicho."
+    },
+    {
+      "id": 7,
+      "nameEs": "Buceo Ball",
+      "category": "Poké Balls",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Es algo distinta a las demás. Funciona especialmente bien con los Pokémon que viven en el mar."
+    },
+    {
+      "id": 8,
+      "nameEs": "Nido Ball",
+      "category": "Poké Balls",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Es algo distinta a las demás. Funciona especialmente bien con los Pokémon salvajes de menor nivel."
+    },
+    {
+      "id": 9,
+      "nameEs": "Acopio Ball",
+      "category": "Poké Balls",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Es algo distinta a las demás. Funciona especialmente bien con los Pokémon iguales a los que ya has capturado."
+    },
+    {
+      "id": 10,
+      "nameEs": "Turno Ball",
+      "category": "Poké Balls",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Una Poké Ball algo distinta que va mejorando su rendimiento con cada turno de combate."
+    },
+    {
+      "id": 11,
+      "nameEs": "Lujo Ball",
+      "category": "Poké Balls",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Acogedora Poké Ball que hace más amistosos a los Pokémon salvajes capturados."
+    },
+    {
+      "id": 12,
+      "nameEs": "Honor Ball",
+      "category": "Poké Balls",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Es una Poké Ball muy particular que se creó para conmemorar algún acontecimiento."
+    },
+    {
+      "id": 13,
+      "nameEs": "Ocaso Ball",
+      "category": "Poké Balls",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Es algo distinta. Hace que sea más fácil capturar Pokémon salvajes en la oscuridad."
+    },
+    {
+      "id": 14,
+      "nameEs": "Sana Ball",
+      "category": "Poké Balls",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Poké Ball curativa que restaura los PS de un Pokémon capturado y cura sus problemas de estado."
+    },
+    {
+      "id": 15,
+      "nameEs": "Veloz Ball",
+      "category": "Poké Balls",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Una Poké Ball algo distinta que potencia el índice de captura si se usa al inicio de un encuentro con Pokémon salvajes."
+    },
+    {
+      "id": 16,
+      "nameEs": "Gloria Ball",
+      "category": "Poké Balls",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Es una Poké Ball muy particular que se creó para conmemorar algún acontecimiento."
+    },
+    {
+      "id": 17,
+      "nameEs": "Poción",
+      "category": "Medicinas",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Medicina en espray que cura heridas y restaura 20 PS a un Pokémon."
+    },
+    {
+      "id": 18,
+      "nameEs": "Antídoto",
+      "category": "Medicinas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Medicina en espray que contrarresta los efectos del veneno en un Pokémon."
+    },
+    {
+      "id": 19,
+      "nameEs": "Antiquemar",
+      "category": "Medicinas",
+      "buyPrice": 250,
+      "sellPrice": 125,
+      "descriptionEs": "Medicina en espray que cura las quemaduras a un Pokémon."
+    },
+    {
+      "id": 20,
+      "nameEs": "Antihielo",
+      "category": "Medicinas",
+      "buyPrice": 250,
+      "sellPrice": 125,
+      "descriptionEs": "Medicina en espray que descongela un Pokémon."
+    },
+    {
+      "id": 21,
+      "nameEs": "Despertar",
+      "category": "Medicinas",
+      "buyPrice": 250,
+      "sellPrice": 125,
+      "descriptionEs": "Medicina en espray que libera un Pokémon de las garras del sueño."
+    },
+    {
+      "id": 22,
+      "nameEs": "Antiparaliz",
+      "category": "Medicinas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Medicina en espray que cura un Pokémon paralizado."
+    },
+    {
+      "id": 23,
+      "nameEs": "Restau. Todo",
+      "category": "Medicinas",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Medicina que restaura todos los PS y cura todos los problemas de estado de un Pokémon."
+    },
+    {
+      "id": 24,
+      "nameEs": "Máx. Poción",
+      "category": "Medicinas",
+      "buyPrice": 2500,
+      "sellPrice": 1250,
+      "descriptionEs": "Medicina en espray que cura heridas y restaura todos los PS de un Pokémon."
+    },
+    {
+      "id": 25,
+      "nameEs": "Hiperpoción",
+      "category": "Medicinas",
+      "buyPrice": 1200,
+      "sellPrice": 600,
+      "descriptionEs": "Medicina en espray que cura heridas y restaura 200 PS de un Pokémon."
+    },
+    {
+      "id": 26,
+      "nameEs": "Superpoción",
+      "category": "Medicinas",
+      "buyPrice": 700,
+      "sellPrice": 350,
+      "descriptionEs": "Medicina en espray que cura heridas y restaura 50 PS de un Pokémon."
+    },
+    {
+      "id": 27,
+      "nameEs": "Cura Total",
+      "category": "Medicinas",
+      "buyPrice": 600,
+      "sellPrice": 300,
+      "descriptionEs": "Medicina en espray que cura todos los problemas de estado de un Pokémon."
+    },
+    {
+      "id": 28,
+      "nameEs": "Revivir",
+      "category": "Medicinas",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Medicina que reanima a un Pokémon debilitado y restaura la mitad de sus PS."
+    },
+    {
+      "id": 29,
+      "nameEs": "Máx. Revivir",
+      "category": "Medicinas",
+      "buyPrice": 4000,
+      "sellPrice": 2000,
+      "descriptionEs": "Medicina que reanima a un Pokémon debilitado y restaura todos sus PS."
+    },
+    {
+      "id": 30,
+      "nameEs": "Agua Fresca",
+      "category": "Medicinas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Agua de alto contenido mineral que restaura 50 PS de un Pokémon."
+    },
+    {
+      "id": 31,
+      "nameEs": "Refresco",
+      "category": "Medicinas",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Chispeante bebida gaseosa que restaura 60 PS de un Pokémon."
+    },
+    {
+      "id": 32,
+      "nameEs": "Limonada",
+      "category": "Medicinas",
+      "buyPrice": 350,
+      "sellPrice": 175,
+      "descriptionEs": "Bebida dulce que restaura 80 PS de un Pokémon."
+    },
+    {
+      "id": 33,
+      "nameEs": "Leche Mu-mu",
+      "category": "Medicinas",
+      "buyPrice": 500,
+      "sellPrice": 250,
+      "descriptionEs": "Leche de alto valor nutritivo que restaura 100 PS de un Pokémon."
+    },
+    {
+      "id": 34,
+      "nameEs": "Polvoenergía",
+      "category": "Medicinas",
+      "buyPrice": 500,
+      "sellPrice": 250,
+      "descriptionEs": "Polvo medicinal muy amargo que restaura 50 PS de un Pokémon."
+    },
+    {
+      "id": 35,
+      "nameEs": "Raíz Energía",
+      "category": "Medicinas",
+      "buyPrice": 800,
+      "sellPrice": 400,
+      "descriptionEs": "Raíz muy amarga que restaura 200 PS de un Pokémon."
+    },
+    {
+      "id": 36,
+      "nameEs": "Pol. Curación",
+      "category": "Medicinas",
+      "buyPrice": 450,
+      "sellPrice": 225,
+      "descriptionEs": "Polvos muy amargos que curan todos los problemas de estado de un Pokémon."
+    },
+    {
+      "id": 37,
+      "nameEs": "Hierba Rev.",
+      "category": "Medicinas",
+      "buyPrice": 2800,
+      "sellPrice": 1400,
+      "descriptionEs": "Hierba muy amarga que reanima a un Pokémon debilitado y restaura todos sus PS."
+    },
+    {
+      "id": 38,
+      "nameEs": "Éter",
+      "category": "Medicinas",
+      "buyPrice": 1200,
+      "sellPrice": 600,
+      "descriptionEs": "Restaura un máximo de 10 PP del movimiento que elijas de un Pokémon."
+    },
+    {
+      "id": 39,
+      "nameEs": "Éter Máx.",
+      "category": "Medicinas",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Restaura completamente los PP del movimiento que elijas de un Pokémon."
+    },
+    {
+      "id": 40,
+      "nameEs": "Elixir",
+      "category": "Medicinas",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Restaura 10 PP de todos los movimientos aprendidos por un Pokémon."
+    },
+    {
+      "id": 41,
+      "nameEs": "Elixir Máx.",
+      "category": "Medicinas",
+      "buyPrice": 4500,
+      "sellPrice": 2250,
+      "descriptionEs": "Restaura completamente los PP de todos los movimientos aprendidos por el Pokémon elegido."
+    },
+    {
+      "id": 42,
+      "nameEs": "Galleta Lava",
+      "category": "Medicinas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Dulce típico de Pueblo Lavacalda que cura todos los problemas de estado de un Pokémon."
+    },
+    {
+      "id": 43,
+      "nameEs": "Zumo de Baya",
+      "category": "Medicinas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Zumo de Bayas 100% natural que restaura 20 PS de un Pokémon."
+    },
+    {
+      "id": 44,
+      "nameEs": "Cen. Sagrada",
+      "category": "Medicinas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Reanima completamente a los Pokémon debilitados y restaura todos sus PS."
+    },
+    {
+      "id": 45,
+      "nameEs": "Más PS",
+      "category": "Medicinas",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Nutritiva bebida que aumenta los PS de un Pokémon."
+    },
+    {
+      "id": 46,
+      "nameEs": "Proteína",
+      "category": "Medicinas",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Nutritiva bebida que aumenta el Ataque de un Pokémon."
+    },
+    {
+      "id": 47,
+      "nameEs": "Hierro",
+      "category": "Medicinas",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Nutritiva bebida que aumenta la Defensa de un Pokémon."
+    },
+    {
+      "id": 48,
+      "nameEs": "Carburante",
+      "category": "Medicinas",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Nutritiva bebida que sube la Velocidad de un Pokémon."
+    },
+    {
+      "id": 49,
+      "nameEs": "Calcio",
+      "category": "Medicinas",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Nutritiva bebida que sube el Ataque Especial de un Pokémon."
+    },
+    {
+      "id": 50,
+      "nameEs": "Carameloraro",
+      "category": "Medicinas",
+      "buyPrice": 4800,
+      "sellPrice": 2400,
+      "descriptionEs": "Caramelo energético que sube a un Pokémon de nivel."
+    },
+    {
+      "id": 51,
+      "nameEs": "Más PP",
+      "category": "Medicinas",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Aumenta ligeramente los PP máximos del movimiento que elijas de un Pokémon."
+    },
+    {
+      "id": 52,
+      "nameEs": "Zinc",
+      "category": "Medicinas",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Nutritiva bebida que aumenta la Defensa Especial de un Pokémon."
+    },
+    {
+      "id": 53,
+      "nameEs": "Máx. PP",
+      "category": "Medicinas",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Aumenta hasta el límite los PP máximos del movimiento que elijas de un Pokémon."
+    },
+    {
+      "id": 54,
+      "nameEs": "Barrita Plus",
+      "category": "Medicinas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Especialidad de la Vieja Mansión. Cura los problemas de estado de un Pokémon."
+    },
+    {
+      "id": 55,
+      "nameEs": "Protec. Esp.",
+      "category": "Combate",
+      "buyPrice": 700,
+      "sellPrice": 350,
+      "descriptionEs": "Evita que bajen las características del equipo Pokémon durante cinco turnos."
+    },
+    {
+      "id": 56,
+      "nameEs": "Directo",
+      "category": "Combate",
+      "buyPrice": 650,
+      "sellPrice": 325,
+      "descriptionEs": "Aumenta el índice de golpe crítico en combate. Al cambiar de Pokémon, el efecto desaparece."
+    },
+    {
+      "id": 57,
+      "nameEs": "Ataque X",
+      "category": "Combate",
+      "buyPrice": 500,
+      "sellPrice": 250,
+      "descriptionEs": "Aumenta el Ataque en combate. Al cambiar de Pokémon, el efecto desaparece."
+    },
+    {
+      "id": 58,
+      "nameEs": "Defensa X",
+      "category": "Combate",
+      "buyPrice": 550,
+      "sellPrice": 275,
+      "descriptionEs": "Aumenta la Defensa en combate. Al cambiar de Pokémon, el efecto desaparece."
+    },
+    {
+      "id": 59,
+      "nameEs": "Velocidad X",
+      "category": "Combate",
+      "buyPrice": 350,
+      "sellPrice": 175,
+      "descriptionEs": "Aumenta la Velocidad en combate. Al cambiar de Pokémon, el efecto desaparece."
+    },
+    {
+      "id": 60,
+      "nameEs": "Precisión X",
+      "category": "Combate",
+      "buyPrice": 950,
+      "sellPrice": 475,
+      "descriptionEs": "Aumenta la precisión de los ataques en combate. Al cambiar de Pokémon, el efecto desaparece."
+    },
+    {
+      "id": 61,
+      "nameEs": "Especial X",
+      "category": "Combate",
+      "buyPrice": 350,
+      "sellPrice": 175,
+      "descriptionEs": "Aumenta el Ataque Especial en combate. Al cambiar de Pokémon, el efecto desaparece."
+    },
+    {
+      "id": 62,
+      "nameEs": "Def. Esp. X",
+      "category": "Combate",
+      "buyPrice": 350,
+      "sellPrice": 175,
+      "descriptionEs": "Aumenta la Defensa Especial en combate. Al cambiar de Pokémon, el efecto desaparece."
+    },
+    {
+      "id": 63,
+      "nameEs": "Poké Muñeco",
+      "category": "Combate",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Un muñeco que atrae a los Pokémon. Puedes utilizarlo para huir de un combate con un Pokémon salvaje."
+    },
+    {
+      "id": 64,
+      "nameEs": "Cola Skitty",
+      "category": "Combate",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Atrae a los Pokémon y sirve para huir de un combate con un Pokémon salvaje."
+    },
+    {
+      "id": 65,
+      "nameEs": "Flauta Azul",
+      "category": "Combate",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Flauta de cristal azul cuya melodía despierta a los Pokémon dormidos."
+    },
+    {
+      "id": 66,
+      "nameEs": "Fl. Amarilla",
+      "category": "Combate",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Flauta de cristal amarillo que espabila a los Pokémon confusos."
+    },
+    {
+      "id": 67,
+      "nameEs": "Flauta Roja",
+      "category": "Combate",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Flauta de cristal rojo que libera a un Pokémon del enamoramiento."
+    },
+    {
+      "id": 68,
+      "nameEs": "Flauta Negra",
+      "category": "Objetos",
+      "buyPrice": 400,
+      "sellPrice": 200,
+      "descriptionEs": "Flauta de cristal negra cuya melodía ayuda a reducir las probabilidades de encontrarse con Pokémon salvajes."
+    },
+    {
+      "id": 69,
+      "nameEs": "Fl. Blanca",
+      "category": "Objetos",
+      "buyPrice": 500,
+      "sellPrice": 250,
+      "descriptionEs": "Flauta de cristal blanca cuya melodía ayuda a aumentar las probabilidades de encontrarse con Pokémon salvajes."
+    },
+    {
+      "id": 70,
+      "nameEs": "Sal Cardumen",
+      "category": "Objetos",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Sal pura y de sabor intenso procedente de las profundidades de la Cueva Cardumen."
+    },
+    {
+      "id": 71,
+      "nameEs": "C. Cardumen",
+      "category": "Objetos",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Hermosa concha marina hallada en lo más profundo de la Cueva Cardumen. Tiene rayas azules y blancas."
+    },
+    {
+      "id": 72,
+      "nameEs": "Parte Roja",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Parece formar parte de algún tipo de herramienta antigua."
+    },
+    {
+      "id": 73,
+      "nameEs": "Parte Azul",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Parece formar parte de algún tipo de herramienta antigua."
+    },
+    {
+      "id": 74,
+      "nameEs": "P. Amarilla",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Parece formar parte de algún tipo de herramienta antigua."
+    },
+    {
+      "id": 75,
+      "nameEs": "Parte Verde",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Parece formar parte de algún tipo de herramienta antigua."
+    },
+    {
+      "id": 76,
+      "nameEs": "Superrepel",
+      "category": "Objetos",
+      "buyPrice": 500,
+      "sellPrice": 250,
+      "descriptionEs": "Repele Pokémon salvajes débiles en un recorrido de 200 pasos."
+    },
+    {
+      "id": 77,
+      "nameEs": "Máx. Repel",
+      "category": "Objetos",
+      "buyPrice": 700,
+      "sellPrice": 350,
+      "descriptionEs": "Repele Pokémon salvajes débiles en un recorrido de 250 pasos."
+    },
+    {
+      "id": 78,
+      "nameEs": "Cuerda Huida",
+      "category": "Objetos",
+      "buyPrice": 550,
+      "sellPrice": 275,
+      "descriptionEs": "Cuerda larga y resistente que sirve para huir de cuevas y sitios cerrados en general."
+    },
+    {
+      "id": 79,
+      "nameEs": "Repelente",
+      "category": "Objetos",
+      "buyPrice": 350,
+      "sellPrice": 175,
+      "descriptionEs": "Repele Pokémon salvajes débiles en un recorrido de 100 pasos."
+    },
+    {
+      "id": 80,
+      "nameEs": "Piedra Solar",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Es roja como el núcleo del sol."
+    },
+    {
+      "id": 81,
+      "nameEs": "Piedra Lunar",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Es negra como el azabache."
+    },
+    {
+      "id": 82,
+      "nameEs": "Piedra Fuego",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Es amarilla con una marca naranja."
+    },
+    {
+      "id": 83,
+      "nameEs": "Piedratrueno",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Tiene dibujado un rayo."
+    },
+    {
+      "id": 84,
+      "nameEs": "Piedra Agua",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Es de color azul, como el agua."
+    },
+    {
+      "id": 85,
+      "nameEs": "Piedra Hoja",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Curiosa piedra que hace evolucionar a determinadas especies de Pokémon. Tiene dibujada una hoja."
+    },
+    {
+      "id": 86,
+      "nameEs": "Mini Seta",
+      "category": "Objetos",
+      "buyPrice": 500,
+      "sellPrice": 250,
+      "descriptionEs": "Seta pequeña y poco común bastante popular entre determinados grupos de gourmets."
+    },
+    {
+      "id": 87,
+      "nameEs": "Seta Grande",
+      "category": "Objetos",
+      "buyPrice": 5000,
+      "sellPrice": 2500,
+      "descriptionEs": "Seta grande y poco común muy popular entre determinados grupos de gourmets."
+    },
+    {
+      "id": 88,
+      "nameEs": "Perla",
+      "category": "Objetos",
+      "buyPrice": 1400,
+      "sellPrice": 700,
+      "descriptionEs": "Brillante perla plateada de tamaño más bien pequeño que no alcanza mucho precio en las tiendas."
+    },
+    {
+      "id": 89,
+      "nameEs": "Perla Grande",
+      "category": "Objetos",
+      "buyPrice": 7500,
+      "sellPrice": 3750,
+      "descriptionEs": "Brillante perla plateada de gran tamaño que puede venderse a buen precio en las tiendas."
+    },
+    {
+      "id": 90,
+      "nameEs": "Polvoestelar",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Bonita arena roja de tacto sedoso que alcanza un alto precio en las tiendas."
+    },
+    {
+      "id": 91,
+      "nameEs": "Tr. Estrella",
+      "category": "Objetos",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Fragmento de una bonita gema roja que puede venderse muy caro en las tiendas."
+    },
+    {
+      "id": 92,
+      "nameEs": "Pepita",
+      "category": "Objetos",
+      "buyPrice": 10000,
+      "sellPrice": 5000,
+      "descriptionEs": "Pepita de oro puro que desprende un brillo espectacular. Puede venderse muy cara en las tiendas."
+    },
+    {
+      "id": 93,
+      "nameEs": "Esc. Corazón",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Bella escama con forma de corazón que brilla con los colores del arcoíris. Es muy poco común."
+    },
+    {
+      "id": 94,
+      "nameEs": "Miel",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Su delicioso aroma atrae a Pokémon salvajes si se usa en zonas de hierba alta, cuevas o árboles especiales."
+    },
+    {
+      "id": 95,
+      "nameEs": "Abono Rápido",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Un fertilizante que se usa en tierra suelta. Acelera el crecimiento de las Bayas, pero también seca el suelo."
+    },
+    {
+      "id": 96,
+      "nameEs": "Abono Lento",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Fertilizante para tierra suelta que ralentiza el crecimiento de las Bayas y seca el suelo lentamente."
+    },
+    {
+      "id": 97,
+      "nameEs": "Ab. Fijador",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Fertilizante para tierra suelta que retrasa la caída de las Bayas maduras."
+    },
+    {
+      "id": 98,
+      "nameEs": "Abono Brote",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Fertilizante para tierra suelta que hace que broten más plantas nuevas de las plantas marchitas."
+    },
+    {
+      "id": 99,
+      "nameEs": "Fósil Raíz",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Fósil de un Pokémon ancestral que vivió en el fondo del mar. Parece ser parte de una raíz."
+    },
+    {
+      "id": 100,
+      "nameEs": "Fósil Garra",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Fósil de un Pokémon ancestral que vivió en el fondo del mar. Parece ser parte de una garra."
+    },
+    {
+      "id": 101,
+      "nameEs": "Fósil Helix",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Fósil de un Pokémon ancestral que vivió en el fondo del mar. Parece ser un fragmento de concha marina."
+    },
+    {
+      "id": 102,
+      "nameEs": "Fósil Domo",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Fósil de un Pokémon ancestral que vivió en el fondo del mar. Parece ser un fragmento de concha."
+    },
+    {
+      "id": 103,
+      "nameEs": "Ámbar Viejo",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Fragmento de ámbar que contiene información genética de un Pokémon ancestral. Es de color amarillo."
+    },
+    {
+      "id": 104,
+      "nameEs": "Fósil Coraza",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Fósil de un Pokémon prehistórico terrestre. Parece ser un fragmento del cuello."
+    },
+    {
+      "id": 105,
+      "nameEs": "Fósil Cráneo",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Fósil de un Pokémon prehistórico terrestre. Parece ser parte de una cabeza."
+    },
+    {
+      "id": 106,
+      "nameEs": "Hueso Raro",
+      "category": "Objetos",
+      "buyPrice": 10000,
+      "sellPrice": 5000,
+      "descriptionEs": "Un hueso de gran valor arqueológico que puede alcanzar un alto precio en las tiendas."
+    },
+    {
+      "id": 107,
+      "nameEs": "Piedra Día",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Una piedra peculiar que hace evolucionar a algunos Pokémon. Tiene un brillo espectacular."
+    },
+    {
+      "id": 108,
+      "nameEs": "Piedra Noche",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Una piedra peculiar que hace evolucionar a algunos Pokémon. Es oscura como la noche."
+    },
+    {
+      "id": 109,
+      "nameEs": "Piedra Alba",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Una piedra peculiar que hace evolucionar a algunos Pokémon. Brilla como un lucero."
+    },
+    {
+      "id": 110,
+      "nameEs": "Piedra Oval",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Una piedra peculiar que hace evolucionar a algunos Pokémon. Tiene forma de huevo."
+    },
+    {
+      "id": 111,
+      "nameEs": "P. Espíritu",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Se dice que al tirarla a un pozo, pasan cosas extrañas... A veces se oyen voces en su interior."
+    },
+    {
+      "id": 112,
+      "nameEs": "Griseosfera",
+      "category": "Objetos",
+      "buyPrice": 10000,
+      "sellPrice": 5000,
+      "descriptionEs": "Una esfera brillante que potencia los ataques de tipo Dragón y Fantasma. Debe llevarla Giratina."
+    },
+    {
+      "id": 135,
+      "nameEs": "Diamansfera",
+      "category": "Objetos",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Una esfera brillante que potencia los movimientos de tipo Acero y Dragón. Debe llevarla Dialga."
+    },
+    {
+      "id": 136,
+      "nameEs": "Lustresfera",
+      "category": "Objetos",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Una bonita esfera que potencia los movimientos de tipo Dragón y Agua. Debe llevarla Palkia."
+    },
+    {
+      "id": 137,
+      "nameEs": "Carta Hierba",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con un estampado de hierba. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 138,
+      "nameEs": "Carta Fuego",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con los colores del fuego. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 139,
+      "nameEs": "Carta Pompas",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con una imagen de burbujas. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 140,
+      "nameEs": "Carta Flores",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con un bonito estampado floral. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 141,
+      "nameEs": "Carta Mina",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con la imagen de una mina de carbón poco iluminada. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 142,
+      "nameEs": "Carta Acero",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con un estupendo diseño de estilo industrial. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 143,
+      "nameEs": "Car. Corazón",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con un estampado de corazones. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 144,
+      "nameEs": "Carta Nieve",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con la imagen de un bonito mundo cubierto de nieve. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 145,
+      "nameEs": "Car. Sideral",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con la imagen de una galaxia. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 146,
+      "nameEs": "Carta Aérea",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con el diseño tradicional del correo aéreo. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 147,
+      "nameEs": "Car. Mosaico",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con un mosaico de arcoíris. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 148,
+      "nameEs": "Carta Pared",
+      "category": "Cartas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Carta con la imagen de una pared de ladrillos. Haz que la entregue un Pokémon."
+    },
+    {
+      "id": 149,
+      "nameEs": "Baya Zreza",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para recuperarse de la parálisis."
+    },
+    {
+      "id": 150,
+      "nameEs": "Baya Atania",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para despertar del sueño."
+    },
+    {
+      "id": 151,
+      "nameEs": "Baya Meloc",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para curarse del envenenamiento."
+    },
+    {
+      "id": 152,
+      "nameEs": "Baya Safre",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para curarse las quemaduras."
+    },
+    {
+      "id": 153,
+      "nameEs": "Baya Perasi",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para descongelarse."
+    },
+    {
+      "id": 154,
+      "nameEs": "Baya Zanama",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para restaurar 10 PP de un movimiento."
+    },
+    {
+      "id": 155,
+      "nameEs": "Baya Aranja",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para restaurar 10 PS."
+    },
+    {
+      "id": 156,
+      "nameEs": "Baya Caquic",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para salir del estado de confusión."
+    },
+    {
+      "id": 157,
+      "nameEs": "Baya Ziuela",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para recuperarse de problemas de estado."
+    },
+    {
+      "id": 158,
+      "nameEs": "Baya Zidra",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para restaurar algunos PS."
+    },
+    {
+      "id": 159,
+      "nameEs": "Baya Higog",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para restaurar algunos PS. Su sabor picante puede causar confusión."
+    },
+    {
+      "id": 160,
+      "nameEs": "Baya Wiki",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para restaurar algunos PS. Su sabor algo seco puede causar confusión."
+    },
+    {
+      "id": 161,
+      "nameEs": "Baya Ango",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para restaurar algunos PS. Su sabor dulce puede causar confusión."
+    },
+    {
+      "id": 162,
+      "nameEs": "Baya Guaya",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para restaurar algunos PS. Su sabor amargo puede causar confusión."
+    },
+    {
+      "id": 163,
+      "nameEs": "Baya Pabaya",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Los Pokémon pueden llevarla o usarla para restaurar algunos PS. Su sabor ácido puede causar confusión."
+    },
+    {
+      "id": 164,
+      "nameEs": "Baya Frambu",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 165,
+      "nameEs": "Baya Oram",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 166,
+      "nameEs": "Baya Latano",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 167,
+      "nameEs": "Baya Peragu",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 168,
+      "nameEs": "Baya Pinia",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 169,
+      "nameEs": "Baya Grana",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la usas con un Pokémon, te ganas su amistad, pero también reduces sus PS al subir de nivel."
+    },
+    {
+      "id": 170,
+      "nameEs": "Baya Algama",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la usas con un Pokémon, te ganas su amistad, pero también reduces su Ataque al subir de nivel."
+    },
+    {
+      "id": 171,
+      "nameEs": "Baya Ispero",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la usas con un Pokémon, te ganas su amistad, pero también reduces su Defensa al subir de nivel."
+    },
+    {
+      "id": 172,
+      "nameEs": "Baya Meluce",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la usas con un Pokémon, te ganas su amistad, pero también reduces su Ataque Especial al subir de nivel."
+    },
+    {
+      "id": 173,
+      "nameEs": "Baya Uvav",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la usas con un Pokémon, te ganas su amistad, pero también reduces su Defensa Especial al subir de nivel."
+    },
+    {
+      "id": 174,
+      "nameEs": "Baya Tamate",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la usas con un Pokémon, te ganas su amistad, pero también reduces su Velocidad al subir de nivel."
+    },
+    {
+      "id": 175,
+      "nameEs": "Baya Mais",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 176,
+      "nameEs": "Baya Aostan",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 177,
+      "nameEs": "Baya Rautan",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 178,
+      "nameEs": "Baya Monli",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 179,
+      "nameEs": "Baya Wikano",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 180,
+      "nameEs": "Baya Plama",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 181,
+      "nameEs": "Baya Sambia",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 182,
+      "nameEs": "Baya Rudion",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 183,
+      "nameEs": "Baya Andano",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los famosos ingredientes para preparar Pokochos, los dulces para Pokémon de la región de Sinnoh."
+    },
+    {
+      "id": 184,
+      "nameEs": "Baya Caoca",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Fuego."
+    },
+    {
+      "id": 185,
+      "nameEs": "Baya Pasio",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Agua."
+    },
+    {
+      "id": 186,
+      "nameEs": "Baya Gualot",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Eléctrico."
+    },
+    {
+      "id": 187,
+      "nameEs": "Baya Tamar",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Planta."
+    },
+    {
+      "id": 188,
+      "nameEs": "Baya Rimoya",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Hielo."
+    },
+    {
+      "id": 189,
+      "nameEs": "Baya Pomaro",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Lucha."
+    },
+    {
+      "id": 190,
+      "nameEs": "Baya Kebia",
+      "category": "Bayas",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Veneno."
+    },
+    {
+      "id": 191,
+      "nameEs": "Baya Acardo",
+      "category": "Bayas",
+      "buyPrice": 10,
+      "sellPrice": 5,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Tierra."
+    },
+    {
+      "id": 192,
+      "nameEs": "Baya Kouba",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Volador."
+    },
+    {
+      "id": 193,
+      "nameEs": "Baya Payapa",
+      "category": "Bayas",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Psíquico."
+    },
+    {
+      "id": 194,
+      "nameEs": "Baya Yecana",
+      "category": "Bayas",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Bicho."
+    },
+    {
+      "id": 195,
+      "nameEs": "Baya Alcho",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Roca."
+    },
+    {
+      "id": 196,
+      "nameEs": "Baya Drasi",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Fantasma."
+    },
+    {
+      "id": 197,
+      "nameEs": "Baya Anjiro",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Dragón."
+    },
+    {
+      "id": 198,
+      "nameEs": "Baya Dillo",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Siniestro."
+    },
+    {
+      "id": 199,
+      "nameEs": "Baya Baribá",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques supereficaces de tipo Acero."
+    },
+    {
+      "id": 200,
+      "nameEs": "Baya Chilan",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon, debilita ataques de tipo Normal de un enemigo."
+    },
+    {
+      "id": 201,
+      "nameEs": "Baya Lichi",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon, le subirá el Ataque en un momento de apuro."
+    },
+    {
+      "id": 202,
+      "nameEs": "Baya Gonlan",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Si la lleva un Pokémon, le subirá la Defensa en un momento de apuro."
+    },
+    {
+      "id": 203,
+      "nameEs": "Baya Aslac",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Si la lleva un Pokémon, le subirá la Velocidad en un momento de apuro."
+    },
+    {
+      "id": 204,
+      "nameEs": "Baya Yapati",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Si la lleva un Pokémon, le subirá el Ataque Especial en un momento de apuro."
+    },
+    {
+      "id": 205,
+      "nameEs": "Baya Aricoc",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Si la lleva un Pokémon, le subirá la Defensa Especial en un momento de apuro."
+    },
+    {
+      "id": 206,
+      "nameEs": "Baya Zonlan",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Si la lleva un Pokémon, subirá su capacidad de dar un golpe crítico en un momento de apuro."
+    },
+    {
+      "id": 207,
+      "nameEs": "Baya Arabol",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Si la lleva un Pokémon, aumenta drásticamente una característica en un momento de apuro."
+    },
+    {
+      "id": 208,
+      "nameEs": "Baya Enigma",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Restaura los PS de un Pokémon si la lleva cuando le alcanza un ataque supereficaz."
+    },
+    {
+      "id": 209,
+      "nameEs": "Baya Lagro",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Cuando la lleve un Pokémon, le subirá la precisión de un movimiento en un momento de apuro."
+    },
+    {
+      "id": 210,
+      "nameEs": "Baya Chiri",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "El Pokémon que la lleve podrá actuar en primer lugar una vez cuando se encuentre en un momento de apuro."
+    },
+    {
+      "id": 211,
+      "nameEs": "Baya Jaboca",
+      "category": "Bayas",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si la lleva un Pokémon cuando un enemigo lanza un ataque físico, este también recibirá daño."
+    },
+    {
+      "id": 212,
+      "nameEs": "Baya Magua",
+      "category": "Bayas",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Si la lleva un Pokémon cuando un enemigo lanza un Ataque Especial, este también recibirá daño."
+    },
+    {
+      "id": 213,
+      "nameEs": "Polvo Brillo",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Lanza un destello que baja la precisión del enemigo. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 214,
+      "nameEs": "Hier. Blanca",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Restaura cualquier característica debilitada en combate. Solo se puede usar una vez. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 215,
+      "nameEs": "Brazal Firme",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Sólido y pesado brazal que fomenta el crecimiento pero reduce la Velocidad. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 216,
+      "nameEs": "Repartir Exp.",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "El Pokémon que lo lleva obtiene parte de los Puntos de Exp. conseguidos en el combate sin participar en él."
+    },
+    {
+      "id": 217,
+      "nameEs": "Garra Rápida",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Garra ligera y afilada que permite que el Pokémon que la lleve ataque el primero ocasionalmente."
+    },
+    {
+      "id": 218,
+      "nameEs": "Camp. Alivio",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Una campana con un tañido calmante que reconforta al Pokémon que la lleva y lo vuelve más amistoso."
+    },
+    {
+      "id": 219,
+      "nameEs": "Hier. Mental",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "El Pokémon que la lleve se libera del enamoramiento. Solo puede usarse una vez."
+    },
+    {
+      "id": 220,
+      "nameEs": "Cin. Elegida",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Aumenta el Ataque pero solo permite usar un tipo de movimiento. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 221,
+      "nameEs": "Roca del Rey",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Puede hacer retroceder al enemigo cuando el Pokémon que la lleva le hiera."
+    },
+    {
+      "id": 222,
+      "nameEs": "Polvo Plata",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Polvo de brillo argénteo que fortalece los ataques de tipo Bicho. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 223,
+      "nameEs": "Mon. Amuleto",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si el Pokémon que la lleva lucha en un combate, duplica las ganancias."
+    },
+    {
+      "id": 224,
+      "nameEs": "Amuleto",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Si lo lleva el primer Pokémon del equipo, se reduce la probabilidad de que se acerquen Pokémon salvajes."
+    },
+    {
+      "id": 225,
+      "nameEs": "Rocío Bondad",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Un orbe fantástico que debe llevar Latios o Latias. Sube el Ataque Especial y la Defensa Especial."
+    },
+    {
+      "id": 226,
+      "nameEs": "Diente Mar.",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Tiene el brillo afilado de la plata y debe llevarlo Clamperl. Sube el Ataque Especial."
+    },
+    {
+      "id": 227,
+      "nameEs": "Escama Mar.",
+      "category": "Objetos",
+      "buyPrice": 9800,
+      "sellPrice": 4900,
+      "descriptionEs": "Tiene un débil brillo rosado y debe llevarla Clamperl. Sube la Defensa Especial."
+    },
+    {
+      "id": 228,
+      "nameEs": "Bola Humo",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Debe llevarla un Pokémon. Permite huir de combates contra Pokémon salvajes."
+    },
+    {
+      "id": 229,
+      "nameEs": "Piedraeterna",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "El Pokémon que lleve esta piedra mágica no evolucionará."
+    },
+    {
+      "id": 230,
+      "nameEs": "Cinta Focus",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "El Pokémon que la lleve puede resistir un golpe que potencialmente lo dejaría K.O. y quedarse con un PS."
+    },
+    {
+      "id": 231,
+      "nameEs": "Huevo Suerte",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Es un huevo lleno de felicidad que te hará ganar Puntos de Experiencia extra en combate. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 232,
+      "nameEs": "Periscopio",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "Su lente aumenta la posibilidad que tiene el Pokémon que lo lleva de conseguir un golpe crítico."
+    },
+    {
+      "id": 233,
+      "nameEs": "Rev. Metálico",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "Película metálica que fortalece los ataques de tipo Acero. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 234,
+      "nameEs": "Restos",
+      "category": "Objetos",
+      "buyPrice": 10,
+      "sellPrice": 5,
+      "descriptionEs": "Restauran gradualmente los PS del Pokémon que los lleva durante el combate."
+    },
+    {
+      "id": 235,
+      "nameEs": "Escamadragón",
+      "category": "Objetos",
+      "buyPrice": 10,
+      "sellPrice": 5,
+      "descriptionEs": "Una gruesa y resistente escama que pueden llevar los Pokémon de tipo Dragón cuando son capturados."
+    },
+    {
+      "id": 236,
+      "nameEs": "Bolaluminosa",
+      "category": "Objetos",
+      "buyPrice": 500,
+      "sellPrice": 250,
+      "descriptionEs": "Asombrosa esfera que debe llevar Pikachu y que aumenta el Ataque y el Ataque Especial."
+    },
+    {
+      "id": 237,
+      "nameEs": "Arena Fina",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarla un Pokémon. La suavidad de la arena fortalece los movimientos de tipo Tierra."
+    },
+    {
+      "id": 238,
+      "nameEs": "Piedra Dura",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Debe llevarla un Pokémon. La robustez de la piedra fortalece los movimientos de tipo Roca."
+    },
+    {
+      "id": 239,
+      "nameEs": "Sem. Milagro",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Debe llevarla un Pokémon. La vitalidad de la semilla fortalece los movimientos de tipo Planta."
+    },
+    {
+      "id": 240,
+      "nameEs": "Gafas de Sol",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Debe llevarlas un Pokémon. Fortalecen los movimientos de tipo Siniestro."
+    },
+    {
+      "id": 241,
+      "nameEs": "Cint. Negro",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Debe llevarlo un Pokémon. Aumenta la decisión y fortalece los movimientos de tipo Lucha."
+    },
+    {
+      "id": 242,
+      "nameEs": "Imán",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Debe llevarlo un Pokémon. Su potente magnetismo fortalece los movimientos de tipo Eléctrico."
+    },
+    {
+      "id": 243,
+      "nameEs": "Agua Mística",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Gema con forma de lágrima que fortalece los movimientos de tipo Agua. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 244,
+      "nameEs": "Pico Afilado",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Pico largo y afilado que aumenta la potencia de los movimientos de tipo Volador. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 245,
+      "nameEs": "Flecha Ven.",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Flecha venenosa que refuerza los movimientos de tipo Veneno. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 246,
+      "nameEs": "Antiderretir",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Fragmento de hielo que repele el calor y fortalece los movimientos de tipo Hielo. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 247,
+      "nameEs": "Hechizo",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Misterioso y oscuro objeto que refuerza los movimientos de tipo Fantasma. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 248,
+      "nameEs": "Cuchara Tor.",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Cuchara llena de energía telequinética que potencia los movimientos de tipo Psíquico. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 249,
+      "nameEs": "Carbón",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Actúa como combustible y potencia la energía de los movimientos de tipo Fuego. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 250,
+      "nameEs": "Colmillodrag.",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Colmillo de gran dureza que refuerza los movimientos de tipo Dragón. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 251,
+      "nameEs": "Pañuelo Seda",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "La delicadeza del pañuelo fortalece los movimientos de tipo Normal. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 252,
+      "nameEs": "Mejora",
+      "category": "Objetos",
+      "buyPrice": 10,
+      "sellPrice": 5,
+      "descriptionEs": "Peculiar dispositivo fabricado en Silph S. A. que contiene todo tipo de datos."
+    },
+    {
+      "id": 253,
+      "nameEs": "Camp. Concha",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarla un Pokémon. Cada vez que este inflija daño, recuperará algunos PS."
+    },
+    {
+      "id": 254,
+      "nameEs": "Incie. Mar.",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Tiene un curioso aroma que potencia la energía de los ataques de tipo Agua. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 255,
+      "nameEs": "Incie. Suave",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarlo un Pokémon. Su peculiar aroma reduce la precisión del rival."
+    },
+    {
+      "id": 256,
+      "nameEs": "Puño Suerte",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarlo Chansey. Potencia su índice de golpe crítico."
+    },
+    {
+      "id": 257,
+      "nameEs": "Pol. Metálico",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarlo Ditto. Es un polvo muy fino, pero a la vez resistente, que aumentará su Defensa."
+    },
+    {
+      "id": 258,
+      "nameEs": "Hueso Grueso",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Un extraño tipo de hueso que potencia el Ataque. Suelen llevarlo Cubone o Marowak."
+    },
+    {
+      "id": 259,
+      "nameEs": "Palo",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Es un puerro muy largo que suele llevar Farfetch'd. Aumenta la probabilidad de que logre un golpe crítico."
+    },
+    {
+      "id": 260,
+      "nameEs": "Pañuelo Rojo",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarlo un Pokémon. Aumenta el carisma en los concursos."
+    },
+    {
+      "id": 261,
+      "nameEs": "Pañuelo Azul",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarlo un Pokémon. Aumenta la belleza en los concursos."
+    },
+    {
+      "id": 262,
+      "nameEs": "Pañuelo Rosa",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarlo un Pokémon. Aumenta la dulzura en los concursos."
+    },
+    {
+      "id": 263,
+      "nameEs": "Pañ. Verde",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarlo un Pokémon. Aumenta el ingenio en los concursos."
+    },
+    {
+      "id": 264,
+      "nameEs": "P. Amarillo",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarlo un Pokémon. Aumenta la dureza en los concursos."
+    },
+    {
+      "id": 265,
+      "nameEs": "Lupa",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Debe llevarla un Pokémon. Aumenta ligeramente la precisión de los movimientos."
+    },
+    {
+      "id": 266,
+      "nameEs": "Cinta Fuerte",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Cinta de pelo que aumenta ligeramente la potencia de los movimientos físicos. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 267,
+      "nameEs": "Gafas Esp.",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Potencian ligeramente los movimientos especiales. Debe llevarlas un Pokémon."
+    },
+    {
+      "id": 268,
+      "nameEs": "Cinta Xperto",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Potencia ligeramente los movimientos supereficaces. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 269,
+      "nameEs": "Refleluz",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Prolonga la duración de barreras como Reflejo y Pantalla de Luz. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 270,
+      "nameEs": "Vidasfera",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Potencia los movimientos, pero consume PS con cada ataque. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 271,
+      "nameEs": "Hierba Única",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Permite el uso inmediato de cualquier movimiento en el primer turno. Es de un solo uso y debe llevarla un Pokémon."
+    },
+    {
+      "id": 272,
+      "nameEs": "Toxisfera",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Extraña esfera que envenena gravemente a quien la usa en combate. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 273,
+      "nameEs": "Llamasfera",
+      "category": "Objetos",
+      "buyPrice": 100,
+      "sellPrice": 50,
+      "descriptionEs": "Extraña esfera que causa quemaduras a quien la usa en combate. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 274,
+      "nameEs": "Polvo Veloz",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Este polvo fino pero de gran fuerza potencia la Velocidad. Debe llevarlo Ditto."
+    },
+    {
+      "id": 275,
+      "nameEs": "Banda Focus",
+      "category": "Objetos",
+      "buyPrice": 200,
+      "sellPrice": 100,
+      "descriptionEs": "Si el Pokémon que la lleva tiene los PS al máximo, resistirá un golpe que potencialmente lo deja K.O. con un PS."
+    },
+    {
+      "id": 276,
+      "nameEs": "Telescopio",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Debe llevarlo un Pokémon. Si se mueve después del enemigo, aumenta el índice de precisión del Pokémon."
+    },
+    {
+      "id": 277,
+      "nameEs": "Metrónomo",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Potencia un movimiento que se use de forma consecutiva. Pero el efecto se pierde si se emplea otro movimiento."
+    },
+    {
+      "id": 278,
+      "nameEs": "Bola Férrea",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Reduce la Velocidad. Los Pokémon que levitan y los de tipo Volador se tornan sensibles a movimientos de Tierra."
+    },
+    {
+      "id": 279,
+      "nameEs": "Cola Plúmbea",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Es muy pesada y hace que el Pokémon que la lleva se mueva más lento de lo normal."
+    },
+    {
+      "id": 280,
+      "nameEs": "Lazo Destino",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Un hilo largo y delgado de color rojo que transmite el enamoramiento del Pokémon que lo lleva a su rival."
+    },
+    {
+      "id": 281,
+      "nameEs": "Lodo Negro",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Restaura gradualmente los PS de los Pokémon de tipo Veneno y daña a todos los demás."
+    },
+    {
+      "id": 282,
+      "nameEs": "Roca Helada",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Prolonga la duración del movimiento Granizo que use el Pokémon que la lleva."
+    },
+    {
+      "id": 283,
+      "nameEs": "Roca Suave",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Prolonga la duración del movimiento Tormenta Arena que use el Pokémon que la lleva."
+    },
+    {
+      "id": 284,
+      "nameEs": "Roca Calor",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Prolonga la duración del movimiento Día Soleado que use el Pokémon que la lleva."
+    },
+    {
+      "id": 285,
+      "nameEs": "Roca Lluvia",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Prolonga la duración del movimiento Danza Lluvia que use el Pokémon que la lleva."
+    },
+    {
+      "id": 286,
+      "nameEs": "Garra Garfio",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Prolonga la duración de ataques multiturno como Atadura y Repetición. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 287,
+      "nameEs": "Pañ. Elegido",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Debe llevarlo un Pokémon. Potencia la Velocidad, pero solo permite usar un tipo de movimiento."
+    },
+    {
+      "id": 288,
+      "nameEs": "Toxiestrella",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Daña en cada turno al Pokémon que la lleva y también puede dañar a los enemigos que toquen al Pokémon."
+    },
+    {
+      "id": 289,
+      "nameEs": "Brazal Recio",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Ayuda a ganar Ataque al subir de nivel, pero reduce la Velocidad. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 290,
+      "nameEs": "Cinto Recio",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Ayuda a ganar Defensa al subir de nivel, pero reduce la Velocidad. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 291,
+      "nameEs": "Lente Recia",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Ayuda a ganar Ataque Especial al subir de nivel, pero reduce la Velocidad. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 292,
+      "nameEs": "Banda Recia",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "Ayuda a ganar Defensa Especial al subir de nivel, pero reduce la Velocidad. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 293,
+      "nameEs": "Franja Recia",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "Ayuda a ganar Velocidad al subir de nivel, pero reduce la Velocidad en combate. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 294,
+      "nameEs": "Pesa Recia",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "Ayuda a conseguir más PS al subir de nivel, pero reduce la Velocidad. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 295,
+      "nameEs": "Muda Concha",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "En combate, esta concha desechada sirve para que un Pokémon se cambie por otro que no esté combatiendo."
+    },
+    {
+      "id": 296,
+      "nameEs": "Raíz Grande",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "Potencia los movimientos que roban PS. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 297,
+      "nameEs": "Gafas Elegid.",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "Potencian el Ataque Especial pero solo permiten usar un tipo de movimiento. Debe llevarlas un Pokémon."
+    },
+    {
+      "id": 298,
+      "nameEs": "Tabla Llama",
+      "category": "Objetos",
+      "buyPrice": 9600,
+      "sellPrice": 4800,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Fuego. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 299,
+      "nameEs": "Tabla Linfa",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Agua. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 300,
+      "nameEs": "Tabla Trueno",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Eléctrico. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 301,
+      "nameEs": "Tabla Pradal",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Planta. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 302,
+      "nameEs": "Tabla Helada",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Hielo. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 303,
+      "nameEs": "Tabla Fuerte",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Lucha. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 304,
+      "nameEs": "Tabla Tóxica",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Veneno. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 305,
+      "nameEs": "Tabla Terrax",
+      "category": "Objetos",
+      "buyPrice": 2100,
+      "sellPrice": 1050,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Tierra. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 306,
+      "nameEs": "Tabla Cielo",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Volador. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 307,
+      "nameEs": "Tabla Mental",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Psíquico. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 308,
+      "nameEs": "Tabla Bicho",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Bicho. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 309,
+      "nameEs": "Tabla Pétrea",
+      "category": "Objetos",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Roca. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 310,
+      "nameEs": "Tabla Terror",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Fantasma. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 311,
+      "nameEs": "Tabla Draco",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Dragón. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 312,
+      "nameEs": "Tabla Oscura",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Siniestro. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 313,
+      "nameEs": "Tabla Acero",
+      "category": "Objetos",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Tabla de piedra que potencia los movimientos de tipo Acero. Debe llevarla un Pokémon."
+    },
+    {
+      "id": 314,
+      "nameEs": "Incie. Raro",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Incienso de exótico aroma que fortalece los movimientos de tipo Psíquico. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 315,
+      "nameEs": "Incie. Roca",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Incienso de exótico aroma que fortalece los movimientos de tipo Roca. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 316,
+      "nameEs": "Incie. Lento",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Exótica sustancia aromática que hace que el Pokémon que la lleva se mueva más despacio."
+    },
+    {
+      "id": 317,
+      "nameEs": "Incie. Aqua",
+      "category": "Objetos",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Incienso exótico que fortalece los movimientos de tipo Agua. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 318,
+      "nameEs": "Inc. Floral",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Incienso de exótico aroma que fortalece los movimientos de tipo Planta. Debe llevarlo un Pokémon."
+    },
+    {
+      "id": 319,
+      "nameEs": "Incie. Duplo",
+      "category": "Objetos",
+      "buyPrice": 5500,
+      "sellPrice": 2750,
+      "descriptionEs": "Incienso de aroma exótico. Si el Pokémon que lo lleva participa en un combate, duplica las ganancias."
+    },
+    {
+      "id": 320,
+      "nameEs": "Incie. Puro",
+      "category": "Objetos",
+      "buyPrice": 7500,
+      "sellPrice": 3750,
+      "descriptionEs": "Si lo lleva el primer Pokémon del equipo, los Pokémon salvajes se acercarán con menos frecuencia."
+    },
+    {
+      "id": 321,
+      "nameEs": "Protector",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Dispositivo de protección muy pesado. Algunos Pokémon lo adoran."
+    },
+    {
+      "id": 322,
+      "nameEs": "Electrizador",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Este dispositivo contiene una gran cantidad de energía eléctrica. Algunos Pokémon lo adoran."
+    },
+    {
+      "id": 323,
+      "nameEs": "Magmatizador",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Esta caja contiene una enorme cantidad de energía magmática. Algunos Pokémon lo adoran."
+    },
+    {
+      "id": 324,
+      "nameEs": "Discoxtraño",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Dispositivo transparente que contiene datos misteriosos. Es de fabricante desconocido."
+    },
+    {
+      "id": 325,
+      "nameEs": "Telaterrible",
+      "category": "Objetos",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Tela imbuida de una energía espiritual muy potente. Algunos Pokémon la adoran."
+    },
+    {
+      "id": 326,
+      "nameEs": "Garrafilada",
+      "category": "Objetos",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Aumenta la probabilidad de que el Pokémon que la lleva consiga un golpe crítico."
+    },
+    {
+      "id": 327,
+      "nameEs": "Colmillagudo",
+      "category": "Objetos",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Si lo lleva un Pokémon cuando hiere a un rival, puede hacerle retroceder."
+    },
+    {
+      "id": 328,
+      "nameEs": "MT01",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa se concentra antes de lanzar su ataque. Fracasará si el rival le golpea antes de usarlo.",
+      "tmMove": {
+        "moveId": 264,
+        "moveEs": "Puño Certero",
+        "moveEn": "Focus Punch"
+      }
+    },
+    {
+      "id": 329,
+      "nameEs": "MT02",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Engancha y araña al rival con unas potentes y enormes garras afiladas.",
+      "tmMove": {
+        "moveId": 337,
+        "moveEs": "Garra Dragón",
+        "moveEn": "Dragon Claw"
+      }
+    },
+    {
+      "id": 330,
+      "nameEs": "MT03",
+      "category": "MTs",
+      "buyPrice": 5500,
+      "sellPrice": 2750,
+      "descriptionEs": "Embiste al enemigo con una ola de gran potencia que también puede causar confusión.",
+      "tmMove": {
+        "moveId": 352,
+        "moveEs": "Hidropulso",
+        "moveEn": "Water Pulse"
+      }
+    },
+    {
+      "id": 331,
+      "nameEs": "MT04",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa concentra su energía mental y calma su espíritu para aumentar su At. Esp. y su Def. Esp.",
+      "tmMove": {
+        "moveId": 347,
+        "moveEs": "Paz Mental",
+        "moveEn": "Calm Mind"
+      }
+    },
+    {
+      "id": 332,
+      "nameEs": "MT05",
+      "category": "MTs",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Asusta tanto al rival que tiene que ser sustituido por otro de su grupo. Si es un Pokémon salvaje, la batalla acaba.",
+      "tmMove": {
+        "moveId": 46,
+        "moveEs": "Rugido",
+        "moveEn": "Roar"
+      }
+    },
+    {
+      "id": 333,
+      "nameEs": "MT06",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Un movimiento altamente tóxico que envenena gravemente al rival y causa un daño mayor en cada turno.",
+      "tmMove": {
+        "moveId": 92,
+        "moveEs": "Tóxico",
+        "moveEn": "Toxic"
+      }
+    },
+    {
+      "id": 334,
+      "nameEs": "MT07",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Invoca una tormenta de granizo que dura cinco turnos y daña a todos los Pokémon excepto a los de tipo Hielo.",
+      "tmMove": {
+        "moveId": 258,
+        "moveEs": "Granizo",
+        "moveEn": "Hail"
+      }
+    },
+    {
+      "id": 335,
+      "nameEs": "MT08",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Tensa los músculos de quien lo usa y potencia su Ataque y su Defensa.",
+      "tmMove": {
+        "moveId": 339,
+        "moveEs": "Corpulencia",
+        "moveEn": "Bulk Up"
+      }
+    },
+    {
+      "id": 336,
+      "nameEs": "MT09",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Dispara de dos a cinco potentes ráfagas de semillas contra el rival.",
+      "tmMove": {
+        "moveId": 331,
+        "moveEs": "Recurrente",
+        "moveEn": "Bullet Seed"
+      }
+    },
+    {
+      "id": 337,
+      "nameEs": "MT10",
+      "category": "MTs",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Movimiento variable que cambia de tipo y potencia en función de la habilidad oculta del Pokémon que lo use.",
+      "tmMove": {
+        "moveId": 237,
+        "moveEs": "Poder Oculto",
+        "moveEn": "Hidden Power"
+      }
+    },
+    {
+      "id": 338,
+      "nameEs": "MT11",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Quien lo usa intensifica el sol durante cinco turnos, lo que potencia los movimientos de tipo Fuego.",
+      "tmMove": {
+        "moveId": 241,
+        "moveEs": "Día Soleado",
+        "moveEn": "Sunny Day"
+      }
+    },
+    {
+      "id": 339,
+      "nameEs": "MT12",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Provoca un ataque de ira en el rival que solo le permite usar movimientos de ataque en dos hasta cuatro turnos.",
+      "tmMove": {
+        "moveId": 269,
+        "moveEs": "Mofa",
+        "moveEn": "Taunt"
+      }
+    },
+    {
+      "id": 340,
+      "nameEs": "MT13",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Ataca al enemigo con un rayo de hielo que puede llegar a congelarlo.",
+      "tmMove": {
+        "moveId": 58,
+        "moveEs": "Rayo Hielo",
+        "moveEn": "Ice Beam"
+      }
+    },
+    {
+      "id": 341,
+      "nameEs": "MT14",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Invoca una tormenta de viento y nieve que envuelve al enemigo y puede llegar a congelarlo.",
+      "tmMove": {
+        "moveId": 59,
+        "moveEs": "Ventisca",
+        "moveEn": "Blizzard"
+      }
+    },
+    {
+      "id": 342,
+      "nameEs": "MT15",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Ataca al rival con un potente rayo, pero quien lo usa debe descansar en el siguiente turno para reponer energía.",
+      "tmMove": {
+        "moveId": 63,
+        "moveEs": "Hiperrayo",
+        "moveEn": "Hyper Beam"
+      }
+    },
+    {
+      "id": 343,
+      "nameEs": "MT16",
+      "category": "MTs",
+      "buyPrice": 5500,
+      "sellPrice": 2750,
+      "descriptionEs": "Impresionante pared de luz que reduce el daño de los Ataques Especiales durante cinco turnos.",
+      "tmMove": {
+        "moveId": 113,
+        "moveEs": "Pantalla Luz",
+        "moveEn": "Light Screen"
+      }
+    },
+    {
+      "id": 344,
+      "nameEs": "MT17",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Ayuda a esquivar todos los ataques. Si se usa varias veces seguidas, aumentan las probabilidades de que falle.",
+      "tmMove": {
+        "moveId": 182,
+        "moveEs": "Protección",
+        "moveEn": "Protect"
+      }
+    },
+    {
+      "id": 345,
+      "nameEs": "MT18",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa invoca una fuerte lluvia que dura cinco turnos y fortalece los movimientos de tipo Agua.",
+      "tmMove": {
+        "moveId": 240,
+        "moveEs": "Danza Lluvia",
+        "moveEn": "Rain Dance"
+      }
+    },
+    {
+      "id": 346,
+      "nameEs": "MT19",
+      "category": "MTs",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Un ataque que consume nutrientes. Quien lo usa recupera la mitad de PS del daño que produce.",
+      "tmMove": {
+        "moveId": 202,
+        "moveEs": "Gigadrenado",
+        "moveEn": "Giga Drain"
+      }
+    },
+    {
+      "id": 347,
+      "nameEs": "MT20",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Un escudo que protege de problemas de estado como el sueño, la parálisis, el envenenamiento y las quemaduras.",
+      "tmMove": {
+        "moveId": 219,
+        "moveEs": "Velo Sagrado",
+        "moveEn": "Safeguard"
+      }
+    },
+    {
+      "id": 348,
+      "nameEs": "MT21",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Un ataque de gran potencia que resulta más fuerte cuanto menos le gustes al Pokémon que lo usa.",
+      "tmMove": {
+        "moveId": 218,
+        "moveEs": "Frustración",
+        "moveEn": "Frustration"
+      }
+    },
+    {
+      "id": 349,
+      "nameEs": "MT22",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Ataque de dos turnos. En el primer turno se concentra luz y en el segundo, se canaliza en un rayo para atacar.",
+      "tmMove": {
+        "moveId": 76,
+        "moveEs": "Rayo Solar",
+        "moveEn": "Solar Beam"
+      }
+    },
+    {
+      "id": 350,
+      "nameEs": "MT23",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Golpea al rival con un fuerte latigazo de acero. Si el ataque es certero, puede bajar la Defensa.",
+      "tmMove": {
+        "moveId": 231,
+        "moveEs": "Cola Férrea",
+        "moveEn": "Iron Tail"
+      }
+    },
+    {
+      "id": 351,
+      "nameEs": "MT24",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Ataca al rival con una fuerte descarga eléctrica que puede llegar a paralizar.",
+      "tmMove": {
+        "moveId": 85,
+        "moveEs": "Rayo",
+        "moveEn": "Thunderbolt"
+      }
+    },
+    {
+      "id": 352,
+      "nameEs": "MT25",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Ataca con un terrible rayo que puede paralizar al rival.",
+      "tmMove": {
+        "moveId": 87,
+        "moveEs": "Trueno",
+        "moveEn": "Thunder"
+      }
+    },
+    {
+      "id": 353,
+      "nameEs": "MT26",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa genera un terremoto que afecta a los demás Pokémon que están combatiendo.",
+      "tmMove": {
+        "moveId": 89,
+        "moveEs": "Terremoto",
+        "moveEn": "Earthquake"
+      }
+    },
+    {
+      "id": 354,
+      "nameEs": "MT27",
+      "category": "MTs",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Un ataque de gran potencia que resulta más fuerte cuanto más le gustes al Pokémon que lo usa.",
+      "tmMove": {
+        "moveId": 216,
+        "moveEs": "Retroceso",
+        "moveEn": "Return"
+      }
+    },
+    {
+      "id": 355,
+      "nameEs": "MT28",
+      "category": "MTs",
+      "buyPrice": 5500,
+      "sellPrice": 2750,
+      "descriptionEs": "Quien lo usa cava en el primer turno y ataca en el segundo. También se puede usar para escapar de lugares cerrados.",
+      "tmMove": {
+        "moveId": 91,
+        "moveEs": "Excavar",
+        "moveEn": "Dig"
+      }
+    },
+    {
+      "id": 356,
+      "nameEs": "MT29",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Ataca al rival con un potente ataque telequinético que le puede bajar la Defensa Especial.",
+      "tmMove": {
+        "moveId": 94,
+        "moveEs": "Psíquico",
+        "moveEn": "Psychic"
+      }
+    },
+    {
+      "id": 357,
+      "nameEs": "MT30",
+      "category": "MTs",
+      "buyPrice": 5500,
+      "sellPrice": 2750,
+      "descriptionEs": "Lanza una bola oscura contra el rival que puede bajar la Defensa Especial.",
+      "tmMove": {
+        "moveId": 247,
+        "moveEs": "Bola Sombra",
+        "moveEn": "Shadow Ball"
+      }
+    },
+    {
+      "id": 358,
+      "nameEs": "MT31",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Ataca con contundentes puñetazos. Puede destruir barreras como Pantalla Luz y Reflejo.",
+      "tmMove": {
+        "moveId": 280,
+        "moveEs": "Demolición",
+        "moveEn": "Brick Break"
+      }
+    },
+    {
+      "id": 359,
+      "nameEs": "MT32",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Quien lo usa se mueve tan rápido que deja una estela de sí mismo que aumenta la evasión.",
+      "tmMove": {
+        "moveId": 104,
+        "moveEs": "Doble Equipo",
+        "moveEn": "Double Team"
+      }
+    },
+    {
+      "id": 360,
+      "nameEs": "MT33",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Impresionante pared de luz que reduce el daño de los ataques físicos durante cinco turnos.",
+      "tmMove": {
+        "moveId": 115,
+        "moveEs": "Reflejo",
+        "moveEn": "Reflect"
+      }
+    },
+    {
+      "id": 361,
+      "nameEs": "MT34",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Ataca al rival con una rápida sacudida eléctrica que no se puede esquivar.",
+      "tmMove": {
+        "moveId": 351,
+        "moveEs": "Onda Voltio",
+        "moveEn": "Shock Wave"
+      }
+    },
+    {
+      "id": 362,
+      "nameEs": "MT35",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Abrasa al rival con una intensa llamarada que puede causarle quemaduras.",
+      "tmMove": {
+        "moveId": 53,
+        "moveEs": "Lanzallamas",
+        "moveEn": "Flamethrower"
+      }
+    },
+    {
+      "id": 363,
+      "nameEs": "MT36",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Descarga de lodo tóxico que puede llegar a envenenar al objetivo.",
+      "tmMove": {
+        "moveId": 188,
+        "moveEs": "Bomba Lodo",
+        "moveEn": "Sludge Bomb"
+      }
+    },
+    {
+      "id": 364,
+      "nameEs": "MT37",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Tormenta de arena que dura 5 turnos y daña a todos los Pokémon excepto a los de tipo Roca, Tierra y Acero.",
+      "tmMove": {
+        "moveId": 201,
+        "moveEs": "Torm. Arena",
+        "moveEn": "Sandstorm"
+      }
+    },
+    {
+      "id": 365,
+      "nameEs": "MT38",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Ataca al rival con una intensa ráfaga de fuego abrasador que puede causarle quemaduras.",
+      "tmMove": {
+        "moveId": 126,
+        "moveEs": "Llamarada",
+        "moveEn": "Fire Blast"
+      }
+    },
+    {
+      "id": 366,
+      "nameEs": "MT39",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Tira rocas que detienen al rival y bajan su Velocidad.",
+      "tmMove": {
+        "moveId": 317,
+        "moveEs": "Tumba Rocas",
+        "moveEn": "Rock Tomb"
+      }
+    },
+    {
+      "id": 367,
+      "nameEs": "MT40",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Ataque que desconcierta al rival por su rapidez y que no falla nunca.",
+      "tmMove": {
+        "moveId": 332,
+        "moveEs": "Golpe Aéreo",
+        "moveEn": "Aerial Ace"
+      }
+    },
+    {
+      "id": 368,
+      "nameEs": "MT41",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Atormenta al rival y le provoca un ataque de ira que le impide usar el mismo movimiento dos veces seguidas.",
+      "tmMove": {
+        "moveId": 259,
+        "moveEs": "Tormento",
+        "moveEn": "Torment"
+      }
+    },
+    {
+      "id": 369,
+      "nameEs": "MT42",
+      "category": "MTs",
+      "buyPrice": 7500,
+      "sellPrice": 3750,
+      "descriptionEs": "Movimiento de ataque que dobla su potencia si quien lo utiliza está envenenado, quemado o paralizado.",
+      "tmMove": {
+        "moveId": 263,
+        "moveEs": "Imagen",
+        "moveEn": "Facade"
+      }
+    },
+    {
+      "id": 370,
+      "nameEs": "MT43",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Movimiento de ataque que tiene efectos distintos según la zona en la que se encuentre quien lo usa.",
+      "tmMove": {
+        "moveId": 290,
+        "moveEs": "Daño Secreto",
+        "moveEn": "Secret Power"
+      }
+    },
+    {
+      "id": 371,
+      "nameEs": "MT44",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa duerme durante dos turnos y restaura su salud y estado.",
+      "tmMove": {
+        "moveId": 156,
+        "moveEs": "Descanso",
+        "moveEn": "Rest"
+      }
+    },
+    {
+      "id": 372,
+      "nameEs": "MT45",
+      "category": "MTs",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Si el rival de quien lo usa es del sexo opuesto, el enamoramiento reducirá las probabilidades de que ataque.",
+      "tmMove": {
+        "moveId": 213,
+        "moveEs": "Atracción",
+        "moveEn": "Attract"
+      }
+    },
+    {
+      "id": 373,
+      "nameEs": "MT46",
+      "category": "MTs",
+      "buyPrice": 7500,
+      "sellPrice": 3750,
+      "descriptionEs": "Quien lo usa ataca y roba el objeto que lleva su rival simultáneamente. Si lleva un objeto, no podrá robar el del rival.",
+      "tmMove": {
+        "moveId": 168,
+        "moveEs": "Ladrón",
+        "moveEn": "Thief"
+      }
+    },
+    {
+      "id": 374,
+      "nameEs": "MT47",
+      "category": "MTs",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Ataca al adversario con alas de acero. También puede subir la Defensa de quien lo usa.",
+      "tmMove": {
+        "moveId": 211,
+        "moveEs": "Ala de Acero",
+        "moveEn": "Steel Wing"
+      }
+    },
+    {
+      "id": 375,
+      "nameEs": "MT48",
+      "category": "MTs",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Quien lo usa aprovecha su energía psíquica para intercambiar habilidades con su adversario.",
+      "tmMove": {
+        "moveId": 285,
+        "moveEs": "Intercambio",
+        "moveEn": "Skill Swap"
+      }
+    },
+    {
+      "id": 376,
+      "nameEs": "MT49",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Roba el efecto de cualquier movimiento curativo o de cambio de características que intente usar el rival.",
+      "tmMove": {
+        "moveId": 289,
+        "moveEs": "Robo",
+        "moveEn": "Snatch"
+      }
+    },
+    {
+      "id": 377,
+      "nameEs": "MT50",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa ataca con toda su fuerza, pero ve muy reducido su Ataque Especial.",
+      "tmMove": {
+        "moveId": 315,
+        "moveEs": "Sofoco",
+        "moveEn": "Overheat"
+      }
+    },
+    {
+      "id": 378,
+      "nameEs": "MT51",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Quien lo usa se posa y descansa, lo que restaura sus PS hasta la mitad de sus PS máximos.",
+      "tmMove": {
+        "moveId": 355,
+        "moveEs": "Respiro",
+        "moveEn": "Roost"
+      }
+    },
+    {
+      "id": 379,
+      "nameEs": "MT52",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa ataca con toda su energía. También puede bajar la Defensa Especial del enemigo si lo alcanza.",
+      "tmMove": {
+        "moveId": 411,
+        "moveEs": "Onda Certera",
+        "moveEn": "Focus Blast"
+      }
+    },
+    {
+      "id": 380,
+      "nameEs": "MT53",
+      "category": "MTs",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Quien lo usa extrae energía de la naturaleza y la lanza contra su rival. Puede reducir la Defensa Especial.",
+      "tmMove": {
+        "moveId": 412,
+        "moveEs": "Energibola",
+        "moveEn": "Energy Ball"
+      }
+    },
+    {
+      "id": 381,
+      "nameEs": "MT54",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Ataque controlado que impide que el enemigo se debilite. Deja al objetivo con un mínimo de un PS.",
+      "tmMove": {
+        "moveId": 206,
+        "moveEs": "Falsotortazo",
+        "moveEn": "False Swipe"
+      }
+    },
+    {
+      "id": 382,
+      "nameEs": "MT55",
+      "category": "MTs",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Si los PS del rival bajan a menos de la mitad, este ataque lo alcanzará con el doble de potencia.",
+      "tmMove": {
+        "moveId": 362,
+        "moveEs": "Salmuera",
+        "moveEn": "Brine"
+      }
+    },
+    {
+      "id": 383,
+      "nameEs": "MT56",
+      "category": "MTs",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Quien lo usa ataca al enemigo arrojando el objeto que lleve. La potencia y los  efectos dependen del objeto arrojado.",
+      "tmMove": {
+        "moveId": 374,
+        "moveEs": "Lanzamiento",
+        "moveEn": "Fling"
+      }
+    },
+    {
+      "id": 384,
+      "nameEs": "MT57",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa ataca con una descarga eléctrica y puede usar la electricidad restante para subir su Ataque Especial.",
+      "tmMove": {
+        "moveId": 451,
+        "moveEs": "Rayo Carga",
+        "moveEn": "Charge Beam"
+      }
+    },
+    {
+      "id": 385,
+      "nameEs": "MT58",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa resiste a cualquier ataque y se queda con un PS. Puede fallar si se usa varias veces seguidas.",
+      "tmMove": {
+        "moveId": 203,
+        "moveEs": "Aguante",
+        "moveEn": "Endure"
+      }
+    },
+    {
+      "id": 386,
+      "nameEs": "MT59",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Ataca al enemigo con una onda expansiva que se genera en la boca de quien lo usa.",
+      "tmMove": {
+        "moveId": 406,
+        "moveEs": "Pulso Dragón",
+        "moveEn": "Dragon Pulse"
+      }
+    },
+    {
+      "id": 387,
+      "nameEs": "MT60",
+      "category": "MTs",
+      "buyPrice": 1000,
+      "sellPrice": 500,
+      "descriptionEs": "Un golpe que absorbe energía. Quien lo usa recupera en PS la mitad del daño que ha causado a su objetivo.",
+      "tmMove": {
+        "moveId": 409,
+        "moveEs": "Puño Drenaje",
+        "moveEn": "Drain Punch"
+      }
+    },
+    {
+      "id": 388,
+      "nameEs": "MT61",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Lanza una siniestra llamarada blanco azulada que provoca quemaduras al adversario.",
+      "tmMove": {
+        "moveId": 261,
+        "moveEs": "Fuego Fatuo",
+        "moveEn": "Will-O-Wisp"
+      }
+    },
+    {
+      "id": 389,
+      "nameEs": "MT62",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Ataca al enemigo con un vendaval de polvo de escamas. Puede subir todas las características de quien lo usa.",
+      "tmMove": {
+        "moveId": 318,
+        "moveEs": "Viento Plata",
+        "moveEn": "Silver Wind"
+      }
+    },
+    {
+      "id": 390,
+      "nameEs": "MT63",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Impide que el rival use el objeto que lleva y que su Entrenador use objetos en él.",
+      "tmMove": {
+        "moveId": 373,
+        "moveEs": "Embargo",
+        "moveEn": "Embargo"
+      }
+    },
+    {
+      "id": 391,
+      "nameEs": "MT64",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa explosiona en combate e inflige daño a todos los Pokémon. Luego, se debilita.",
+      "tmMove": {
+        "moveId": 153,
+        "moveEs": "Explosión",
+        "moveEn": "Explosion"
+      }
+    },
+    {
+      "id": 392,
+      "nameEs": "MT65",
+      "category": "MTs",
+      "buyPrice": 1500,
+      "sellPrice": 750,
+      "descriptionEs": "Quien lo usa ataca con una afilada garra de sombras. Su índice de golpe crítico es muy alto.",
+      "tmMove": {
+        "moveId": 421,
+        "moveEs": "Garra Umbría",
+        "moveEn": "Shadow Claw"
+      }
+    },
+    {
+      "id": 393,
+      "nameEs": "MT66",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa se carga de energía y luego ataca. Y si ataca después del enemigo, dobla la potencia del ataque.",
+      "tmMove": {
+        "moveId": 371,
+        "moveEs": "Vendetta",
+        "moveEn": "Payback"
+      }
+    },
+    {
+      "id": 394,
+      "nameEs": "MT67",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa recicla un objeto de un solo uso que ya haya utilizado en combate.",
+      "tmMove": {
+        "moveId": 278,
+        "moveEs": "Reciclaje",
+        "moveEn": "Recycle"
+      }
+    },
+    {
+      "id": 395,
+      "nameEs": "MT68",
+      "category": "MTs",
+      "buyPrice": 2000,
+      "sellPrice": 1000,
+      "descriptionEs": "Quien lo usa carga contra el enemigo usando toda su energía y en el turno siguiente tiene que descansar.",
+      "tmMove": {
+        "moveId": 416,
+        "moveEs": "Giga Impacto",
+        "moveEn": "Giga Impact"
+      }
+    },
+    {
+      "id": 396,
+      "nameEs": "MT69",
+      "category": "MTs",
+      "buyPrice": 3000,
+      "sellPrice": 1500,
+      "descriptionEs": "Quien lo usa reduce la resistencia que ofrece su cuerpo y gana en Velocidad.",
+      "tmMove": {
+        "moveId": 397,
+        "moveEs": "Pulimento",
+        "moveEn": "Rock Polish"
+      }
+    },
+    {
+      "id": 397,
+      "nameEs": "MT70",
+      "category": "MTs",
+      "buyPrice": 5500,
+      "sellPrice": 2750,
+      "descriptionEs": "Lanza una luz cegadora que reduce la precisión del enemigo. También puede usarse para iluminar cuevas.",
+      "tmMove": {
+        "moveId": 148,
+        "moveEs": "Destello",
+        "moveEn": "Flash"
+      }
+    },
+    {
+      "id": 398,
+      "nameEs": "MT71",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Apuñala al enemigo desde abajo con piedras afiladas. Su índice de golpe crítico es muy alto.",
+      "tmMove": {
+        "moveId": 444,
+        "moveEs": "Roca Afilada",
+        "moveEn": "Stone Edge"
+      }
+    },
+    {
+      "id": 399,
+      "nameEs": "MT72",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Un movimiento de ataque que inflige el doble de daño si quien lo usa ha sido herido por el enemigo en ese turno.",
+      "tmMove": {
+        "moveId": 419,
+        "moveEs": "Alud",
+        "moveEn": "Avalanche"
+      }
+    },
+    {
+      "id": 400,
+      "nameEs": "MT73",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Débil descarga eléctrica que se lanza contra el enemigo y causa parálisis si es certera.",
+      "tmMove": {
+        "moveId": 86,
+        "moveEs": "Onda Trueno",
+        "moveEn": "Thunder Wave"
+      }
+    },
+    {
+      "id": 401,
+      "nameEs": "MT74",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Quien lo usa ataca al enemigo como un remolino. Cuanto más lento sea quien lo usa, más daño causa.",
+      "tmMove": {
+        "moveId": 360,
+        "moveEs": "Giro Bola",
+        "moveEn": "Gyro Ball"
+      }
+    },
+    {
+      "id": 402,
+      "nameEs": "MT75",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Danza frenética que eleva el espíritu combativo. Aumenta drásticamente el Ataque de quien lo usa.",
+      "tmMove": {
+        "moveId": 14,
+        "moveEs": "Danza Espada",
+        "moveEn": "Swords Dance"
+      }
+    },
+    {
+      "id": 403,
+      "nameEs": "MT76",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Tiende una trampa de piedras que rodean al enemigo. Daña a los rivales que se incorporan al combate.",
+      "tmMove": {
+        "moveId": 446,
+        "moveEs": "Trampa Rocas",
+        "moveEn": "Stealth Rock"
+      }
+    },
+    {
+      "id": 404,
+      "nameEs": "MT77",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Quien lo usa se hipnotiza y copia cualquier cambio que haya en las características de su rival.",
+      "tmMove": {
+        "moveId": 244,
+        "moveEs": "Más Psique",
+        "moveEn": "Psych Up"
+      }
+    },
+    {
+      "id": 405,
+      "nameEs": "MT78",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Si el enemigo es del sexo opuesto, su Ataque Especial caerá drásticamente.",
+      "tmMove": {
+        "moveId": 445,
+        "moveEs": "Seducción",
+        "moveEn": "Captivate"
+      }
+    },
+    {
+      "id": 406,
+      "nameEs": "MT79",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Quien lo usa desprende una terrible aura imbuida de pensamientos oscuros. Puede hacer retroceder al objetivo.",
+      "tmMove": {
+        "moveId": 399,
+        "moveEs": "Pulso Umbrío",
+        "moveEn": "Dark Pulse"
+      }
+    },
+    {
+      "id": 407,
+      "nameEs": "MT80",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Arroja grandes rocas contra el enemigo para infligir daño. También puede hacer retroceder al objetivo.",
+      "tmMove": {
+        "moveId": 157,
+        "moveEs": "Avalancha",
+        "moveEn": "Rock Slide"
+      }
+    },
+    {
+      "id": 408,
+      "nameEs": "MT81",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Ataca al enemigo con cuchillas o garras que se cruzan a modo de tijera.",
+      "tmMove": {
+        "moveId": 404,
+        "moveEs": "Tijera X",
+        "moveEn": "X-Scissor"
+      }
+    },
+    {
+      "id": 409,
+      "nameEs": "MT82",
+      "category": "MTs",
+      "buyPrice": 3500,
+      "sellPrice": 1750,
+      "descriptionEs": "Quien lo usa mientras duerme utiliza al azar uno de los movimientos que ha aprendido.",
+      "tmMove": {
+        "moveId": 214,
+        "moveEs": "Sonámbulo",
+        "moveEn": "Sleep Talk"
+      }
+    },
+    {
+      "id": 410,
+      "nameEs": "MT83",
+      "category": "MTs",
+      "buyPrice": 3500,
+      "sellPrice": 1750,
+      "descriptionEs": "Quien lo usa extrae energía de la Baya que lleva para atacar. Esta determina el tipo y la potencia del ataque.",
+      "tmMove": {
+        "moveId": 363,
+        "moveEs": "Don Natural",
+        "moveEn": "Natural Gift"
+      }
+    },
+    {
+      "id": 411,
+      "nameEs": "MT84",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Ataca al enemigo con un tentáculo o brazo impregnado de veneno y puede llegar a envenenarlo.",
+      "tmMove": {
+        "moveId": 398,
+        "moveEs": "Puya Nociva",
+        "moveEn": "Poison Jab"
+      }
+    },
+    {
+      "id": 412,
+      "nameEs": "MT85",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Solo funciona con enemigos dormidos. Absorbe la mitad del daño causado para restaurar los PS de quien lo usa.",
+      "tmMove": {
+        "moveId": 138,
+        "moveEs": "Come Sueños",
+        "moveEn": "Dream Eater"
+      }
+    },
+    {
+      "id": 413,
+      "nameEs": "MT86",
+      "category": "MTs",
+      "buyPrice": 3500,
+      "sellPrice": 1750,
+      "descriptionEs": "Atrapa al enemigo con hierbas y lo derriba. Cuanto más pesado sea el enemigo, más daño causa.",
+      "tmMove": {
+        "moveId": 447,
+        "moveEs": "Hierba Lazo",
+        "moveEn": "Grass Knot"
+      }
+    },
+    {
+      "id": 414,
+      "nameEs": "MT87",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Envuelve al enemigo en confusión, pero también sube marcadamente su Ataque.",
+      "tmMove": {
+        "moveId": 207,
+        "moveEs": "Contoneo",
+        "moveEn": "Swagger"
+      }
+    },
+    {
+      "id": 415,
+      "nameEs": "MT88",
+      "category": "MTs",
+      "buyPrice": 3500,
+      "sellPrice": 1750,
+      "descriptionEs": "Ataca picoteando al rival. Si este tiene una Baya, se la arrebata y se beneficia de sus efectos.",
+      "tmMove": {
+        "moveId": 365,
+        "moveEs": "Picoteo",
+        "moveEn": "Pluck"
+      }
+    },
+    {
+      "id": 416,
+      "nameEs": "MT89",
+      "category": "MTs",
+      "buyPrice": 3500,
+      "sellPrice": 1750,
+      "descriptionEs": "Después de atacar, quien lo usa cambia rápidamente su puesto con un compañero que no esté combatiendo.",
+      "tmMove": {
+        "moveId": 369,
+        "moveEs": "Ida y Vuelta",
+        "moveEn": "U-turn"
+      }
+    },
+    {
+      "id": 417,
+      "nameEs": "MT90",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Quien lo usa utiliza parte de sus PS para hacer una copia de sí mismo que sirve como señuelo.",
+      "tmMove": {
+        "moveId": 164,
+        "moveEs": "Sustituto",
+        "moveEn": "Substitute"
+      }
+    },
+    {
+      "id": 418,
+      "nameEs": "MT91",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Quien lo usa concentra toda su energía lumínica y la libera en un solo ataque. Puede reducir la Def. Especial del rival.",
+      "tmMove": {
+        "moveId": 430,
+        "moveEs": "Foco Respl.",
+        "moveEn": "Flash Cannon"
+      }
+    },
+    {
+      "id": 419,
+      "nameEs": "MT92",
+      "category": "MTs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Distorsiona el espacio de forma que los Pokémon más lentos consiguen moverse en primer lugar durante cinco turnos.",
+      "tmMove": {
+        "moveId": 433,
+        "moveEs": "Espacio Raro",
+        "moveEn": "Trick Room"
+      }
+    },
+    {
+      "id": 420,
+      "nameEs": "MO01",
+      "category": "MOs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Corta al rival con una cuchilla o garra. También puede usarse para cortar árboles delgados.",
+      "tmMove": {
+        "moveId": 15,
+        "moveEs": "Corte",
+        "moveEn": "Cut"
+      }
+    },
+    {
+      "id": 421,
+      "nameEs": "MO02",
+      "category": "MOs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Quien lo usa levanta el vuelo y ataca en el siguiente turno. También se puede usar para volar a algún sitio conocido.",
+      "tmMove": {
+        "moveId": 19,
+        "moveEs": "Vuelo",
+        "moveEn": "Fly"
+      }
+    },
+    {
+      "id": 422,
+      "nameEs": "MO03",
+      "category": "MOs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Inunda el campo de batalla con una ola gigante. También puede usarse para desplazarse por el agua.",
+      "tmMove": {
+        "moveId": 57,
+        "moveEs": "Surf",
+        "moveEn": "Surf"
+      }
+    },
+    {
+      "id": 423,
+      "nameEs": "MO04",
+      "category": "MOs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Genera mucha fuerza y ataca con gran energía al rival. También puede usarse para mover piedras grandes.",
+      "tmMove": {
+        "moveId": 70,
+        "moveEs": "Fuerza",
+        "moveEn": "Strength"
+      }
+    },
+    {
+      "id": 424,
+      "nameEs": "MO05",
+      "category": "MOs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Ataque que envuelve al oponente en un intenso torbellino. También permite cruzar remolinos.",
+      "tmMove": {
+        "moveId": 250,
+        "moveEs": "Torbellino",
+        "moveEn": "Whirlpool"
+      }
+    },
+    {
+      "id": 425,
+      "nameEs": "MO06",
+      "category": "MOs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Ataque demoledor que puede bajar la Defensa. También puede destrozar piedras resquebrajadas.",
+      "tmMove": {
+        "moveId": 249,
+        "moveEs": "Golpe Roca",
+        "moveEn": "Rock Smash"
+      }
+    },
+    {
+      "id": 426,
+      "nameEs": "MO07",
+      "category": "MOs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Carga contra el rival a una velocidad increíble. También puede usarse para remontar una cascada.",
+      "tmMove": {
+        "moveId": 127,
+        "moveEs": "Cascada",
+        "moveEn": "Waterfall"
+      }
+    },
+    {
+      "id": 427,
+      "nameEs": "MO08",
+      "category": "MOs",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Embestida enérgica que también puede confundir al enemigo. Puede usarse para escalar muros de piedra.",
+      "tmMove": {
+        "moveId": 431,
+        "moveEs": "Treparrocas",
+        "moveEn": "Rock Climb"
+      }
+    },
+    {
+      "id": 429,
+      "nameEs": "Saca Botín",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Una saca grande y resistente utilizada para transportar el botín reunido en la mina de carbón."
+    },
+    {
+      "id": 430,
+      "nameEs": "Reglamento",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Recoge las normas de los combates. En los combates enlazados puedes elegir el conjunto de reglas que quieres usar."
+    },
+    {
+      "id": 431,
+      "nameEs": "Pokéradar",
+      "category": "Objetos Clave",
+      "buyPrice": 3500,
+      "sellPrice": 1750,
+      "descriptionEs": "Busca Pokémon que se esconden en la hierba. La batería se recarga mientras caminas."
+    },
+    {
+      "id": 432,
+      "nameEs": "Tarj. Puntos",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Una tarjeta en la que se registran los Puntos de Batalla que has ganado."
+    },
+    {
+      "id": 433,
+      "nameEs": "Min. Forestal",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Trozo de mineral extraído de un paraíso forestal. Cierto Pokémon puede evolucionar si lo toca."
+    },
+    {
+      "id": 434,
+      "nameEs": "Caja Sellos",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Caja en la que se pueden guardar los Sellos que se aplican a las Cápsulas de las Poké Balls."
+    },
+    {
+      "id": 435,
+      "nameEs": "Caja Corazón",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Cajita para guardar bien organizados los Accesorios Pokémon."
+    },
+    {
+      "id": 436,
+      "nameEs": "Orbe Ocaso",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Esfera imbuida con la energía de la luna y la vitalidad. Permite evolucionar a cierto Pokémon."
+    },
+    {
+      "id": 437,
+      "nameEs": "Bloc amigos",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Un cuaderno muy práctico en el que puedes registrar amigos, claves de amigo, etc."
+    },
+    {
+      "id": 438,
+      "nameEs": "Orbe Albor",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Esfera imbuida con la energía del sol y la alegría. Permite evolucionar a cierto Pokémon."
+    },
+    {
+      "id": 439,
+      "nameEs": "Min. Helado",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Trozo de mineral extraído de una montaña donde siempre es invierno. Cierto Pokémon evoluciona al tocarlo."
+    },
+    {
+      "id": 440,
+      "nameEs": "Ll. Galaxia",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Desactiva los sistemas de seguridad de la Base Galaxia. Por lo visto, perder esta tarjeta se castiga severamente."
+    },
+    {
+      "id": 441,
+      "nameEs": "Cadena Roja",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Una cadena mítica que se dice vincula el Pokémon legendario que creó la región de Sinnoh."
+    },
+    {
+      "id": 442,
+      "nameEs": "Mapa",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Un mapa muy útil que puede consultarse en cualquier momento y que, además, te indica dónde te encuentras."
+    },
+    {
+      "id": 443,
+      "nameEs": "Buscapelea",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Dispositivo que busca Entrenadores listos para el combate. La batería se carga mientras caminas."
+    },
+    {
+      "id": 444,
+      "nameEs": "Monedero",
+      "category": "Objetos Clave",
+      "buyPrice": 3500,
+      "sellPrice": 1750,
+      "descriptionEs": "Puedes obtenerlo en el Casino. Tiene capacidad para 50 000 Fichas."
+    },
+    {
+      "id": 445,
+      "nameEs": "Caña Vieja",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Una Caña de pescar bastante usada y desgastada. Pesca Pokémon salvajes en todo tipo de aguas."
+    },
+    {
+      "id": 446,
+      "nameEs": "Caña Buena",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Una Caña de pescar nuevecita y de gran calidad. Pesca Pokémon salvajes en todo tipo de aguas."
+    },
+    {
+      "id": 447,
+      "nameEs": "Supercaña",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Una increíble Caña de pescar de alta tecnología. Pesca Pokémon salvajes en todo tipo de aguas."
+    },
+    {
+      "id": 448,
+      "nameEs": "Psydugadera",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Una regadera con forma de Psyduck. Ayuda a que las Bayas plantadas en tierra suelta crezcan mejor."
+    },
+    {
+      "id": 449,
+      "nameEs": "Pokochera",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Caja en la que se transportan los Pokochos elaborados con Bayas."
+    },
+    {
+      "id": 450,
+      "nameEs": "Bici",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Bicicleta plegable con la que se va más rápido que con Deportivas."
+    },
+    {
+      "id": 451,
+      "nameEs": "Llave Suite",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Llave de una suite del hotel de lujo del lago. Por algún motivo, se pierde a menudo."
+    },
+    {
+      "id": 452,
+      "nameEs": "Carta Pr Oak",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Carta del Profesor Oak en la que se te pide que vayas a la Ruta 224."
+    },
+    {
+      "id": 453,
+      "nameEs": "Pluma Lunar",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Pluma que brilla como la Luna. Se dice que tiene el poder de disipar pesadillas."
+    },
+    {
+      "id": 454,
+      "nameEs": "Min. Voltaico",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Trozo de mineral extraído de un lugar electrizante. Ciertos Pokémon evolucionan al tocarlo."
+    },
+    {
+      "id": 455,
+      "nameEs": "Flauta Azur",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Emite sonidos que no parecen de este mundo. Es de fabricante desconocido."
+    },
+    {
+      "id": 456,
+      "nameEs": "Ticket Barco",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Es el billete válido para embarcar en el Ferry S.S. Aqua. Tiene dibujado un barco."
+    },
+    {
+      "id": 457,
+      "nameEs": "Pase Concur.",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Es necesario para participar en Concursos Pokémon. Tiene una Cinta de ganador dibujada."
+    },
+    {
+      "id": 458,
+      "nameEs": "Piedra Magma",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Formada a partir de magma enfriado y endurecido. Aún hay magma líquido en su interior."
+    },
+    {
+      "id": 459,
+      "nameEs": "Paquete",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Paquete encomendado a tu cuidado que tienes que entregar a tu amigo de la infancia que dejó Pueblo Hojaverde."
+    },
+    {
+      "id": 460,
+      "nameEs": "Cupón 1",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Uno de los tres cupones que sirve para obtener un Poké-reloj."
+    },
+    {
+      "id": 461,
+      "nameEs": "Cupón 2",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Uno de los tres cupones que sirve para obtener un Poké-reloj."
+    },
+    {
+      "id": 462,
+      "nameEs": "Cupón 3",
+      "category": "Objetos Clave",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Uno de los tres cupones que sirve para obtener un Poké-reloj."
+    },
+    {
+      "id": 463,
+      "nameEs": "Ll. Almacén",
+      "category": "Objetos Clave",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Llave del siniestro almacén del Equipo Galaxia que se encuentra en las afueras de Ciudad Rocavelo."
+    },
+    {
+      "id": 464,
+      "nameEs": "Poc. Secreta",
+      "category": "Objetos Clave",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Fantástico medicamento vendido en la farmacia de Ciudad Orquídea. Cura completamente un Pokémon."
+    },
+    {
+      "id": 465,
+      "nameEs": "Cámara Lucha",
+      "category": "Objetos Clave",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Un fantástico dispositivo que graba combates entre amigos o celebrados en algún recinto especial."
+    },
+    {
+      "id": 466,
+      "nameEs": "Gracídea",
+      "category": "Objetos Clave",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Una flor que se suele regalar en ramos para expresar agradecimiento en ocasiones especiales, como cumpleaños."
+    },
+    {
+      "id": 467,
+      "nameEs": "Orbe Unión",
+      "category": "Objetos",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Esfera imbuida con la esencia de la verdadera amistad. Permite evolucionar a ciertos Pokémon."
+    },
+    {
+      "id": 468,
+      "nameEs": "Caja Bonguri",
+      "category": "Objetos Clave",
+      "buyPrice": 20,
+      "sellPrice": 10,
+      "descriptionEs": "Práctico recipiente que puede almacenar hasta 99 Bonguri de cada especie."
+    },
+    {
+      "id": 469,
+      "nameEs": "Bloc Unown",
+      "category": "Objetos Clave",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Bloc que almacena la información de los Unown capturados hasta el momento."
+    },
+    {
+      "id": 470,
+      "nameEs": "Plantabayas",
+      "category": "Objetos Clave",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Dispositivo portátil de cultivo que permite plantar Bayas en cualquier momento de forma sencilla."
+    },
+    {
+      "id": 471,
+      "nameEs": "Zahorí",
+      "category": "Objetos Clave",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Aparato de precisión que reacciona con luz y sonido ante los objetos que no se ven e indica su posición."
+    },
+    {
+      "id": 472,
+      "nameEs": "Tarjeta Azul",
+      "category": "Objetos Clave",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Tarjeta para conseguir puntos con el programa de radio Las contraseñas de Buena."
+    },
+    {
+      "id": 473,
+      "nameEs": "Colaslowpoke",
+      "category": "Objetos Clave",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Sabroso rabo de origen desconocido. Se puede comprar en la tienda a un precio muy elevado."
+    },
+    {
+      "id": 474,
+      "nameEs": "Camp. Clara",
+      "category": "Objetos Clave",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Campana de aspecto antiguo que emite un sonido que calma el espíritu."
+    },
+    {
+      "id": 475,
+      "nameEs": "Ll.Magnética",
+      "category": "Objetos Clave",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Llave con forma de tarjeta que abre las puertas de la Torre Radio."
+    },
+    {
+      "id": 476,
+      "nameEs": "Ll. Sótano",
+      "category": "Objetos Clave",
+      "buyPrice": 300,
+      "sellPrice": 150,
+      "descriptionEs": "Llave que abre la puerta que hay en el Túnel Trigal."
+    },
+    {
+      "id": 477,
+      "nameEs": "Regadera",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Objeto que contiene agua y se usa para regar las Bayas del Plantabayas."
+    },
+    {
+      "id": 478,
+      "nameEs": "Escama Roja",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Escama del Gyarados aparecido en el Lago de la Furia. De un rojo tan intenso como las llamas."
+    },
+    {
+      "id": 479,
+      "nameEs": "Obj. Perdido",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "El Poké Muñeco Clefairy de la Copiona."
+    },
+    {
+      "id": 480,
+      "nameEs": "Magnetopase",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Billete necesario para poder montar todas las veces que se desee en el Magnetotrén."
+    },
+    {
+      "id": 481,
+      "nameEs": "Maquinaria",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Valiosa Maquinaria robada de la Central Energía."
+    },
+    {
+      "id": 482,
+      "nameEs": "Ala Plateada",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Misteriosa ala de un brillante color plateado."
+    },
+    {
+      "id": 483,
+      "nameEs": "Ala Arcoíris",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Misteriosa ala de un brillante color arcoíris."
+    },
+    {
+      "id": 484,
+      "nameEs": "Huevo Mist.",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Misterioso Huevo con dibujos que obtienes del Sr. Pokémon."
+    },
+    {
+      "id": 485,
+      "nameEs": "Bonguri Roj",
+      "category": "Bonguri",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Bonguri de color rojo y aroma muy penetrante."
+    },
+    {
+      "id": 486,
+      "nameEs": "Bonguri Ama",
+      "category": "Bonguri",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Bonguri de color amarillo y aroma refrescante."
+    },
+    {
+      "id": 487,
+      "nameEs": "Bonguri Azu",
+      "category": "Bonguri",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Bonguri de color azul y aroma tierno."
+    },
+    {
+      "id": 488,
+      "nameEs": "Bonguri Ver",
+      "category": "Bonguri",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Bonguri de color verde y aroma peculiar que recuerda al café tostado."
+    },
+    {
+      "id": 489,
+      "nameEs": "Bonguri Ros",
+      "category": "Bonguri",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Bonguri de color rosa y aroma dulce."
+    },
+    {
+      "id": 490,
+      "nameEs": "Bonguri Bla",
+      "category": "Bonguri",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Bonguri de color blanco que no desprende aroma alguno."
+    },
+    {
+      "id": 491,
+      "nameEs": "Bonguri Neg",
+      "category": "Bonguri",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Bonguri de color negro y aroma indescriptible."
+    },
+    {
+      "id": 492,
+      "nameEs": "Rapid Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball algo distinta, especialmente indicada para capturar Pokémon con Velocidad muy alta."
+    },
+    {
+      "id": 493,
+      "nameEs": "Nivel Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball algo distinta que funciona especialmente bien con los Pokémon de menor nivel que los nuestros."
+    },
+    {
+      "id": 494,
+      "nameEs": "Cebo Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball algo distinta, especialmente indicada para capturar los Pokémon que se han pescado con una Caña."
+    },
+    {
+      "id": 495,
+      "nameEs": "Peso Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball algo distinta que funciona especialmente bien a la hora de atrapar Pokémon de mucho peso."
+    },
+    {
+      "id": 496,
+      "nameEs": "Amor Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball algo distinta que atrapa mejor Pokémon de la misma especie que los nuestros pero de sexo diferente."
+    },
+    {
+      "id": 497,
+      "nameEs": "Amigo Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball algo distinta que hace más amistosos a los Pokémon salvajes que capturas con ella."
+    },
+    {
+      "id": 498,
+      "nameEs": "Luna Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball algo distinta que atrapa con más facilidad los Pokémon que evolucionan con la Piedra Lunar."
+    },
+    {
+      "id": 499,
+      "nameEs": "Competi Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball que se utiliza en el Concurso de Captura de Bichos."
+    },
+    {
+      "id": 500,
+      "nameEs": "Parque Ball",
+      "category": "Poké Balls",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Poké Ball que se utiliza dentro del Parque Compi."
+    },
+    {
+      "id": 501,
+      "nameEs": "Álbum",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Álbum que recoge las fotos que se toman a lo largo de la aventura."
+    },
+    {
+      "id": 502,
+      "nameEs": "Lector GB",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Lector con el que se pueden escuchar aquellas canciones tan nostálgicas. Se cambia con un solo interruptor."
+    },
+    {
+      "id": 503,
+      "nameEs": "Camp. Oleaje",
+      "category": "Objetos Clave",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Campana de aspecto antiguo que emite un sonido que calma el espíritu."
+    },
+    {
+      "id": 504,
+      "nameEs": "Caram. Furia",
+      "category": "Objetos",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Caramelo típico de Pueblo Caoba, muy popular como souvenir."
+    },
+    {
+      "id": 505,
+      "nameEs": "T. Datos 01",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de victorias."
+    },
+    {
+      "id": 506,
+      "nameEs": "T. Datos 02",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de veces que se ha quedado en último lugar."
+    },
+    {
+      "id": 507,
+      "nameEs": "T. Datos 03",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de sprints de los Pokémon."
+    },
+    {
+      "id": 508,
+      "nameEs": "T. Datos 04",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de saltos de los Pokémon."
+    },
+    {
+      "id": 509,
+      "nameEs": "T. Datos 05",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de victorias en Saltaobstáculos."
+    },
+    {
+      "id": 510,
+      "nameEs": "T. Datos 06",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de victorias en Carrera de Relevos."
+    },
+    {
+      "id": 511,
+      "nameEs": "T. Datos 07",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de victorias en Atrapabanderas."
+    },
+    {
+      "id": 512,
+      "nameEs": "T. Datos 08",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de victorias en Rompelosas."
+    },
+    {
+      "id": 513,
+      "nameEs": "T. Datos 09",
+      "category": "Pokéathlon",
+      "buyPrice": 0,
+      "sellPrice": 0,
+      "descriptionEs": "Contiene los datos del Pokéathlon con el número de victorias en Atrapadiscos."
+    }
+  ]
+}

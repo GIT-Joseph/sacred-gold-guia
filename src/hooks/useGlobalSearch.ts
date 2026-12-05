@@ -10,12 +10,15 @@ import actionReplayData from '../data/action_replay.json';
 import pokemonFormsData from '../data/pokemon_forms_rom.json';
 import tutorsRomData from '../data/tutors_rom.json';
 import movesRomData from '../data/moves_rom.json';
+import itemsRomData from '../data/items_rom.json';
+import shopsRomData from '../data/shops_rom.json';
+import tradesRomData from '../data/trades_rom.json';
 
 export interface SearchResult {
   id: string;
   title: string;
   subtitle: string;
-  category: 'Pokémon' | 'Líder / Gimnasio' | 'Ubicación' | 'Objeto' | 'Evento / Legendario' | 'Action Replay' | 'Tutor / Movimiento';
+  category: 'Pokémon' | 'Líder / Gimnasio' | 'Ubicación' | 'Objeto' | 'Tienda' | 'Intercambio' | 'Evento / Legendario' | 'Action Replay' | 'Tutor / Movimiento';
   url: string;
   badge?: string;
 }
@@ -178,6 +181,42 @@ export function useGlobalSearch() {
         category: 'Objeto',
         url: `/items?tab=fossils&item=${encodeURIComponent(it.id)}`,
         badge: 'Especial'
+      });
+    });
+
+    // 4b. Catálogo ROM de Objetos (490)
+    ((itemsRomData as any).items as any[]).forEach((it) => {
+      list.push({
+        id: `item-rom-${it.id}`,
+        title: `${it.nameEs} (#${it.id})`,
+        subtitle: it.buyPrice > 0 ? `${it.category} • ${it.buyPrice} ₽` : `${it.category} • ${it.descriptionEs}`,
+        category: 'Objeto',
+        url: `/items?tab=catalog&item=rom-${it.id}`,
+        badge: it.category
+      });
+    });
+
+    // 4c. Tiendas Poké (₽)
+    ((shopsRomData as any).specialMarts as any[]).forEach((m) => {
+      list.push({
+        id: `shop-${m.id}`,
+        title: `Tienda: ${m.title}`,
+        subtitle: `${m.subtitle} • ${m.items.map((x: any) => x.nameEs).slice(0, 5).join(', ')}`,
+        category: 'Tienda',
+        url: `/items?tab=shops&item=${encodeURIComponent(m.id)}`,
+        badge: m.region
+      });
+    });
+
+    // 4d. Intercambios In-Game (13)
+    ((tradesRomData as any).trades as any[]).forEach((t) => {
+      list.push({
+        id: `trade-${t.id}`,
+        title: `Intercambio: ${t.wantSpecies} → ${t.giveSpecies} (${t.nickname})`,
+        subtitle: `${t.location} • ${t.npc} • Objeto: ${t.heldItem}${t.givesUnionOrb ? ' • +Orbe Unión' : ''}`,
+        category: 'Intercambio',
+        url: `/trades?trade=${t.id}`,
+        badge: t.givesUnionOrb ? '+Orbe Unión' : t.region
       });
     });
 

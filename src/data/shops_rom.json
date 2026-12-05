@@ -1,0 +1,2316 @@
+{
+  "badgeMart": {
+    "id": "badge-mart",
+    "title": "Tienda Poké Estándar (Progresión por Medallas)",
+    "subtitle": "Stock compartido en todas las Tiendas Poké principales (CallStd 2011 / arm9+0xFBF22)",
+    "currency": "₽",
+    "items": [
+      {
+        "itemId": 4,
+        "nameEs": "Poké Ball",
+        "buyPrice": 200,
+        "tier": 1,
+        "requirement": "Inicial (0 Medallas)"
+      },
+      {
+        "itemId": 3,
+        "nameEs": "Superball",
+        "buyPrice": 600,
+        "tier": 3,
+        "requirement": "3+ Medallas"
+      },
+      {
+        "itemId": 2,
+        "nameEs": "Ultraball",
+        "buyPrice": 1200,
+        "tier": 4,
+        "requirement": "5+ Medallas"
+      },
+      {
+        "itemId": 17,
+        "nameEs": "Poción",
+        "buyPrice": 300,
+        "tier": 1,
+        "requirement": "Inicial (0 Medallas)"
+      },
+      {
+        "itemId": 26,
+        "nameEs": "Superpoción",
+        "buyPrice": 700,
+        "tier": 2,
+        "requirement": "1+ Medallas"
+      },
+      {
+        "itemId": 25,
+        "nameEs": "Hiperpoción",
+        "buyPrice": 1200,
+        "tier": 4,
+        "requirement": "5+ Medallas"
+      },
+      {
+        "itemId": 24,
+        "nameEs": "Máx. Poción",
+        "buyPrice": 2500,
+        "tier": 5,
+        "requirement": "7+ Medallas"
+      },
+      {
+        "itemId": 23,
+        "nameEs": "Restau. Todo",
+        "buyPrice": 3000,
+        "tier": 6,
+        "requirement": "8 Medallas"
+      },
+      {
+        "itemId": 28,
+        "nameEs": "Revivir",
+        "buyPrice": 1500,
+        "tier": 3,
+        "requirement": "3+ Medallas"
+      },
+      {
+        "itemId": 18,
+        "nameEs": "Antídoto",
+        "buyPrice": 100,
+        "tier": 1,
+        "requirement": "Inicial (0 Medallas)"
+      },
+      {
+        "itemId": 22,
+        "nameEs": "Antiparaliz",
+        "buyPrice": 200,
+        "tier": 1,
+        "requirement": "Inicial (0 Medallas)"
+      },
+      {
+        "itemId": 21,
+        "nameEs": "Despertar",
+        "buyPrice": 250,
+        "tier": 2,
+        "requirement": "1+ Medallas"
+      },
+      {
+        "itemId": 19,
+        "nameEs": "Antiquemar",
+        "buyPrice": 250,
+        "tier": 2,
+        "requirement": "1+ Medallas"
+      },
+      {
+        "itemId": 20,
+        "nameEs": "Antihielo",
+        "buyPrice": 250,
+        "tier": 2,
+        "requirement": "1+ Medallas"
+      },
+      {
+        "itemId": 27,
+        "nameEs": "Cura Total",
+        "buyPrice": 600,
+        "tier": 4,
+        "requirement": "5+ Medallas"
+      },
+      {
+        "itemId": 78,
+        "nameEs": "Cuerda Huida",
+        "buyPrice": 550,
+        "tier": 2,
+        "requirement": "1+ Medallas"
+      },
+      {
+        "itemId": 79,
+        "nameEs": "Repelente",
+        "buyPrice": 350,
+        "tier": 2,
+        "requirement": "1+ Medallas"
+      },
+      {
+        "itemId": 76,
+        "nameEs": "Superrepel",
+        "buyPrice": 500,
+        "tier": 3,
+        "requirement": "3+ Medallas"
+      },
+      {
+        "itemId": 77,
+        "nameEs": "Máx. Repel",
+        "buyPrice": 700,
+        "tier": 4,
+        "requirement": "5+ Medallas"
+      }
+    ]
+  },
+  "specialMarts": [
+    {
+      "id": "mart-0",
+      "v8004": 0,
+      "arm9Offset": "0xFBA54",
+      "title": "Ciudad Cerezo",
+      "region": "Johto",
+      "subtitle": "Dependiente Secundario (Tienda Poké — Script 851)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 146,
+          "nameEs": "Carta Aérea",
+          "buyPrice": 20
+        },
+        {
+          "itemId": 14,
+          "nameEs": "Sana Ball",
+          "buyPrice": 300
+        }
+      ]
+    },
+    {
+      "id": "mart-1",
+      "v8004": 1,
+      "arm9Offset": "0xFBA78",
+      "title": "Entrada Zona Safari",
+      "region": "Johto",
+      "subtitle": "Vendedor de Balls (Puerta Safari — Script 116)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 13,
+          "nameEs": "Ocaso Ball",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 14,
+          "nameEs": "Sana Ball",
+          "buyPrice": 300
+        },
+        {
+          "itemId": 6,
+          "nameEs": "Malla Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-2",
+      "v8004": 2,
+      "arm9Offset": "0xFBAB0",
+      "title": "Pueblo Azalea",
+      "region": "Johto",
+      "subtitle": "Dependiente Secundario (Tienda Poké — Script 867)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 140,
+          "nameEs": "Carta Flores",
+          "buyPrice": 20
+        },
+        {
+          "itemId": 14,
+          "nameEs": "Sana Ball",
+          "buyPrice": 300
+        },
+        {
+          "itemId": 6,
+          "nameEs": "Malla Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-3",
+      "v8004": 3,
+      "arm9Offset": "0xFBBEA",
+      "title": "Ciudad Trigal (C.C. P2 - Curación)",
+      "region": "Johto",
+      "subtitle": "Dependiente Superior P2 (Medicinas — Script 900)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 17,
+          "nameEs": "Poción",
+          "buyPrice": 300
+        },
+        {
+          "itemId": 26,
+          "nameEs": "Superpoción",
+          "buyPrice": 700
+        },
+        {
+          "itemId": 25,
+          "nameEs": "Hiperpoción",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 24,
+          "nameEs": "Máx. Poción",
+          "buyPrice": 2500
+        },
+        {
+          "itemId": 28,
+          "nameEs": "Revivir",
+          "buyPrice": 1500
+        },
+        {
+          "itemId": 18,
+          "nameEs": "Antídoto",
+          "buyPrice": 100
+        },
+        {
+          "itemId": 22,
+          "nameEs": "Antiparaliz",
+          "buyPrice": 200
+        },
+        {
+          "itemId": 19,
+          "nameEs": "Antiquemar",
+          "buyPrice": 250
+        },
+        {
+          "itemId": 20,
+          "nameEs": "Antihielo",
+          "buyPrice": 250
+        },
+        {
+          "itemId": 21,
+          "nameEs": "Despertar",
+          "buyPrice": 250
+        },
+        {
+          "itemId": 27,
+          "nameEs": "Cura Total",
+          "buyPrice": 600
+        }
+      ]
+    },
+    {
+      "id": "mart-4",
+      "v8004": 4,
+      "arm9Offset": "0xFBC1A",
+      "title": "Ciudad Trigal (C.C. P2 - Balls & Piedras)",
+      "region": "Johto",
+      "subtitle": "Dependiente Inferior P2 (Piedras Evo. añadidas en SG — Script 900)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 4,
+          "nameEs": "Poké Ball",
+          "buyPrice": 200
+        },
+        {
+          "itemId": 3,
+          "nameEs": "Superball",
+          "buyPrice": 600
+        },
+        {
+          "itemId": 2,
+          "nameEs": "Ultraball",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 78,
+          "nameEs": "Cuerda Huida",
+          "buyPrice": 550
+        },
+        {
+          "itemId": 63,
+          "nameEs": "Poké Muñeco",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 79,
+          "nameEs": "Repelente",
+          "buyPrice": 350
+        },
+        {
+          "itemId": 76,
+          "nameEs": "Superrepel",
+          "buyPrice": 500
+        },
+        {
+          "itemId": 77,
+          "nameEs": "Máx. Repel",
+          "buyPrice": 700
+        },
+        {
+          "itemId": 82,
+          "nameEs": "Piedra Fuego",
+          "buyPrice": 2100
+        },
+        {
+          "itemId": 83,
+          "nameEs": "Piedratrueno",
+          "buyPrice": 2100
+        },
+        {
+          "itemId": 84,
+          "nameEs": "Piedra Agua",
+          "buyPrice": 2100
+        },
+        {
+          "itemId": 85,
+          "nameEs": "Piedra Hoja",
+          "buyPrice": 2100
+        }
+      ]
+    },
+    {
+      "id": "mart-5",
+      "v8004": 5,
+      "arm9Offset": "0xFBBB4",
+      "title": "Ciudad Trigal (C.C. P3 - Combate X)",
+      "region": "Johto",
+      "subtitle": "Objetos de Combate (Script 901)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 59,
+          "nameEs": "Velocidad X",
+          "buyPrice": 350
+        },
+        {
+          "itemId": 57,
+          "nameEs": "Ataque X",
+          "buyPrice": 500
+        },
+        {
+          "itemId": 58,
+          "nameEs": "Defensa X",
+          "buyPrice": 550
+        },
+        {
+          "itemId": 55,
+          "nameEs": "Protec. Esp.",
+          "buyPrice": 700
+        },
+        {
+          "itemId": 56,
+          "nameEs": "Directo",
+          "buyPrice": 650
+        },
+        {
+          "itemId": 60,
+          "nameEs": "Precisión X",
+          "buyPrice": 950
+        },
+        {
+          "itemId": 61,
+          "nameEs": "Especial X",
+          "buyPrice": 350
+        },
+        {
+          "itemId": 62,
+          "nameEs": "Def. Esp. X",
+          "buyPrice": 350
+        }
+      ]
+    },
+    {
+      "id": "mart-6",
+      "v8004": 6,
+      "arm9Offset": "0xFBAFA",
+      "title": "Ciudad Trigal (C.C. P4) / Entrada Safari",
+      "region": "Johto",
+      "subtitle": "Vitaminas EVs (Trigal P4 Script 902 / Puesto Safari Script 116)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 46,
+          "nameEs": "Proteína",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 47,
+          "nameEs": "Hierro",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 49,
+          "nameEs": "Calcio",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 52,
+          "nameEs": "Zinc",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 48,
+          "nameEs": "Carburante",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 45,
+          "nameEs": "Más PS",
+          "buyPrice": 9800
+        }
+      ]
+    },
+    {
+      "id": "mart-7",
+      "v8004": 7,
+      "arm9Offset": "0xFBC34",
+      "title": "Ciudad Trigal (C.C. P5 - MTs Principales)",
+      "region": "Johto",
+      "subtitle": "Dependiente Principal MTs P5 (Script 903)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 344,
+          "nameEs": "MT17",
+          "buyPrice": 2000,
+          "tmMove": {
+            "moveId": 182,
+            "moveEs": "Protección",
+            "moveEn": "Protect"
+          }
+        },
+        {
+          "itemId": 347,
+          "nameEs": "MT20",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 219,
+            "moveEs": "Velo Sagrado",
+            "moveEn": "Safeguard"
+          }
+        },
+        {
+          "itemId": 381,
+          "nameEs": "MT54",
+          "buyPrice": 2000,
+          "tmMove": {
+            "moveId": 206,
+            "moveEs": "Falsotortazo",
+            "moveEn": "False Swipe"
+          }
+        },
+        {
+          "itemId": 382,
+          "nameEs": "MT55",
+          "buyPrice": 1500,
+          "tmMove": {
+            "moveId": 362,
+            "moveEs": "Salmuera",
+            "moveEn": "Brine"
+          }
+        },
+        {
+          "itemId": 343,
+          "nameEs": "MT16",
+          "buyPrice": 5500,
+          "tmMove": {
+            "moveId": 113,
+            "moveEs": "Pantalla Luz",
+            "moveEn": "Light Screen"
+          }
+        },
+        {
+          "itemId": 360,
+          "nameEs": "MT33",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 115,
+            "moveEs": "Reflejo",
+            "moveEn": "Reflect"
+          }
+        },
+        {
+          "itemId": 349,
+          "nameEs": "MT22",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 76,
+            "moveEs": "Rayo Solar",
+            "moveEn": "Solar Beam"
+          }
+        },
+        {
+          "itemId": 379,
+          "nameEs": "MT52",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 411,
+            "moveEs": "Onda Certera",
+            "moveEn": "Focus Blast"
+          }
+        },
+        {
+          "itemId": 365,
+          "nameEs": "MT38",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 126,
+            "moveEs": "Llamarada",
+            "moveEn": "Fire Blast"
+          }
+        },
+        {
+          "itemId": 352,
+          "nameEs": "MT25",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 87,
+            "moveEs": "Trueno",
+            "moveEn": "Thunder"
+          }
+        },
+        {
+          "itemId": 341,
+          "nameEs": "MT14",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 59,
+            "moveEs": "Ventisca",
+            "moveEn": "Blizzard"
+          }
+        },
+        {
+          "itemId": 342,
+          "nameEs": "MT15",
+          "buyPrice": 2000,
+          "tmMove": {
+            "moveId": 63,
+            "moveEs": "Hiperrayo",
+            "moveEn": "Hyper Beam"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mart-8",
+      "v8004": 8,
+      "arm9Offset": "0xFBACA",
+      "title": "Túnel Trigal (Botica Hierbas)",
+      "region": "Johto",
+      "subtitle": "Vendedor de Hierbas Medicinales (Script 94)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 36,
+          "nameEs": "Pol. Curación",
+          "buyPrice": 450
+        },
+        {
+          "itemId": 34,
+          "nameEs": "Polvoenergía",
+          "buyPrice": 500
+        },
+        {
+          "itemId": 35,
+          "nameEs": "Raíz Energía",
+          "buyPrice": 800
+        },
+        {
+          "itemId": 37,
+          "nameEs": "Hierba Rev.",
+          "buyPrice": 2800
+        }
+      ]
+    },
+    {
+      "id": "mart-9",
+      "v8004": 9,
+      "arm9Offset": "0xFBA60",
+      "title": "Ciudad Iris",
+      "region": "Johto",
+      "subtitle": "Dependiente Secundario (Tienda Poké — Script 921)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 146,
+          "nameEs": "Carta Aérea",
+          "buyPrice": 20
+        },
+        {
+          "itemId": 14,
+          "nameEs": "Sana Ball",
+          "buyPrice": 300
+        },
+        {
+          "itemId": 6,
+          "nameEs": "Malla Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-10",
+      "v8004": 10,
+      "arm9Offset": "0xFBA88",
+      "title": "Ciudad Azafrán",
+      "region": "Kanto",
+      "subtitle": "Dependiente Secundario (MT01 Puño Certero — Script 828)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 328,
+          "nameEs": "MT01",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 264,
+            "moveEs": "Puño Certero",
+            "moveEn": "Focus Punch"
+          }
+        },
+        {
+          "itemId": 14,
+          "nameEs": "Sana Ball",
+          "buyPrice": 300
+        },
+        {
+          "itemId": 6,
+          "nameEs": "Malla Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-11",
+      "v8004": 11,
+      "arm9Offset": "0xFBAD4",
+      "title": "Ciudad Orquídea (Farmacia)",
+      "region": "Johto",
+      "subtitle": "Farmacia de Orquídea (Script 881)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 17,
+          "nameEs": "Poción",
+          "buyPrice": 300
+        },
+        {
+          "itemId": 26,
+          "nameEs": "Superpoción",
+          "buyPrice": 700
+        },
+        {
+          "itemId": 25,
+          "nameEs": "Hiperpoción",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 27,
+          "nameEs": "Cura Total",
+          "buyPrice": 600
+        },
+        {
+          "itemId": 28,
+          "nameEs": "Revivir",
+          "buyPrice": 1500
+        }
+      ]
+    },
+    {
+      "id": "mart-12",
+      "v8004": 12,
+      "arm9Offset": "0xFBA80",
+      "title": "Ciudad Endrino / Acceso al Frente",
+      "region": "Johto",
+      "subtitle": "Piedras Evolutivas Día/Noche/Alba (Scripts 942 & 77)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 107,
+          "nameEs": "Piedra Día",
+          "buyPrice": 2100
+        },
+        {
+          "itemId": 108,
+          "nameEs": "Piedra Noche",
+          "buyPrice": 2100
+        },
+        {
+          "itemId": 109,
+          "nameEs": "Piedra Alba",
+          "buyPrice": 2100
+        }
+      ]
+    },
+    {
+      "id": "mart-13",
+      "v8004": 13,
+      "arm9Offset": "0xFBB84",
+      "title": "Liga Pokémon (Meseta Añil)",
+      "region": "Johto",
+      "subtitle": "Dependiente Meseta Añil (Script 819)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 2,
+          "nameEs": "Ultraball",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 77,
+          "nameEs": "Máx. Repel",
+          "buyPrice": 700
+        },
+        {
+          "itemId": 25,
+          "nameEs": "Hiperpoción",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 24,
+          "nameEs": "Máx. Poción",
+          "buyPrice": 2500
+        },
+        {
+          "itemId": 23,
+          "nameEs": "Restau. Todo",
+          "buyPrice": 3000
+        },
+        {
+          "itemId": 28,
+          "nameEs": "Revivir",
+          "buyPrice": 1500
+        },
+        {
+          "itemId": 27,
+          "nameEs": "Cura Total",
+          "buyPrice": 600
+        }
+      ]
+    },
+    {
+      "id": "mart-14",
+      "v8004": 14,
+      "arm9Offset": "0xFBAC0",
+      "title": "Pueblo Lavanda",
+      "region": "Kanto",
+      "subtitle": "Dependiente Secundario (MT30 Bola Sombra — Script 768)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 357,
+          "nameEs": "MT30",
+          "buyPrice": 5500,
+          "tmMove": {
+            "moveId": 247,
+            "moveEs": "Bola Sombra",
+            "moveEn": "Shadow Ball"
+          }
+        },
+        {
+          "itemId": 8,
+          "nameEs": "Nido Ball",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 13,
+          "nameEs": "Ocaso Ball",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 15,
+          "nameEs": "Veloz Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-15",
+      "v8004": 15,
+      "arm9Offset": "0xFBA70",
+      "title": "Ciudad Celeste",
+      "region": "Kanto",
+      "subtitle": "Dependiente Secundario (MT59 Pulso Dragón — Script 759)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 386,
+          "nameEs": "MT59",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 406,
+            "moveEs": "Pulso Dragón",
+            "moveEn": "Dragon Pulse"
+          }
+        },
+        {
+          "itemId": 13,
+          "nameEs": "Ocaso Ball",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 15,
+          "nameEs": "Veloz Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-16",
+      "v8004": 16,
+      "arm9Offset": "0xFBA98",
+      "title": "Ciudad Verde",
+      "region": "Kanto",
+      "subtitle": "Dependiente Secundario (MT89 Ida y Vuelta — Script 742)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 416,
+          "nameEs": "MT89",
+          "buyPrice": 3500,
+          "tmMove": {
+            "moveId": 369,
+            "moveEs": "Ida y Vuelta",
+            "moveEn": "U-turn"
+          }
+        },
+        {
+          "itemId": 13,
+          "nameEs": "Ocaso Ball",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 15,
+          "nameEs": "Veloz Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-17",
+      "v8004": 17,
+      "arm9Offset": "0xFBA5A",
+      "title": "Ciudad Malva / Ciudad Olivo",
+      "region": "Johto",
+      "subtitle": "Dependiente Secundario (Scripts 858 & 912)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 146,
+          "nameEs": "Carta Aérea",
+          "buyPrice": 20
+        },
+        {
+          "itemId": 15,
+          "nameEs": "Veloz Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-18",
+      "v8004": 18,
+      "arm9Offset": "0xFBC02",
+      "title": "Ciudad Azulona (C.C. P2 - Curación)",
+      "region": "Kanto",
+      "subtitle": "Dependiente P2 Curación (Script 790)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 17,
+          "nameEs": "Poción",
+          "buyPrice": 300
+        },
+        {
+          "itemId": 26,
+          "nameEs": "Superpoción",
+          "buyPrice": 700
+        },
+        {
+          "itemId": 25,
+          "nameEs": "Hiperpoción",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 24,
+          "nameEs": "Máx. Poción",
+          "buyPrice": 2500
+        },
+        {
+          "itemId": 28,
+          "nameEs": "Revivir",
+          "buyPrice": 1500
+        },
+        {
+          "itemId": 18,
+          "nameEs": "Antídoto",
+          "buyPrice": 100
+        },
+        {
+          "itemId": 22,
+          "nameEs": "Antiparaliz",
+          "buyPrice": 200
+        },
+        {
+          "itemId": 19,
+          "nameEs": "Antiquemar",
+          "buyPrice": 250
+        },
+        {
+          "itemId": 20,
+          "nameEs": "Antihielo",
+          "buyPrice": 250
+        },
+        {
+          "itemId": 21,
+          "nameEs": "Despertar",
+          "buyPrice": 250
+        },
+        {
+          "itemId": 27,
+          "nameEs": "Cura Total",
+          "buyPrice": 600
+        }
+      ]
+    },
+    {
+      "id": "mart-19",
+      "v8004": 19,
+      "arm9Offset": "0xFBC4E",
+      "title": "Ciudad Azulona (C.C. P2 - Balls & Cartas)",
+      "region": "Kanto",
+      "subtitle": "Dependiente P2 Balls y Cartas (Script 790)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 4,
+          "nameEs": "Poké Ball",
+          "buyPrice": 200
+        },
+        {
+          "itemId": 3,
+          "nameEs": "Superball",
+          "buyPrice": 600
+        },
+        {
+          "itemId": 2,
+          "nameEs": "Ultraball",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 78,
+          "nameEs": "Cuerda Huida",
+          "buyPrice": 550
+        },
+        {
+          "itemId": 63,
+          "nameEs": "Poké Muñeco",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 79,
+          "nameEs": "Repelente",
+          "buyPrice": 350
+        },
+        {
+          "itemId": 76,
+          "nameEs": "Superrepel",
+          "buyPrice": 500
+        },
+        {
+          "itemId": 77,
+          "nameEs": "Máx. Repel",
+          "buyPrice": 700
+        },
+        {
+          "itemId": 137,
+          "nameEs": "Carta Hierba",
+          "buyPrice": 20
+        },
+        {
+          "itemId": 138,
+          "nameEs": "Carta Fuego",
+          "buyPrice": 20
+        },
+        {
+          "itemId": 139,
+          "nameEs": "Carta Pompas",
+          "buyPrice": 20
+        },
+        {
+          "itemId": 145,
+          "nameEs": "Car. Sideral",
+          "buyPrice": 20
+        }
+      ]
+    },
+    {
+      "id": "mart-20",
+      "v8004": 20,
+      "arm9Offset": "0xFBC68",
+      "title": "Ciudad Azulona (C.C. P3 - MTs Avanzadas)",
+      "region": "Kanto",
+      "subtitle": "Dependiente P3 MTs (Script 791)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 408,
+          "nameEs": "MT81",
+          "buyPrice": 0,
+          "tmMove": {
+            "moveId": 404,
+            "moveEs": "Tijera X",
+            "moveEn": "X-Scissor"
+          }
+        },
+        {
+          "itemId": 380,
+          "nameEs": "MT53",
+          "buyPrice": 1500,
+          "tmMove": {
+            "moveId": 412,
+            "moveEs": "Energibola",
+            "moveEn": "Energy Ball"
+          }
+        },
+        {
+          "itemId": 353,
+          "nameEs": "MT26",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 89,
+            "moveEs": "Terremoto",
+            "moveEn": "Earthquake"
+          }
+        },
+        {
+          "itemId": 398,
+          "nameEs": "MT71",
+          "buyPrice": 0,
+          "tmMove": {
+            "moveId": 444,
+            "moveEs": "Roca Afilada",
+            "moveEn": "Stone Edge"
+          }
+        },
+        {
+          "itemId": 399,
+          "nameEs": "MT72",
+          "buyPrice": 0,
+          "tmMove": {
+            "moveId": 419,
+            "moveEs": "Alud",
+            "moveEn": "Avalanche"
+          }
+        },
+        {
+          "itemId": 406,
+          "nameEs": "MT79",
+          "buyPrice": 0,
+          "tmMove": {
+            "moveId": 399,
+            "moveEs": "Pulso Umbrío",
+            "moveEn": "Dark Pulse"
+          }
+        },
+        {
+          "itemId": 348,
+          "nameEs": "MT21",
+          "buyPrice": 2000,
+          "tmMove": {
+            "moveId": 218,
+            "moveEs": "Frustración",
+            "moveEn": "Frustration"
+          }
+        },
+        {
+          "itemId": 354,
+          "nameEs": "MT27",
+          "buyPrice": 1500,
+          "tmMove": {
+            "moveId": 216,
+            "moveEs": "Retroceso",
+            "moveEn": "Return"
+          }
+        },
+        {
+          "itemId": 414,
+          "nameEs": "MT87",
+          "buyPrice": 0,
+          "tmMove": {
+            "moveId": 207,
+            "moveEs": "Contoneo",
+            "moveEn": "Swagger"
+          }
+        },
+        {
+          "itemId": 405,
+          "nameEs": "MT78",
+          "buyPrice": 0,
+          "tmMove": {
+            "moveId": 445,
+            "moveEs": "Seducción",
+            "moveEn": "Captivate"
+          }
+        },
+        {
+          "itemId": 339,
+          "nameEs": "MT12",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 269,
+            "moveEs": "Mofa",
+            "moveEn": "Taunt"
+          }
+        },
+        {
+          "itemId": 368,
+          "nameEs": "MT41",
+          "buyPrice": 2000,
+          "tmMove": {
+            "moveId": 259,
+            "moveEs": "Tormento",
+            "moveEn": "Torment"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mart-21",
+      "v8004": 21,
+      "arm9Offset": "0xFBA68",
+      "title": "Ciudad Azulona (C.C. P4) / Trigal (C.C. P5)",
+      "region": "Kanto",
+      "subtitle": "MTs MT28/MT86/MT51 (Azulona P4 Script 792 / Trigal P5 Script 903)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 355,
+          "nameEs": "MT28",
+          "buyPrice": 5500,
+          "tmMove": {
+            "moveId": 91,
+            "moveEs": "Excavar",
+            "moveEn": "Dig"
+          }
+        },
+        {
+          "itemId": 413,
+          "nameEs": "MT86",
+          "buyPrice": 3500,
+          "tmMove": {
+            "moveId": 447,
+            "moveEs": "Hierba Lazo",
+            "moveEn": "Grass Knot"
+          }
+        },
+        {
+          "itemId": 378,
+          "nameEs": "MT51",
+          "buyPrice": 2000,
+          "tmMove": {
+            "moveId": 355,
+            "moveEs": "Respiro",
+            "moveEn": "Roost"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mart-22",
+      "v8004": 22,
+      "arm9Offset": "0xFBBC6",
+      "title": "Ciudad Azulona (C.C. P5 - Combate X)",
+      "region": "Kanto",
+      "subtitle": "Dependiente P5 Objetos X (Script 793)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 59,
+          "nameEs": "Velocidad X",
+          "buyPrice": 350
+        },
+        {
+          "itemId": 57,
+          "nameEs": "Ataque X",
+          "buyPrice": 500
+        },
+        {
+          "itemId": 58,
+          "nameEs": "Defensa X",
+          "buyPrice": 550
+        },
+        {
+          "itemId": 55,
+          "nameEs": "Protec. Esp.",
+          "buyPrice": 700
+        },
+        {
+          "itemId": 56,
+          "nameEs": "Directo",
+          "buyPrice": 650
+        },
+        {
+          "itemId": 60,
+          "nameEs": "Precisión X",
+          "buyPrice": 950
+        },
+        {
+          "itemId": 61,
+          "nameEs": "Especial X",
+          "buyPrice": 350
+        },
+        {
+          "itemId": 62,
+          "nameEs": "Def. Esp. X",
+          "buyPrice": 350
+        }
+      ]
+    },
+    {
+      "id": "mart-23",
+      "v8004": 23,
+      "arm9Offset": "0xFBB08",
+      "title": "Ciudad Azulona (C.C. P5 - Vitaminas)",
+      "region": "Kanto",
+      "subtitle": "Dependiente P5 Vitaminas (Script 793)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 46,
+          "nameEs": "Proteína",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 47,
+          "nameEs": "Hierro",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 49,
+          "nameEs": "Calcio",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 52,
+          "nameEs": "Zinc",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 48,
+          "nameEs": "Carburante",
+          "buyPrice": 9800
+        },
+        {
+          "itemId": 45,
+          "nameEs": "Más PS",
+          "buyPrice": 9800
+        }
+      ]
+    },
+    {
+      "id": "mart-24",
+      "v8004": 24,
+      "arm9Offset": "0xFBA90",
+      "title": "Ciudad Carmín",
+      "region": "Kanto",
+      "subtitle": "Dependiente Secundario (MT45 Atracción — Script 777)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 372,
+          "nameEs": "MT45",
+          "buyPrice": 1000,
+          "tmMove": {
+            "moveId": 213,
+            "moveEs": "Atracción",
+            "moveEn": "Attract"
+          }
+        },
+        {
+          "itemId": 13,
+          "nameEs": "Ocaso Ball",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 15,
+          "nameEs": "Veloz Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-25",
+      "v8004": 25,
+      "arm9Offset": "0xFBAA0",
+      "title": "Ciudad Plateada",
+      "region": "Kanto",
+      "subtitle": "Dependiente Secundario (MT23 Cola Férrea — Script 751)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 350,
+          "nameEs": "MT23",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 231,
+            "moveEs": "Cola Férrea",
+            "moveEn": "Iron Tail"
+          }
+        },
+        {
+          "itemId": 8,
+          "nameEs": "Nido Ball",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 15,
+          "nameEs": "Veloz Ball",
+          "buyPrice": 1000
+        }
+      ]
+    },
+    {
+      "id": "mart-26",
+      "v8004": 26,
+      "arm9Offset": "0xFBAA8",
+      "title": "Ciudad Fucsia",
+      "region": "Kanto",
+      "subtitle": "Dependiente Secundario (Script 808)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 142,
+          "nameEs": "Carta Acero",
+          "buyPrice": 20
+        },
+        {
+          "itemId": 6,
+          "nameEs": "Malla Ball",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 14,
+          "nameEs": "Sana Ball",
+          "buyPrice": 300
+        }
+      ]
+    },
+    {
+      "id": "mart-27",
+      "v8004": 27,
+      "arm9Offset": "0xFBB16",
+      "title": "Monte Moon (Plaza)",
+      "region": "Kanto",
+      "subtitle": "Tienda de la Plaza Monte Moon (Script 6)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 63,
+          "nameEs": "Poké Muñeco",
+          "buyPrice": 1000
+        },
+        {
+          "itemId": 30,
+          "nameEs": "Agua Fresca",
+          "buyPrice": 200
+        },
+        {
+          "itemId": 31,
+          "nameEs": "Refresco",
+          "buyPrice": 300
+        },
+        {
+          "itemId": 32,
+          "nameEs": "Limonada",
+          "buyPrice": 350
+        },
+        {
+          "itemId": 79,
+          "nameEs": "Repelente",
+          "buyPrice": 350
+        },
+        {
+          "itemId": 143,
+          "nameEs": "Car. Corazón",
+          "buyPrice": 20
+        }
+      ]
+    },
+    {
+      "id": "mart-28",
+      "v8004": 28,
+      "arm9Offset": "0xFBAB8",
+      "title": "Pueblo Caoba (Antes de Guarida Rocket)",
+      "region": "Johto",
+      "subtitle": "Tienda de Recuerdos (Controlada por Team Rocket — Script 88)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 86,
+          "nameEs": "Mini Seta",
+          "buyPrice": 500
+        },
+        {
+          "itemId": 4,
+          "nameEs": "Poké Ball",
+          "buyPrice": 200
+        },
+        {
+          "itemId": 17,
+          "nameEs": "Poción",
+          "buyPrice": 300
+        }
+      ]
+    },
+    {
+      "id": "mart-29",
+      "v8004": 29,
+      "arm9Offset": "0xFBBD8",
+      "title": "Pueblo Caoba (Post-Guarida Rocket)",
+      "region": "Johto",
+      "subtitle": "Tienda de Recuerdos Liberada (MTs de Clima — Script 88)",
+      "currency": "₽",
+      "items": [
+        {
+          "itemId": 2,
+          "nameEs": "Ultraball",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 25,
+          "nameEs": "Hiperpoción",
+          "buyPrice": 1200
+        },
+        {
+          "itemId": 338,
+          "nameEs": "MT11",
+          "buyPrice": 2000,
+          "tmMove": {
+            "moveId": 241,
+            "moveEs": "Día Soleado",
+            "moveEn": "Sunny Day"
+          }
+        },
+        {
+          "itemId": 345,
+          "nameEs": "MT18",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 240,
+            "moveEs": "Danza Lluvia",
+            "moveEn": "Rain Dance"
+          }
+        },
+        {
+          "itemId": 364,
+          "nameEs": "MT37",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 201,
+            "moveEs": "Torm. Arena",
+            "moveEn": "Sandstorm"
+          }
+        },
+        {
+          "itemId": 334,
+          "nameEs": "MT07",
+          "buyPrice": 3000,
+          "tmMove": {
+            "moveId": 258,
+            "moveEs": "Granizo",
+            "moveEn": "Hail"
+          }
+        },
+        {
+          "itemId": 375,
+          "nameEs": "MT48",
+          "buyPrice": 1000,
+          "tmMove": {
+            "moveId": 285,
+            "moveEs": "Intercambio",
+            "moveEn": "Skill Swap"
+          }
+        },
+        {
+          "itemId": 419,
+          "nameEs": "MT92",
+          "buyPrice": 0,
+          "tmMove": {
+            "moveId": 433,
+            "moveEs": "Espacio Raro",
+            "moveEn": "Trick Room"
+          }
+        }
+      ]
+    }
+  ],
+  "pokeathlonShops": [
+    {
+      "id": "pokeathlon-14",
+      "tableIndex": 14,
+      "arm9Offset": "0xFBC82",
+      "title": "Canje Pokéathlon — Catálogo #1 (Pre-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 485,
+          "nameEs": "Bonguri Roj",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 487,
+          "nameEs": "Bonguri Azu",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 491,
+          "nameEs": "Bonguri Neg",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 221,
+          "nameEs": "Roca del Rey",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 93,
+          "nameEs": "Esc. Corazón",
+          "pointsCost": 1000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-15",
+      "tableIndex": 15,
+      "arm9Offset": "0xFBCD6",
+      "title": "Canje Pokéathlon — Catálogo #2 (Pre-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 485,
+          "nameEs": "Bonguri Roj",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 487,
+          "nameEs": "Bonguri Azu",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 488,
+          "nameEs": "Bonguri Ver",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 81,
+          "nameEs": "Piedra Lunar",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 50,
+          "nameEs": "Carameloraro",
+          "pointsCost": 2000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-16",
+      "tableIndex": 16,
+      "arm9Offset": "0xFBCF2",
+      "title": "Canje Pokéathlon — Catálogo #3 (Pre-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 486,
+          "nameEs": "Bonguri Ama",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 489,
+          "nameEs": "Bonguri Ros",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 490,
+          "nameEs": "Bonguri Bla",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 82,
+          "nameEs": "Piedra Fuego",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 51,
+          "nameEs": "Más PP",
+          "pointsCost": 1000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-17",
+      "tableIndex": 17,
+      "arm9Offset": "0xFBD2A",
+      "title": "Canje Pokéathlon — Catálogo #4 (Pre-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 487,
+          "nameEs": "Bonguri Azu",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 489,
+          "nameEs": "Bonguri Ros",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 491,
+          "nameEs": "Bonguri Neg",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 84,
+          "nameEs": "Piedra Agua",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 93,
+          "nameEs": "Esc. Corazón",
+          "pointsCost": 1000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-18",
+      "tableIndex": 18,
+      "arm9Offset": "0xFBD46",
+      "title": "Canje Pokéathlon — Catálogo #5 (Pre-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 486,
+          "nameEs": "Bonguri Ama",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 489,
+          "nameEs": "Bonguri Ros",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 490,
+          "nameEs": "Bonguri Bla",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 83,
+          "nameEs": "Piedratrueno",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 51,
+          "nameEs": "Más PP",
+          "pointsCost": 1000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-19",
+      "tableIndex": 19,
+      "arm9Offset": "0xFBD62",
+      "title": "Canje Pokéathlon — Catálogo #6 (Pre-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 485,
+          "nameEs": "Bonguri Roj",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 486,
+          "nameEs": "Bonguri Ama",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 488,
+          "nameEs": "Bonguri Ver",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 233,
+          "nameEs": "Rev. Metálico",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 92,
+          "nameEs": "Pepita",
+          "pointsCost": 500
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-20",
+      "tableIndex": 20,
+      "arm9Offset": "0xFBD7E",
+      "title": "Canje Pokéathlon — Catálogo #7 (Pre-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 488,
+          "nameEs": "Bonguri Ver",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 490,
+          "nameEs": "Bonguri Bla",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 491,
+          "nameEs": "Bonguri Neg",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 85,
+          "nameEs": "Piedra Hoja",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 50,
+          "nameEs": "Carameloraro",
+          "pointsCost": 2000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-21",
+      "tableIndex": 21,
+      "arm9Offset": "0xFBDB6",
+      "title": "Canje Pokéathlon — Catálogo #1 (Post-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 485,
+          "nameEs": "Bonguri Roj",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 487,
+          "nameEs": "Bonguri Azu",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 491,
+          "nameEs": "Bonguri Neg",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 221,
+          "nameEs": "Roca del Rey",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 93,
+          "nameEs": "Esc. Corazón",
+          "pointsCost": 1000
+        },
+        {
+          "itemId": 23,
+          "nameEs": "Restau. Todo",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 92,
+          "nameEs": "Pepita",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 80,
+          "nameEs": "Piedra Solar",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 82,
+          "nameEs": "Piedra Fuego",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 107,
+          "nameEs": "Piedra Día",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 109,
+          "nameEs": "Piedra Alba",
+          "pointsCost": 3000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-22",
+      "tableIndex": 22,
+      "arm9Offset": "0xFBDEA",
+      "title": "Canje Pokéathlon — Catálogo #2 (Post-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 485,
+          "nameEs": "Bonguri Roj",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 487,
+          "nameEs": "Bonguri Azu",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 488,
+          "nameEs": "Bonguri Ver",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 81,
+          "nameEs": "Piedra Lunar",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 50,
+          "nameEs": "Carameloraro",
+          "pointsCost": 2000
+        },
+        {
+          "itemId": 23,
+          "nameEs": "Restau. Todo",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 221,
+          "nameEs": "Roca del Rey",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 80,
+          "nameEs": "Piedra Solar",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 84,
+          "nameEs": "Piedra Agua",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 107,
+          "nameEs": "Piedra Día",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 108,
+          "nameEs": "Piedra Noche",
+          "pointsCost": 3000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-23",
+      "tableIndex": 23,
+      "arm9Offset": "0xFBE1E",
+      "title": "Canje Pokéathlon — Catálogo #3 (Post-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 486,
+          "nameEs": "Bonguri Ama",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 489,
+          "nameEs": "Bonguri Ros",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 490,
+          "nameEs": "Bonguri Bla",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 82,
+          "nameEs": "Piedra Fuego",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 51,
+          "nameEs": "Más PP",
+          "pointsCost": 1000
+        },
+        {
+          "itemId": 23,
+          "nameEs": "Restau. Todo",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 233,
+          "nameEs": "Rev. Metálico",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 84,
+          "nameEs": "Piedra Agua",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 85,
+          "nameEs": "Piedra Hoja",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 108,
+          "nameEs": "Piedra Noche",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 109,
+          "nameEs": "Piedra Alba",
+          "pointsCost": 3000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-24",
+      "tableIndex": 24,
+      "arm9Offset": "0xFBE52",
+      "title": "Canje Pokéathlon — Catálogo #4 (Post-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 487,
+          "nameEs": "Bonguri Azu",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 489,
+          "nameEs": "Bonguri Ros",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 491,
+          "nameEs": "Bonguri Neg",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 84,
+          "nameEs": "Piedra Agua",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 93,
+          "nameEs": "Esc. Corazón",
+          "pointsCost": 1000
+        },
+        {
+          "itemId": 23,
+          "nameEs": "Restau. Todo",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 235,
+          "nameEs": "Escamadragón",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 83,
+          "nameEs": "Piedratrueno",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 81,
+          "nameEs": "Piedra Lunar",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 107,
+          "nameEs": "Piedra Día",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 109,
+          "nameEs": "Piedra Alba",
+          "pointsCost": 3000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-25",
+      "tableIndex": 25,
+      "arm9Offset": "0xFBE86",
+      "title": "Canje Pokéathlon — Catálogo #5 (Post-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 486,
+          "nameEs": "Bonguri Ama",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 489,
+          "nameEs": "Bonguri Ros",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 490,
+          "nameEs": "Bonguri Bla",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 83,
+          "nameEs": "Piedratrueno",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 51,
+          "nameEs": "Más PP",
+          "pointsCost": 1000
+        },
+        {
+          "itemId": 23,
+          "nameEs": "Restau. Todo",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 221,
+          "nameEs": "Roca del Rey",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 82,
+          "nameEs": "Piedra Fuego",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 85,
+          "nameEs": "Piedra Hoja",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 107,
+          "nameEs": "Piedra Día",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 108,
+          "nameEs": "Piedra Noche",
+          "pointsCost": 3000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-26",
+      "tableIndex": 26,
+      "arm9Offset": "0xFBEBA",
+      "title": "Canje Pokéathlon — Catálogo #6 (Post-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 485,
+          "nameEs": "Bonguri Roj",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 486,
+          "nameEs": "Bonguri Ama",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 488,
+          "nameEs": "Bonguri Ver",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 233,
+          "nameEs": "Rev. Metálico",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 92,
+          "nameEs": "Pepita",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 23,
+          "nameEs": "Restau. Todo",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 235,
+          "nameEs": "Escamadragón",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 84,
+          "nameEs": "Piedra Agua",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 80,
+          "nameEs": "Piedra Solar",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 108,
+          "nameEs": "Piedra Noche",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 109,
+          "nameEs": "Piedra Alba",
+          "pointsCost": 3000
+        }
+      ]
+    },
+    {
+      "id": "pokeathlon-27",
+      "tableIndex": 27,
+      "arm9Offset": "0xFBEEE",
+      "title": "Canje Pokéathlon — Catálogo #7 (Post-Pokédex Nacional)",
+      "region": "Johto",
+      "subtitle": "Carpa del Pokéathlon (Intercambio por Puntos Atleta - PA)",
+      "currency": "PA",
+      "items": [
+        {
+          "itemId": 488,
+          "nameEs": "Bonguri Ver",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 490,
+          "nameEs": "Bonguri Bla",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 491,
+          "nameEs": "Bonguri Neg",
+          "pointsCost": 200
+        },
+        {
+          "itemId": 33,
+          "nameEs": "Leche Mu-mu",
+          "pointsCost": 100
+        },
+        {
+          "itemId": 85,
+          "nameEs": "Piedra Hoja",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 50,
+          "nameEs": "Carameloraro",
+          "pointsCost": 2000
+        },
+        {
+          "itemId": 23,
+          "nameEs": "Restau. Todo",
+          "pointsCost": 500
+        },
+        {
+          "itemId": 233,
+          "nameEs": "Rev. Metálico",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 83,
+          "nameEs": "Piedratrueno",
+          "pointsCost": 2500
+        },
+        {
+          "itemId": 107,
+          "nameEs": "Piedra Día",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 108,
+          "nameEs": "Piedra Noche",
+          "pointsCost": 3000
+        },
+        {
+          "itemId": 109,
+          "nameEs": "Piedra Alba",
+          "pointsCost": 3000
+        }
+      ]
+    }
+  ]
+}

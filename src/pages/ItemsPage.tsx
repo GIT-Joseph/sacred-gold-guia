@@ -1,8 +1,10 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { NavLink, useSearchParams } from 'react-router-dom';
 import itemsData from '../data/items.json';
-import { ItemsData, TMItem, GeneralItem } from '../types/item';
-import { Package, Search, Sparkles, MapPin, Disc, Check, AlertCircle } from 'lucide-react';
+import itemsRomData from '../data/items_rom.json';
+import shopsRomData from '../data/shops_rom.json';
+import { ItemsData, TMItem, GeneralItem, RomItemsCatalog, ShopsData } from '../types/item';
+import { Package, Search, Sparkles, MapPin, Disc, Check, AlertCircle, Store, Coins, Repeat, Tag } from 'lucide-react';
 import { getSpriteUrl } from '../services/pokeapi';
 import { getPokemonDexNumber } from '../utils/pokemonNames';
 import { getMoveTranslation } from '../utils/pokemonMoves';
@@ -23,28 +25,79 @@ const FOSSILS_LIST = [
 
 export const ItemsPage: React.FC = () => {
   const data = itemsData as ItemsData;
+  const catalogData = itemsRomData as RomItemsCatalog;
+  const shopsData = shopsRomData as ShopsData;
   const [searchParams, setSearchParams] = useSearchParams();
   const tabParam = searchParams.get('tab') as ItemTabType | null;
   const itemParam = searchParams.get('item');
   const [activeTab, setActiveTab] = useState<ItemTabType>(tabParam || 'tms');
   const [search, setSearch] = useState('');
+  const [catalogCategory, setCatalogCategory] = useState<string>('Todas');
+  const [shopSection, setShopSection] = useState<'all' | 'badge' | 'marts' | 'pokeathlon'>('all');
   const { openMoveModal } = useWikiModal();
 
   useEffect(() => {
+    const validTabs: ItemTabType[] = ['tms', 'evolution', 'stones', 'key', 'fossils', 'shops', 'catalog'];
     if (itemParam) {
       setSearch('');
       const resolved = resolveItemLink(itemParam);
       if (resolved) {
         setActiveTab(resolved.tab);
-      } else if (tabParam && ['tms', 'evolution', 'stones', 'key', 'fossils'].includes(tabParam)) {
+      } else if (tabParam && validTabs.includes(tabParam)) {
         setActiveTab(tabParam);
+        if (tabParam === 'shops' && itemParam.startsWith('mart-')) {
+          setShopSection('all');
+        }
       }
-    } else if (tabParam && ['tms', 'evolution', 'stones', 'key', 'fossils'].includes(tabParam)) {
+    } else if (tabParam && validTabs.includes(tabParam)) {
       setActiveTab(tabParam);
+    } else {
+      setActiveTab('tms');
     }
   }, [tabParam, itemParam]);
 
   const highlightedId = useHighlightTarget(itemParam, [activeTab]);
+
+  const catalogCategories = useMemo(() => {
+    const cats = Array.from(new Set(catalogData.items.map((i) => i.category)));
+    return ['Todas', ...cats];
+  }, [catalogData.items]);
+
+  const filteredCatalog = useMemo(() => {
+    return catalogData.items.filter((it) => {
+      if (catalogCategory !== 'Todas' && it.category !== catalogCategory) return false;
+      if (!search.trim()) return true;
+      const q = search.toLowerCase();
+      return (
+        it.nameEs.toLowerCase().includes(q) ||
+        it.descriptionEs.toLowerCase().includes(q) ||
+        it.category.toLowerCase().includes(q) ||
+        (it.tmMove && (it.tmMove.moveEs.toLowerCase().includes(q) || it.tmMove.moveEn.toLowerCase().includes(q)))
+      );
+    });
+  }, [catalogData.items, catalogCategory, search]);
+
+  const filteredSpecialMarts = useMemo(() => {
+    if (!search.trim()) return shopsData.specialMarts;
+    const q = search.toLowerCase();
+    return shopsData.specialMarts.filter(
+      (m) =>
+        m.title.toLowerCase().includes(q) ||
+        m.region.toLowerCase().includes(q) ||
+        m.subtitle.toLowerCase().includes(q) ||
+        m.items.some((it) => it.nameEs.toLowerCase().includes(q) || (it.tmMove && it.tmMove.moveEs.toLowerCase().includes(q)))
+    );
+  }, [shopsData.specialMarts, search]);
+
+  const filteredPokeathlon = useMemo(() => {
+    if (!search.trim()) return shopsData.pokeathlonShops;
+    const q = search.toLowerCase();
+    return shopsData.pokeathlonShops.filter(
+      (p) =>
+        p.title.toLowerCase().includes(q) ||
+        p.items.some((it) => it.nameEs.toLowerCase().includes(q))
+    );
+  }, [shopsData.pokeathlonShops, search]);
 
   const filteredTms = useMemo(() => {
     return data.tms.filter((tm) => {
@@ -103,6 +156,8 @@ export const ItemsPage: React.FC = () => {
             { id: 'stones', label: `Piedras Evolutivas (${data.evolutionStones.length})` },
             { id: 'key', label: `Objetos Clave (${data.keyItems.length})` },
             { id: 'fossils', label: 'Fósiles & Especiales' },
+            { id: 'shops', label: `Tiendas Poké (${shopsData.specialMarts.length + 1})` },
+            { id: 'catalog', label: `Catálogo ROM (${catalogData.totalItems})` },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -237,11 +292,22 @@ export const ItemsPage: React.FC = () => {
                 </div>
               </div>
 
-              <div className="text-[11px] text-slate-500 pt-2 border-t border-slate-800/60 flex items-center justify-between">
+              <div className="text-[11px] text-slate-500 pt-2 border-t border-slate-800/60 flex items-center justify-between gap-2">
                 <span>{it.category}</span>
-                {it.isExclusiveHack && (
-                  <span className="text-amber-400 font-semibold text-[10px]">Nuevo en HGSS</span>
-                )}
+                <div className="flex items-center gap-2">
+                  {it.id === 'orbe-uni-n' && (
+                    <NavLink
+                      to="/trades"
+                      className="inline-flex items-center gap-1 text-[10px] font-bold text-purple-300 hover:text-purple-200 bg-purple-500/15 px-2 py-0.5 rounded-full border border-purple-500/30"
+                    >
+                      <Repeat className="w-3 h-3" />
+                      <span>Ver Intercambios</span>
+                    </NavLink>
+                  )}
+                  {it.isExclusiveHack && (
+                    <span className="text-amber-400 font-semibold text-[10px]">Nuevo en HGSS</span>
+                  )}
+                </div>
               </div>
             </div>
           ))}
@@ -430,6 +496,259 @@ export const ItemsPage: React.FC = () => {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Tab: Tiendas Poké (₽ + PA separados estrictamente) */}
+      {activeTab === 'shops' && (
+        <div className="flex flex-col gap-6">
+          {/* Sub-filters */}
+          <div className="flex flex-wrap items-center justify-between gap-3 p-4 rounded-2xl bg-slate-900/40 border border-slate-800">
+            <div className="flex items-center gap-2 text-xs text-slate-300">
+              <Store className="w-4 h-4 text-amber-400 shrink-0" />
+              <span>
+                Inventarios extraídos de <code className="text-amber-300">arm9.bin</code>, scripts <code className="text-amber-300">a/0/1/2</code> y precios reales de <code className="text-amber-300">a/0/1/7</code>.
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5">
+              {[
+                { id: 'all', label: 'Todo' },
+                { id: 'badge', label: 'Tienda por Medallas (₽)' },
+                { id: 'marts', label: `Tiendas por Ciudad (${filteredSpecialMarts.length})` },
+                { id: 'pokeathlon', label: `Pokéathlon (${filteredPokeathlon.length} catálogos PA)` },
+              ].map((s) => (
+                <button
+                  key={s.id}
+                  onClick={() => setShopSection(s.id as any)}
+                  className={`px-3 py-1 rounded-xl text-xs font-semibold transition-all ${
+                    shopSection === s.id
+                      ? 'bg-emerald-500 text-slate-950 font-bold'
+                      : 'bg-slate-950 text-slate-400 hover:text-slate-200 border border-slate-800'
+                  }`}
+                >
+                  {s.label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Badge Mart */}
+          {(shopSection === 'all' || shopSection === 'badge') && (
+            <section className="p-5 rounded-3xl bg-slate-900/40 border border-slate-800 flex flex-col gap-4">
+              <div>
+                <div className="flex items-center gap-2 flex-wrap">
+                  <h2 className="text-lg font-extrabold text-white">{shopsData.badgeMart.title}</h2>
+                  <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                    Moneda: Pokédólares (₽)
+                  </span>
+                </div>
+                <p className="text-xs text-slate-400 mt-1">{shopsData.badgeMart.subtitle}</p>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                {shopsData.badgeMart.items
+                  .filter((it) => !search.trim() || it.nameEs.toLowerCase().includes(search.toLowerCase()) || it.requirement.toLowerCase().includes(search.toLowerCase()))
+                  .map((it) => (
+                    <NavLink
+                      key={it.itemId}
+                      to={`/items?tab=catalog&item=rom-${it.itemId}`}
+                      className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-950/70 border border-slate-800/80 hover:border-amber-500/40 transition-colors text-xs"
+                    >
+                      <div className="min-w-0">
+                        <span className="font-bold text-slate-200 block truncate">{it.nameEs}</span>
+                        <span className="text-[10px] text-slate-400">{it.requirement}</span>
+                      </div>
+                      <span className="font-mono font-bold text-emerald-300 shrink-0">
+                        {it.buyPrice.toLocaleString('es-ES')} ₽
+                      </span>
+                    </NavLink>
+                  ))}
+              </div>
+            </section>
+          )}
+
+          {/* Special City / Dept Store Marts (Pokédollars) */}
+          {(shopSection === 'all' || shopSection === 'marts') && (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              {filteredSpecialMarts.map((mart) => (
+                <section
+                  key={mart.id}
+                  id={mart.id}
+                  className={`p-5 rounded-3xl bg-slate-900/40 border transition-all flex flex-col gap-3 ${
+                    highlightedId === mart.id
+                      ? 'border-amber-400 ring-2 ring-amber-400/60 shadow-amber-500/25 bg-amber-500/10'
+                      : 'border-slate-800/80 hover:border-slate-700'
+                  }`}
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div>
+                      <div className="flex items-center gap-2 flex-wrap">
+                        <h3 className="font-bold text-base text-white">{mart.title}</h3>
+                        <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-slate-800 text-slate-300">
+                          {mart.region}
+                        </span>
+                      </div>
+                      <p className="text-[11px] text-slate-400 mt-0.5">{mart.subtitle}</p>
+                    </div>
+                    <span className="text-[10px] font-mono text-slate-500 shrink-0">{mart.arm9Offset}</span>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    {mart.items.map((it, idx) => (
+                      <NavLink
+                        key={`${mart.id}-${it.itemId}-${idx}`}
+                        to={`/items?tab=catalog&item=rom-${it.itemId}`}
+                        className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-950/75 border border-slate-800/80 hover:border-amber-500/40 transition-colors text-xs"
+                      >
+                        <div className="min-w-0">
+                          <span className="font-semibold text-slate-200 block truncate">
+                            {it.nameEs}
+                            {it.tmMove ? ` (${it.tmMove.moveEs})` : ''}
+                          </span>
+                        </div>
+                        <span className="font-mono font-bold text-emerald-300 shrink-0">
+                          {it.buyPrice > 0 ? `${it.buyPrice.toLocaleString('es-ES')} ₽` : 'N/A'}
+                        </span>
+                      </NavLink>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+          )}
+
+          {/* Pokéathlon Athlete Points (PA) — Strictly separated from ₽ */}
+          {(shopSection === 'all' || shopSection === 'pokeathlon') && (
+            <section className="flex flex-col gap-4">
+              <div className="p-4 rounded-2xl bg-purple-500/10 border border-purple-500/30 flex items-center gap-3 text-xs text-purple-200">
+                <Coins className="w-4 h-4 text-purple-400 shrink-0" />
+                <span>
+                  <strong>Canjes del Pokéathlon (Puntos Atleta - PA):</strong> Precios independientes de las tiendas Poké normales. Se muestran únicamente en <strong>PA</strong> según las tablas de <code className="text-purple-300">arm9.bin</code>.
+                </span>
+              </div>
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                {filteredPokeathlon.map((shop) => (
+                  <section
+                    key={shop.id}
+                    className="p-5 rounded-3xl bg-slate-900/40 border border-purple-500/20 flex flex-col gap-3"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <div>
+                        <h3 className="font-bold text-sm text-white">{shop.title}</h3>
+                        <p className="text-[11px] text-slate-400 mt-0.5">{shop.subtitle}</p>
+                      </div>
+                      <span className="text-[10px] font-mono text-slate-500 shrink-0">{shop.arm9Offset}</span>
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      {shop.items.map((it, idx) => (
+                        <NavLink
+                          key={`${shop.id}-${it.itemId}-${idx}`}
+                          to={`/items?tab=catalog&item=rom-${it.itemId}`}
+                          className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-950/75 border border-slate-800/80 hover:border-purple-500/40 transition-colors text-xs"
+                        >
+                          <span className="font-semibold text-slate-200 truncate">{it.nameEs}</span>
+                          <span className="font-mono font-bold text-purple-300 shrink-0">
+                            {it.pointsCost.toLocaleString('es-ES')} PA
+                          </span>
+                        </NavLink>
+                      ))}
+                    </div>
+                  </section>
+                ))}
+              </div>
+            </section>
+          )}
+        </div>
+      )}
+
+      {/* Tab: Catálogo ROM de Objetos (a/0/1/7 + Bank 221/222) */}
+      {activeTab === 'catalog' && (
+        <div className="flex flex-col gap-4">
+          <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
+            {catalogCategories.map((cat) => (
+              <button
+                key={cat}
+                onClick={() => setCatalogCategory(cat)}
+                className={`px-3 py-1 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                  catalogCategory === cat
+                    ? 'bg-cyan-500 text-slate-950 font-bold'
+                    : 'bg-slate-900 text-slate-400 hover:text-slate-200 border border-slate-800'
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
+
+          <div className="text-xs text-slate-400">
+            Mostrando <strong>{filteredCatalog.length}</strong> de {catalogData.totalItems} objetos válidos de <code className="text-amber-300">a/0/1/7</code>.
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+            {filteredCatalog.map((it) => {
+              const domId = `rom-${it.id}`;
+              return (
+                <div
+                  key={domId}
+                  id={domId}
+                  className={`p-4 rounded-2xl bg-slate-900/40 border transition-all flex flex-col justify-between gap-2.5 ${
+                    highlightedId === domId
+                      ? 'border-amber-400 ring-2 ring-amber-400/60 shadow-amber-500/25 bg-amber-500/10'
+                      : 'border-slate-800/80 hover:border-slate-700'
+                  }`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2 mb-1">
+                      <div className="flex items-center gap-2 min-w-0">
+                        <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-400 shrink-0">
+                          #{it.id}
+                        </span>
+                        <h3 className="font-bold text-sm text-white truncate">{it.nameEs}</h3>
+                      </div>
+                      <span className="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-slate-800 text-slate-300 shrink-0 inline-flex items-center gap-1">
+                        <Tag className="w-2.5 h-2.5 text-cyan-400" />
+                        {it.category}
+                      </span>
+                    </div>
+
+                    {it.tmMove && (
+                      <button
+                        type="button"
+                        onClick={() => openMoveModal(it.tmMove!.moveEn)}
+                        className="mt-1 mb-1.5 inline-flex items-center gap-1 text-[11px] font-bold text-amber-400 hover:text-amber-300"
+                      >
+                        <Disc className="w-3 h-3" />
+                        <span>{it.tmMove.moveEs} ({it.tmMove.moveEn})</span>
+                      </button>
+                    )}
+
+                    <p className="text-xs text-slate-400 leading-relaxed mt-1">
+                      {it.descriptionEs || 'Sin descripción en Banco 221.'}
+                    </p>
+                  </div>
+
+                  <div className="pt-2 border-t border-slate-800/60 flex items-center justify-between gap-2 text-[11px] font-mono">
+                    <span className="text-emerald-300">
+                      {it.buyPrice > 0 ? `Compra: ${it.buyPrice.toLocaleString('es-ES')} ₽` : 'No vendible en tienda'}
+                    </span>
+                    {it.id === 467 ? (
+                      <NavLink
+                        to="/trades"
+                        className="font-sans text-[10px] font-bold text-purple-300 hover:text-purple-200 underline"
+                      >
+                        Ver Intercambios →
+                      </NavLink>
+                    ) : (
+                      it.sellPrice > 0 && (
+                        <span className="text-slate-500">
+                          Venta: {it.sellPrice.toLocaleString('es-ES')} ₽
+                        </span>
+                      )
+                    )}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       )}
